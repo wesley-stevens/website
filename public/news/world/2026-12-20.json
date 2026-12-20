@@ -1,0 +1,2004 @@
+{
+ "id": "2026-12-20",
+ "date": "2026-12-20",
+ "weekOf": "Dec 13 to 19, 2026",
+ "title": "Congress overrides Trump on the Epstein files as Iran hits Gulf tankers",
+ "dek": "Lawmakers forced a second Epstein records law past a veto, the defense bill collapsed over the Iran war, and Iran struck a record number of oil tankers. Stocks swung from a two-day slide to their best two-day run since April 2025.",
+ "accent": "#a4262c",
+ "tldr": [
+  "Congress overrode President Trump's veto of the Epstein Files Transparency Act II, 415 to 5 in the House and 98 to 1 in the Senate, so it is now law [1, 2].",
+  "The annual defense bill failed in both chambers over limits on the Iran war, while a five-year farm bill and a six-month FISA extension cleared Congress [3, 4, 5, 6].",
+  "Iran hit at least eight oil tankers in a single day, the most since the war began in February, as it tries to break the U.S. naval blockade [7, 8].",
+  "Trump hosted the G20 at his Doral resort. Leaders adopted a declaration that leaves out climate change, and Brazil did not sign it [9, 10, 11].",
+  "Russia and Ukraine carried out the largest prisoner exchange of the war, and Moscow announced three 48-hour holiday ceasefires [12, 13].",
+  "The S&P 500 rose 3.3% for the week and the Nasdaq rose 5.5% after a chip rally on Wednesday and Thursday [14, 15].",
+  "The Census Bureau said U.S. population growth was the slowest on record, with more people leaving than arriving for the first time since 1954 [16, 17].",
+  "The 49ers beat the Rams and the Chargers to reach 13 and 1 and clinch the NFC West [18, 19]."
+ ],
+ "sections": [
+  {
+   "id": "us",
+   "label": "U.S.",
+   "kicker": "The last full week of a Republican-led Congress before Democrats take control on Jan. 3 brought a veto override, a failed defense bill and a stack of bills that did pass [20].",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Congress overrides Trump's veto of the second Epstein files bill",
+     "paras": [
+      "President Trump vetoed the Epstein Files Transparency Act II late Wednesday, minutes before a midnight deadline [21]. By Thursday afternoon both chambers had overridden him. The House vote was 415 to 5, and the Senate followed a few hours later, 98 to 1 [1, 21]. It was Trump's third veto of his second term, and Roll Call reports that Congress last overrode a veto in 2021, on a defense authorization bill [22, 2].",
+      "The law gives state attorneys general, victims and members of Congress the right to sue the Justice Department to force the release of Epstein records. It narrows the reasons the department can give for withholding them, and officials who do not comply could face lawsuits and criminal charges [22]. It does not order an immediate new release. Members of Congress can ask to see records that were released with redactions, and the department then has seven days to respond [23].",
+      "In his veto message, Trump said the department had \"already released every permissible Epstein document\" and argued that sharing classified records with state officials is unconstitutional [22]. All five House \"no\" votes came from Republicans: Reps. Chuck Edwards, Clay Higgins, Tom McClintock, Andy Ogles and John Rutherford. Sen. Tommy Tuberville of Alabama cast the lone Senate \"no\" [1, 2].",
+      "Attorney General Todd Blanche said there \"would be litigation\" over the law [1]. Rep. Robert Garcia, the incoming chair of the House Oversight Committee, asked for all documents that mention Trump by Dec. 24 [23]. Rep. Thomas Massie, a Kentucky Republican who pushed the bill, said Trump's \"iron grip on the GOP is over\" [2].",
+      "Trump said he would veto the bill \"again and again\" if it came back to him [24]. In a statement after the votes, he called the measure \"an unconstitutional, anti-victim, and anti-witness disaster\" [2]. The fight now moves to the courts and to the Oversight Committee, which Democrats will control in January [23]."
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "v": "415 to 5",
+       "l": "House vote to override, Dec. 17"
+      },
+      {
+       "v": "98 to 1",
+       "l": "Senate vote to override, Dec. 17"
+      }
+     ],
+     "note": "Vote tallies from Axios and Roll Call [1, 2]."
+    },
+    {
+     "type": "story",
+     "h": "The defense bill fails in both chambers over the Iran war",
+     "paras": [
+      "The $1.15 trillion National Defense Authorization Act failed in the House on Wednesday, 205 to 216, under a fast-track rule that needed two-thirds support. Fifteen Republicans voted no and four Democrats voted yes. It was the bill's third setback in the House that week [3]. Democrats wanted limits on the war with Iran, which began Feb. 28, and some Republicans objected to the process. Rep. Tim Burchett of Tennessee complained about getting a 4,110-page bill with 12 hours to read it [3].",
+      "Sen. Tim Kaine said negotiators had agreed on language, sponsored by Sen. Tammy Duckworth, to block offensive operations against Iran, but talks broke down over extra military funding [25]. Early Sunday, at 3:36 a.m., a Senate vote to advance the bill failed 56 to 42, four votes short of the 60 needed [4, 20]. The bill would have given troops a pay raise of 5% to 6%, put nearly $40 billion into rebuilding munitions stockpiles and created an Autonomous Warfare Command [4].",
+      "The Pentagon keeps running on a stopgap funding law, which does not include the pay raises or new weapons programs [4]. Senate Armed Services Chairman Roger Wicker said limits on the war do not belong in the defense bill [25]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Farm bill, spy powers and a health package make it through",
+     "paras": [
+      "The Senate passed a five-year farm bill 88 to 9 on Friday and sent it to the president [5]. It delays for two years a requirement that states pay part of SNAP food benefit costs; under the change, states with payment error rates of 6% or higher would have to pay. The bill also funds farm conservation, research, disaster aid, rural water and broadband, permanently allows year-round sales of E15 gasoline and brings back country-of-origin labels for beef [5]. KOTA-TV put the total cost at about $1.37 trillion, most of it for nutrition programs [26].",
+      "Lawmakers also extended Section 702 of the Foreign Intelligence Surveillance Act, which lets intelligence agencies collect communications of foreigners abroad, through June 17, 2027 [27]. The House voted 333 to 88 on Wednesday, and the Senate voted 73 to 25 early Sunday. The extension does not add a warrant requirement, though Democrats won requirements to declassify an important surveillance court opinion [27, 6].",
+      "A bipartisan health package, which passed the House 358 to 6, cleared the Senate by voice vote after Sen. Josh Hawley dropped a hold [28, 20]. It includes hospital price transparency, electronic prior authorization, rules for pharmacy benefit managers, money for rural hospitals and community health centers, and higher Medicare payments for doctors [29]. The House also passed a revised college sports bill 218 to 205 on Tuesday. It sets national rules for athlete pay, transfers and conference changes, and caps international athletes at 20% of most rosters starting in 2029 [30, 31]. Politico reported that it was among the bills the Senate agreed to clear in its final deal [20].",
+      "On the Senate floor, Friday and Saturday sessions were spent largely on judges. Senators confirmed four district judges on Friday by margins as close as 49 to 41, and James P. Sullivan to the Western District of Texas, 51 to 45, on Saturday [32]. Before leaving, the Senate confirmed 103 nominees in one package and rejected Nate Morris's nomination as ambassador to Colombia, according to Politico [20]. There is no shutdown deadline until March 19, when the current stopgap funding runs out [33]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Supreme Court takes up gun magazines and the E. Jean Carroll case",
+     "paras": [
+      "The Supreme Court agreed on Wednesday to decide whether New Jersey's 10-round limit on gun magazines violates the Second Amendment, in a case called *Davenport v. Association of New Jersey Rifle and Pistol Clubs* [34]. Similar laws exist in more than a dozen states, and a decision is expected by early summer [35, 34]. The justices also agreed to hear whether the federal government can take Trump's place as the defendant in E. Jean Carroll's defamation case, which produced an $83 million verdict. If it can, the claim would likely end [36].",
+      "In an Alabama redistricting case, the Court vacated a lower-court finding that the state's 2023 congressional map discriminated against Black voters and ordered the appeal dismissed as moot. Justice Ketanji Brown Jackson dissented [37, 38]. On Monday the Court declined, with no noted dissents, to hear challenges to Texas and Louisiana laws requiring the Ten Commandments in public classrooms, which leaves those laws in place [39]. On Tuesday it denied a Washington state female wrestler's emergency request not to compete against transgender girls, with Justices Samuel Alito and Clarence Thomas dissenting [40]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Border Patrol agent charged with murder in Minneapolis killing",
+     "paras": [
+      "Prosecutors in Hennepin County, Minn., charged Border Patrol agent Jesus Ochoa, 44, with two counts of second-degree murder on Tuesday in the Jan. 24 shooting of Alex Pretti, 37, an intensive care nurse at the Minneapolis VA, during the federal enforcement push known as Operation Metro Surge [41, 42]. Prosecutors say Ochoa fired eight of the 10 shots that hit Pretti, whose legally carried gun was never fired. Ochoa was the only agent at the scene without a body camera [43]. Ochoa told investigators he fired after seeing a \"reaching motion,\" according to the complaint [43].",
+      "Prosecutors say federal authorities are withholding evidence, including a statement from another agent [41]. A judge issued a nationwide arrest warrant, and Ochoa faces up to 40 years if convicted [42]. The Department of Homeland Security called the charges \"politically motivated retaliation\" and said only federal agencies can charge federal officers [41]. A second agent was not charged [42]. \"Ochoa will return to Minneapolis, and he will face charges here,\" County Attorney Mary Moriarty said [41]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Immigration: Sudan protections end, a court blocks faster appeals",
+     "paras": [
+      "Homeland Security Secretary Markwayne Mullin announced the end of Temporary Protected Status for Sudan, with protection expiring Feb. 16, 2027 [44]. DHS says 2,018 people hold the status, while AP reports nearly 1,800 [44, 45]. Separately, holders of Venezuelan TPS asked the Supreme Court on Friday to reject the administration's request to end their protections; a temporary stay from Justice Elena Kagan remains in place [46].",
+      "U.S. District Judge Randolph Moss blocked the main parts of a Justice Department rule one day before it took effect. The rule would have cut the deadline for most immigration court appeals from 30 days to 10 and set up a default summary-dismissal process [47, 48]. Pending appeals at the Board of Immigration Appeals rose from 37,285 in fiscal 2015 to 202,946 in fiscal 2025 [47]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Census: slowest population growth on record",
+     "paras": [
+      "The U.S. population grew by 507,881 people, or 0.15%, to 342.3 million in the year ending July 1, 2026, according to Census Bureau estimates released Thursday. That is the slowest rate ever recorded [16, 17]. Net international migration was a loss of about 28,000 people, the first net outflow since 1954, down from 2.7 million in 2024 [16, 17]. Seventeen states and Washington, D.C., lost population, the most since 1945 and up from five a year earlier. Growth slowed sharply in Florida and Texas [16, 17]. Births outnumbered deaths by 536,225 [17]. Brookings economist Tara Watson told AP the slowdown means \"we have fewer workers and fewer consumers in our economy\" [16]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Life expectancy reaches a record 79.3 years",
+     "paras": [
+      "Americans born in 2025 can expect to live 79.3 years, up from 79 the year before, the CDC reported Thursday. Women's life expectancy was 81.8 years and men's 76.8 [49, 50]. The age-adjusted death rate fell 4.5%. Flu and pneumonia were the only top-10 causes of death to rise, while suicide dropped out of the top 10 [49]. Death rates from heart disease and cancer each fell about 4%, and deaths from unintentional injuries fell more than 8% [50]. Infant mortality fell 2.6% [49]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Also in the U.S.",
+     "items": [
+      {
+       "t": "Arkansas chief justice suspended.",
+       "text": "The Arkansas Supreme Court suspended Chief Justice Karen Baker with pay over a scandal in which 82 bar exam takers, including her son, got improper passing scores. A former court administrator has pleaded not guilty to 82 felony counts of tampering with records. Gov. Sarah Huckabee Sanders called on Baker to resign, and her lawyer called the decision erroneous [51, 52]."
+      },
+      {
+       "t": "Glossip sentenced to time served.",
+       "text": "Richard Glossip, who faced nine execution dates before the Supreme Court threw out his murder conviction, was sentenced to 35 years with credit for nearly 30 served, so he will not return to prison [53, 54]."
+      },
+      {
+       "t": "Soldier convicted in Polymarket case.",
+       "text": "A Manhattan jury convicted Special Forces Master Sgt. Gannon Van Dyke of wire fraud over about $400,000 in Polymarket winnings on bets placed before the January raid that captured Nicolás Maduro. He was acquitted on four other counts [55, 56]."
+      },
+      {
+       "t": "Another Caribbean boat strike.",
+       "text": "U.S. Southern Command said a strike killed three people on a boat in the Caribbean, bringing the toll from such strikes since September 2025 to at least 253 [57]."
+      },
+      {
+       "t": "Automatic draft registration.",
+       "text": "The Selective Service System began automatically registering eligible men ages 18 to 25, under a law signed in December 2025. There is no active draft [58]."
+      },
+      {
+       "t": "Holiday travel.",
+       "text": "AAA expects 121.46 million Americans to travel between Dec. 23 and Jan. 3, about the same as last year's record, with air travel down about 2% as fares rise 14% [59, 60]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "label": "World",
+   "kicker": "The Iran war moved to the sea lanes, Ukraine talks produced a big prisoner swap, and the G20 met in Florida.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Iran steps up attacks on tankers to break the U.S. blockade",
+     "paras": [
+      "Iran hit at least eight oil tankers in 24 hours this week, the most in a single day since the U.S.-Israeli war with Iran began in February, according to Reuters. Six of them were carrying crude [7]. The UK military's maritime monitor logged 10 attacks between Sunday and Thursday, eight on oil tankers, and 93 over three months, Al Jazeera reported [8].",
+      "Drones struck tankers near Iraq's Basra oil port on Wednesday, and the Revolutionary Guards' navy said four tankers were burning in the Strait of Hormuz [7]. Off Djibouti, the tanker *Lilac* caught fire more than 30 nautical miles from shore; Djibouti said 19 people were rescued and seven were missing. No group claimed that attack [7]. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said the armed forces had been ordered to break the blockade in stages [8].",
+      "Iran's seaborne oil exports have dropped from 1.8 million barrels a day before the war to about 300,000, while other Gulf exports are back to roughly 80% of prewar levels [8]. Oil prices rose about 7% over Wednesday and Thursday on the attacks [61]."
+     ]
+    },
+    {
+     "type": "callout",
+     "label": "Why it matters",
+     "text": "The attacks push up oil and gasoline prices and put the U.S. Navy ships enforcing the blockade at greater risk. Tim Waterer of KCM Trade told Reuters the attacks \"appear to be adding to the geopolitical risk premium rather than causing material disruption\" [61]."
+    },
+    {
+     "type": "map",
+     "h": "Where the tanker attacks happened",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 400\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"400\" class=\"land\"/><polygon points=\"153.0,36.0 144.0,48.6 151.2,63.0 172.8,90.0 183.6,104.4 194.4,126.0 203.4,106.2 208.8,120.6 225.0,140.4 261.0,138.6 275.4,120.6 288.0,111.6 293.4,100.8 297.0,88.2 291.6,86.4 261.0,97.2 225.0,82.8 198.0,61.2 185.4,45.0 165.6,32.4\" class=\"water\"/><polygon points=\"297.0,88.2 311.4,111.6 342.0,118.8 360.0,120.6 360.0,396.0 194.4,396.0 203.4,363.6 162.0,372.6 90.0,388.8 63.0,372.6 55.8,367.2 48.6,343.8 18.0,318.6 0.0,300.6 0.0,210.6 27.0,252.0 46.8,297.0 59.4,347.4 90.0,345.6 153.0,324.0 216.0,295.2 270.0,270.0 306.0,235.8 338.4,207.0 356.4,171.0 334.8,151.2 302.4,140.4 294.3,124.2 295.2,108.0 293.4,100.8\" class=\"water\"/><polyline points=\"153.0,36.0 144.0,48.6 151.2,63.0 172.8,90.0 183.6,104.4 194.4,126.0 203.4,106.2 208.8,120.6 225.0,140.4 261.0,138.6 275.4,120.6 288.0,111.6 293.4,100.8 297.0,88.2 291.6,86.4 261.0,97.2 225.0,82.8 198.0,61.2 185.4,45.0 165.6,32.4\" class=\"coast\"/><text x=\"243.0\" y=\"27.0\" class=\"lbl\" text-anchor=\"middle\">IRAN</text><text x=\"90.0\" y=\"18.0\" class=\"lbl\" text-anchor=\"middle\">IRAQ</text><text x=\"99.0\" y=\"135.0\" class=\"lbl\" text-anchor=\"middle\">SAUDI ARABIA</text><text x=\"298.8\" y=\"198.0\" class=\"lbl\" text-anchor=\"middle\">OMAN</text><text x=\"126.0\" y=\"279.0\" class=\"lbl\" text-anchor=\"middle\">YEMEN</text><text x=\"252.0\" y=\"154.8\" class=\"lbl-s\" text-anchor=\"middle\">UAE</text><text x=\"36.0\" y=\"385.2\" class=\"lbl-s\" text-anchor=\"middle\">DJIBOUTI</text><text x=\"207.0\" y=\"84.6\" class=\"lbl-water\" text-anchor=\"middle\">Persian Gulf</text><text x=\"342.0\" y=\"145.8\" class=\"lbl-water\" text-anchor=\"middle\">Gulf of</text><text x=\"342.0\" y=\"158.4\" class=\"lbl-water\" text-anchor=\"middle\">Oman</text><text x=\"279.0\" y=\"324.0\" class=\"lbl-water\" text-anchor=\"middle\">Arabian Sea</text><text x=\"135.0\" y=\"360.0\" class=\"lbl-water\" text-anchor=\"middle\">Gulf of Aden</text><text x=\"16.2\" y=\"230.4\" class=\"lbl-water\" text-anchor=\"start\">Red Sea</text><circle cx=\"295.2\" cy=\"96.3\" r=\"7\" class=\"pin-acc\"/><text x=\"295.2\" y=\"99.8\" class=\"lbl-w\" text-anchor=\"middle\">1</text><circle cx=\"304.2\" cy=\"124.2\" r=\"7\" class=\"pin-acc\"/><text x=\"304.2\" y=\"127.7\" class=\"lbl-w\" text-anchor=\"middle\">2</text><circle cx=\"142.2\" cy=\"32.4\" r=\"7\" class=\"pin-acc\"/><text x=\"142.2\" y=\"35.9\" class=\"lbl-w\" text-anchor=\"middle\">3</text><circle cx=\"72.0\" cy=\"358.2\" r=\"7\" class=\"pin-acc\"/><text x=\"72.0\" y=\"361.7\" class=\"lbl-w\" text-anchor=\"middle\">4</text><g class=\"compass\"><path d=\"M340,16 L345,30 L340,26 L335,30 Z\" class=\"ink\"/><text x=\"340\" y=\"42\" class=\"lbl-s\" text-anchor=\"middle\">N</text></g><g class=\"scale\"><path d=\"M262,388 L343.0,388\" class=\"ink\"/><path d=\"M262,384 L262,392 M343.0,384 L343.0,392\" class=\"ink\"/><text x=\"302.5\" y=\"381\" class=\"lbl-s\" text-anchor=\"middle\">500 km</text></g></svg>",
+     "caption": "Approximate locations of the week's reported attacks. Drawn by World Weekly; locations from Reuters and Al Jazeera [7, 8].",
+     "legend": [
+      "Strait of Hormuz: IRGC navy said four tankers were burning",
+      "Fujairah and the Gulf of Oman: tankers hit off the UAE coast",
+      "Basra, Iraq: drones hit tankers near the oil port",
+      "Off Djibouti: the tanker Lilac caught fire; seven missing"
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Trump hosts the G20 at Doral, with a long dinner for Xi",
+     "paras": [
+      "Leaders met Monday and Tuesday at Trump National Doral near Miami. Russian President Vladimir Putin joined by video, Ukraine was not invited, and South Africa, a founding member, was left out [62]. The summit ended with a \"Doral Declaration\" on growth, cutting regulation, energy security and AI risks [9]. It is the first G20 leaders' statement with no mention of climate change, and Brazil did not sign it [11, 10]. Brazil, Canada and Mexico announced a separate framework on trade, critical minerals and climate [63].",
+      "Trump and Chinese leader Xi Jinping held a private dinner of about two and a half hours, their fourth meeting this year [64, 63]. Chinese state media said they agreed to cooperate on chips; the White House did not confirm that. No trade agreements were announced, and it is unclear whether the U.S.-China trade truce, which expires Jan. 10, will be extended [64, 63]. \"We just get along, and that's a positive thing,\" Trump said of Xi [64]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Ukraine: holiday truces, a record prisoner swap and an offer from Zelenskyy",
+     "paras": [
+      "Russia's Defense Ministry announced on Sunday three 48-hour ceasefires ordered by Putin over Christmas, New Year and Orthodox Christmas, covering artillery, missile, air and drone strikes. Outlets reported the exact windows differently; AP listed Dec. 24 to 26, Dec. 31 to Jan. 2 and Jan. 6 to 8 [13, 65]. Russia said it would respond if Ukraine kept fighting [13].",
+      "On Wednesday each side freed 502 prisoners in Belarus, with U.S. envoys Steve Witkoff and Jared Kushner present. Together with Tuesday's exchange, just over 2,000 people were released, the largest swap of the war [12]. Trump said the agreed total is 3,404 prisoners [12, 66].",
+      "President Volodymyr Zelenskyy told Reuters he would step down and not run again if that would end the war. He turned down Trump's request that he travel to Moscow and offered to meet Putin in a neutral country instead [67, 68]. Trump said at the G20 that he believes Putin wants a deal and Zelenskyy does not [68]. The fighting continued: at least eight people were killed in the Kharkiv and Zaporizhzhia regions in the 24 hours to Thursday, and Russia said it shot down 408 Ukrainian drones overnight [69, 70]. Euronews reported 748 Russian strikes on 47 places in the Zaporizhzhia region on Wednesday alone [70]. Kremlin spokesman Dmitry Peskov said of Zelenskyy's offer of talks: \"Why talk online if you can fly to Moscow and talk in person?\" [70]"
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Europe adds sanctions and signs a trade deal with India",
+     "paras": [
+      "EU leaders meeting in Brussels on Wednesday called for opening the remaining accession talks with Ukraine and Moldova, according to Euronews [71]. On Thursday the EU adopted its 22nd sanctions package against Russia. It bars professional athletes from representing Russia on EU soil, targets crypto platforms used to evade sanctions and imposes a visa ban on Russian soldiers and ex-soldiers. Its economic sanctions were extended for three years at a time, replacing renewals every six months [69]. Talks on the EU budget were pushed to a summit opening Jan. 21 because of Spain's change of government [71, 72].",
+      "The EU and India also signed their long-negotiated free trade agreement. It frees trade on more than 96% of EU exports to India and more than 99% of Indian exports to the EU. The agreement covers services, digital trade and intellectual property and comes with a 500 million euro package for India's move away from fossil fuels [73]. Indian Prime Minister Narendra Modi signed it with European Commission President Ursula von der Leyen and European Council President António Costa [73]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Israel's new prime minister says troops will stay in Gaza",
+     "paras": [
+      "Prime Minister Gadi Eisenkot, who replaced Benjamin Netanyahu on Dec. 10, said on his first field visit Friday that Israel will not leave Gaza in the \"foreseeable future.\" He repeated a goal of dismantling Hamas's capabilities within 18 months and said his government remains committed to Trump's 20-point Gaza plan [74, 75]. Gaza's health ministry, cited by the UN, counts 1,783 Palestinians killed since the October 2025 ceasefire. About 1.4 million people live in tents or makeshift shelters as winter storms hit [76].",
+      "On Sunday Israel struck what it called underground Hezbollah sites in Lebanon's Bekaa Valley, the first Lebanon strike approved by Eisenkot, Israeli media reported [77]. On Wednesday an Israeli artillery shell hit a UN post in southern Syria, killing four Nepalese peacekeepers and injuring 12. Israel's military said the shell hit the post \"inadvertently,\" and Eisenkot ordered an investigation. UN Secretary-General António Guterres expressed \"profound sorrow,\" and Nepal's prime minister called the attack \"unacceptable\" [78, 79]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Elsewhere in the world",
+     "items": [
+      {
+       "t": "Sudan.",
+       "text": "The army said it bombed the Rapid Support Forces' headquarters in Nyala, claiming 150 fighters killed; the RSF did not comment [80]. The G7 voiced concern about a buildup of fighters and weapons along the Ethiopia border. Sudan accuses Ethiopia of backing the RSF, and both governments deny each other's claims. More than 11 million people have been displaced by the war, according to the UN refugee agency [81, 82]."
+      },
+      {
+       "t": "Venezuela.",
+       "text": "Interim President Delcy Rodríguez pardoned more than 1,000 people charged with or convicted of political violence. Rights group Foro Penal says at least 225 prisoners were freed by Wednesday, though some said their legal status was unclear because the decree had not been published. Secretary of State Marco Rubio called the pardon \"an important step toward durable peace and reconciliation\" [83, 84]."
+      },
+      {
+       "t": "Japan and Taiwan.",
+       "text": "The two signed an economic pact covering chips, AI and supply chains, and China lodged formal protests [85, 86]."
+      },
+      {
+       "t": "North Korea.",
+       "text": "Pyongyang fired several weapons, including at least one close-range ballistic missile, its third launch day in a week [87]."
+      },
+      {
+       "t": "Spain.",
+       "text": "Alberto Núñez Feijóo, whose Popular Party won 132 of 350 seats in the Nov. 29 election, invited the far-right Vox party into the transition talks [72]."
+      },
+      {
+       "t": "Colombia.",
+       "text": "The U.S. and Colombia reached a trade framework under which Colombia will drop its remaining tariffs and quotas on U.S. farm goods [88]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "economy",
+   "label": "Economy & Markets",
+   "kicker": "A two-day selloff, then a chip-led rebound.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Stocks fall, then rally on AI chips",
+     "paras": [
+      "The S&P 500 fell 1.2% on Monday and 1.3% on Tuesday, when all 11 sectors dropped and oil hit four-month lows [89, 90, 91]. Tuesday's 786-point drop left the Dow below where it ended 2025 [91, 92]. The market reversed on Wednesday and Thursday, when the S&P 500 gained 4.4% for its best two-day run since April 2025, and the Philadelphia semiconductor index rose 15.2% [15]. Nvidia jumped nearly 12% on Thursday [93, 15].",
+      "For the week, the S&P 500 rose 3.3% to 7,301.33, the Nasdaq rose 5.5% to 24,888.18 and the Dow rose 1.2% to 49,574.63 [14]. AP said AI stocks had been recovering from a two-month slide driven by worries that high interest rates would slow data-center building [94]. The 10-year Treasury yield climbed to 4.97% on Thursday [94]."
+     ]
+    },
+    {
+     "type": "line",
+     "h": "S&P 500 daily close",
+     "labels": [
+      "Dec 11",
+      "Dec 14",
+      "Dec 15",
+      "Dec 16",
+      "Dec 17",
+      "Dec 18"
+     ],
+     "series": [
+      {
+       "name": "S&P 500",
+       "values": [
+        7066.17,
+        6984.58,
+        6893.46,
+        6974.08,
+        7196.6,
+        7301.33
+       ]
+      }
+     ],
+     "note": "Closing values from AP's daily market tables. The Dec. 11 close is derived from Monday's 81.59-point drop [89, 90, 95, 96, 14]."
+    },
+    {
+     "type": "story",
+     "h": "Prices, jobless claims and the Fed",
+     "paras": [
+      "Producer prices fell 0.1% in November as energy prices dropped 6.8%, but they were still up 5.7% from a year earlier [97]. Consumer prices, reported the week before, were up 3.7% from a year earlier [98]. Applications for jobless benefits fell by 14,000 to 181,000, and the four-week average dropped to 187,000 [99]. A survey of purchasing managers showed U.S. business activity growing at its slowest pace in nine months, with factory activity shrinking [92]. The University of Michigan's consumer sentiment index came in at 56.4 [100].",
+      "The Federal Reserve did not meet this week. At its Dec. 9 meeting it raised its benchmark rate a quarter point to a range of 4% to 4.25%, on a 12 to 0 vote [101]. Its projections point to two more hikes in 2027 [102]. Futures markets put the chance of another hike in January at 82.7%, up from about 67% a week earlier, according to Reuters [91]. The European Central Bank and the Bank of Japan both raised rates this week [102]."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "November jobs by sector (change, thousands)",
+     "unit": "K",
+     "items": [
+      {
+       "label": "Education & health",
+       "value": 24,
+       "display": "+24K"
+      },
+      {
+       "label": "Professional & business services",
+       "value": 17,
+       "display": "+17K"
+      },
+      {
+       "label": "Manufacturing",
+       "value": 13,
+       "display": "+13K"
+      },
+      {
+       "label": "Construction",
+       "value": 8,
+       "display": "+8K"
+      },
+      {
+       "label": "Retail trade",
+       "value": -5.7,
+       "display": "-5.7K"
+      },
+      {
+       "label": "Government",
+       "value": -12,
+       "display": "-12K"
+      },
+      {
+       "label": "Transportation & warehousing",
+       "value": -12.6,
+       "display": "-12.6K"
+      },
+      {
+       "label": "Leisure & hospitality",
+       "value": -31,
+       "display": "-31K"
+      }
+     ],
+     "note": "Total payrolls fell by 6,000 in November and unemployment was 4.0%. Bars show size; labels show direction. Source: BLS Employment Situation, released Dec. 4 [103]."
+    },
+    {
+     "type": "story",
+     "h": "Oil and company news",
+     "paras": [
+      "Brent crude slid to $83.17 on Tuesday, then jumped about 7% over two days after the tanker attacks [104, 61]. U.S. crude settled at $81.50 on Friday, up 4.5% for the week [105].",
+      "Oracle reported quarterly revenue of $22.1 billion, up 38%, with cloud revenue up 80%, though its backlog of signed contracts fell to $638 billion from $664 billion [106, 107]. Micron posted record revenue of $63.61 billion, but its shares fell 6.2% on Friday after the company flagged risks to demand [108, 100, 109]. Nike's revenue fell 11% to $11.0 billion, with sales in Greater China down 29% [110]. Moderna jumped 23.7% on Thursday after cancer vaccine trial results with Merck [94]. Block, the owner of Cash App, agreed to pay $964 million to settle Justice Department money-laundering charges [111]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech & AI",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Nvidia pauses China chip sales as Lutnick faces senators",
+     "paras": [
+      "Nvidia told Chinese customers it was suspending shipments of four AI chips that meet U.S. export rules, Reuters reported Monday, and it canceled December shipments of another, the RTX Pro 5500 [112, 113]. ByteDance, Alibaba and Tencent had reportedly ordered more than 3 million of those cards, worth over $35 billion [112]. The company made $11.05 billion from China and Hong Kong in its most recent quarter [112]. Nvidia shares had fallen by about half from their early October record before this week's rebound, Reuters reported [91].",
+      "On Thursday, Commerce Secretary Howard Lutnick faced a heated Senate Banking Committee hearing over chips that a Singapore company, Megaspeed, is accused of diverting to China. Sen. Elizabeth Warren called it \"a massive national security scandal.\" Lutnick said two people linked to the company would be indicted \"very soon\" and that a rule requiring chips to be disabled if taken to China is coming within a month [114]. \"I will not sit quietly while I am called soft on national security,\" he said [114]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Google pays $1 billion over kids and AI",
+     "paras": [
+      "Google agreed to pay $1 billion to settle Federal Trade Commission claims that it turned on Gemini and AI search features for children under 13 without parental consent. The FTC says it is the largest penalty ever under the children's privacy law, COPPA [115]. Parents and schools can now switch off AI Overviews, AI Mode and Lens, Gemini stays off by default for school accounts, and Google must delete children's data collected through Gemini without consent. Google did not admit wrongdoing [115, 116]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Gemini Helium launches",
+     "paras": [
+      "Google released Gemini Helium on Friday, a model built for high-volume tasks and AI agents. It replaces Gemini Hydrogen at the same price, $1.50 per million input tokens and $7.50 per million output tokens, with a 1-million-token context window [117, 118]. Google says it matches Hydrogen's best scores with more than 40% fewer output tokens and cuts coding costs 20% to 30% [118, 119]. Earlier in the week Google released Gemini Titanium, a model for cybersecurity work [119]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "House Democrats propose an AI bill of rights",
+     "paras": [
+      "House Democratic Leader Hakeem Jeffries released a 10-point AI framework that the House would take up as a resolution early next year, when Democrats hold the majority [120]. It calls for safety reviews before frontier models launch, a right to ask for a human decision-maker, local control over data centers without tax breaks, a ban on AI companions for minors and AI token fees to support Social Security [120]. Trump said at the G20 that he is open to some regulation if China agrees to it too. \"Now, if they're going to do guardrails, we're going to do guardrails,\" he said [121]. \"House Democrats are laser-focused on AI safety in an era of explosive development,\" Jeffries said [120]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "More tech",
+     "items": [
+      {
+       "t": "Oracle resells returned GPUs.",
+       "text": "Oracle said it resold a GPU cluster that Microsoft handed back at a 12% premium and finished OpenAI's Abilene, Texas, data center campus ahead of schedule [107]."
+      },
+      {
+       "t": "Stolen chips recovered.",
+       "text": "California police recovered Nvidia chips worth more than $200 million at retail from two stolen tractor-trailers. Two men pleaded not guilty to grand theft [122, 123]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "label": "Climate & Disasters",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Deadly quake in China, a big one off Japan",
+     "paras": [
+      "A magnitude 5.8 earthquake, measured at 5.4 by the USGS, struck rural Huining County in China's Gansu province early Monday local time. At least 62 people died and more than 120 were injured, with midday temperatures around minus 3 Celsius. More than 900 rescuers were sent, and 73 people were pulled out alive [124]. On Friday night a magnitude 7.2 quake struck off eastern Hokkaido, Japan; the Japan Meteorological Agency later raised it to 7.4, and the USGS measured 7.1 [125, 126]. No major damage was reported and the tsunami threat passed. Japan issued a one-week advisory for Hokkaido and six other prefectures that raises the estimated chance of a magnitude 8 quake from 0.1% to 1% [125, 127]."
+     ]
+    },
+    {
+     "type": "map",
+     "h": "The Hokkaido earthquake",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 350\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"350\" class=\"water\"/><polygon points=\"104.4,33.6 129.6,62.4 154.8,91.2 190.8,105.6 226.8,88.8 212.4,124.8 237.6,139.2 216.0,153.6 194.4,155.0 154.8,177.6 153.0,205.4 126.0,187.2 93.6,172.8 72.0,187.2 61.2,212.6 43.2,230.4 32.4,201.6 39.6,187.2 30.6,180.0 50.4,136.8 72.0,144.0 82.8,141.6 95.4,108.0 97.2,62.4\" class=\"land\"/><polygon points=\"104.4,33.6 129.6,62.4 154.8,91.2 190.8,105.6 226.8,88.8 212.4,124.8 237.6,139.2 216.0,153.6 194.4,155.0 154.8,177.6 153.0,205.4 126.0,187.2 93.6,172.8 72.0,187.2 61.2,212.6 43.2,230.4 32.4,201.6 39.6,187.2 30.6,180.0 50.4,136.8 72.0,144.0 82.8,141.6 95.4,108.0 97.2,62.4\" class=\"coast\"/><polygon points=\"48.6,237.6 68.4,224.2 88.2,230.4 90.0,273.6 108.0,316.8 104.4,345.6 32.4,345.6 36.0,312.0 25.2,300.0 43.2,259.2\" class=\"land\"/><polygon points=\"48.6,237.6 68.4,224.2 88.2,230.4 90.0,273.6 108.0,316.8 104.4,345.6 32.4,345.6 36.0,312.0 25.2,300.0 43.2,259.2\" class=\"coast\"/><polygon points=\"230.4,120.0 248.4,96.0 270.0,81.6 262.8,96.0 244.8,115.2\" class=\"land\"/><polygon points=\"230.4,120.0 248.4,96.0 270.0,81.6 262.8,96.0 244.8,115.2\" class=\"coast\"/><polygon points=\"277.2,76.8 302.4,62.4 331.2,43.2 356.4,33.6 345.6,48.0 316.8,64.8 288.0,86.4\" class=\"land\"/><polygon points=\"277.2,76.8 302.4,62.4 331.2,43.2 356.4,33.6 345.6,48.0 316.8,64.8 288.0,86.4\" class=\"coast\"/><text x=\"129.6\" y=\"129.6\" class=\"lbl\" text-anchor=\"middle\">HOKKAIDO</text><text x=\"68.4\" y=\"316.8\" class=\"lbl-s\" text-anchor=\"middle\">HONSHU</text><text x=\"84.6\" y=\"138.7\" class=\"lbl-s\" text-anchor=\"middle\">Sapporo</text><circle cx=\"84.6\" cy=\"150.7\" r=\"2.5\" class=\"acc\"/><text x=\"62.3\" y=\"229.4\" class=\"lbl-s\" text-anchor=\"middle\">Hakodate</text><circle cx=\"62.3\" cy=\"212.6\" r=\"2.5\" class=\"acc\"/><text x=\"270.0\" y=\"187.2\" class=\"lbl-water\" text-anchor=\"middle\">Pacific Ocean</text><text x=\"36.0\" y=\"67.2\" class=\"lbl-water\" text-anchor=\"middle\">Sea of Japan</text><text x=\"252.0\" y=\"24.0\" class=\"lbl-water\" text-anchor=\"middle\">Sea of Okhotsk</text><text x=\"331.2\" y=\"76.8\" class=\"lbl-s\" text-anchor=\"middle\">Kuril Islands</text><circle cx=\"311.8\" cy=\"102.7\" r=\"7\" class=\"pin-acc\"/><text x=\"311.8\" y=\"106.2\" class=\"lbl-w\" text-anchor=\"middle\">1</text><circle cx=\"215.6\" cy=\"134.9\" r=\"7\" class=\"pin-acc\"/><text x=\"215.6\" y=\"138.4\" class=\"lbl-w\" text-anchor=\"middle\">2</text><circle cx=\"63.0\" cy=\"258.2\" r=\"7\" class=\"pin-acc\"/><text x=\"63.0\" y=\"261.7\" class=\"lbl-w\" text-anchor=\"middle\">3</text><g class=\"compass\"><path d=\"M340,316 L345,330 L340,326 L335,330 Z\" class=\"ink\"/><text x=\"340\" y=\"342\" class=\"lbl-s\" text-anchor=\"middle\">N</text></g><g class=\"scale\"><path d=\"M16,335 L59.5,335\" class=\"ink\"/><path d=\"M16,331 L16,339 M59.5,331 L59.5,339\" class=\"ink\"/><text x=\"37.8\" y=\"328\" class=\"lbl-s\" text-anchor=\"middle\">100 km</text></g></svg>",
+     "caption": "Approximate epicenter from the USGS feed (44.06 N, 147.66 E). Drawn by World Weekly [126, 125, 127].",
+     "legend": [
+      "Epicenter, magnitude 7.1 (USGS) to 7.4 (JMA), 40 km deep",
+      "Betsukai: strongest shaking, intensity 5 Upper",
+      "Aomori: nuclear plants reported no problems"
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Rain and snow for the Northwest, a landslide in Peru",
+     "paras": [
+      "An atmospheric river brought rain, wind and heavy mountain snow to Washington and Oregon from Wednesday into the weekend. Forecasters called for up to 6.5 inches of rain on the Oregon coast and in the Cascades and 18 to 30 inches of snow at the Washington passes [128, 129]. In Peru, a landslide in the Andean region of Huancavelica killed at least 19 people after heavy rain, AFP reported, while the country remains under a state of emergency over El Niño rains [130, 131]. Back-to-back winter storms in central China forced more than 830 flight cancellations at four airports, and four of Wuhan's five weather stations set December snow-depth records [132]. The USGS also logged a magnitude 5.8 quake in eastern Turkey on Saturday [126]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Climate policy steps back",
+     "paras": [
+      "The G20's Doral Declaration called for energy from both fossil and clean sources and did not mention climate change [11]. The European Parliament voted to weaken the EU's 2035 rule for new cars, lowering the required cut in emissions from 100% to 87.5%, Carbon Brief reported [11]. The International Energy Agency expects record coal demand of 8.9 billion tonnes in 2026, and the UN's loss and damage fund made its first payouts, to Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu [11]. NOAA said earlier this month that November 2026 was the warmest November on record, 2.93 degrees Fahrenheit above the 20th-century average [133]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "label": "Seattle & Bay Area",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Seattle: housing fee relief, NBA progress and an Azure outage",
+     "paras": [
+      "A Seattle City Council committee voted 3 to 0 on Thursday for Councilmember Dionne Foster's bill to cut the city's affordable housing fees, waiving 80% for projects that pour foundations within two years. Seattle finished about 4,000 housing units last year, down from more than 12,000 in 2024. The full council votes Jan. 11 [134]. \"The rent is too damn high,\" Foster said [134].",
+      "The NBA's expansion committee recommended bids from Seattle and Las Vegas to team owners. Seattle's $8 billion bid comes from Kraken owner Samantha Holloway, with Amazon's Andy Jassy and Melinda French Gates. The Seattle vote is expected in 2027, with play likely starting in 2029 to 2030 [135].",
+      "Last Sunday, a Microsoft Azure storage outage disrupted customers worldwide for about 11 hours, causing India's IndiGo to cancel more than 260 flights. A preliminary Microsoft review found that its own security scan set off the failure [136]. Google's AI traffic-light project now retimes 44 Seattle intersections, cutting stops by 10% and saving drivers an estimated 86,000 hours a year [137]. Seattle Public Schools Superintendent Ben Shuldiner revised his school closure plan so that Sand Point would merge with View Ridge instead of Laurelhurst, as the district faces a budget gap of up to $100 million [138]. The weekend forecast called for snow levels as low as 500 to 1,000 feet by Monday morning [129]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "UW: the Baker lab rechecks its data",
+     "paras": [
+      "A startup that used AI to screen over a million papers flagged a May 2026 *Nature* paper from UW Nobel laureate David Baker's Institute for Protein Design for suspect numbers. Baker's lab posted a corrected figure, and he said a review of 200 recent papers found three more with potentially concerning data [139]. \"I am very concerned about the data abnormalities found in one of our papers,\" Baker said [139]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Bay Area: BART's comeback and San Francisco's AI bargain",
+     "paras": [
+      "BART rider satisfaction hit a record 91.4% in September, crime on the system fell 52% from 2023 to 2026, and average daily rides topped 175,000, the San Francisco Standard reported. Trains ran on time a record 95% of the time this spring, and a sales tax approved by the five BART counties in November will bring in $300 million. Ridership is still about 54% of 2019 levels [140]. San Francisco Mayor Daniel Lurie told Mission Local that AI companies \"got to be part of the solution\" in the city; Anthropic and OpenAI each gave $500,000 to support November's Muni tax measure [141].",
+      "Lurie also proposed asking voters to loosen the rules on the city's Prop C homelessness fund, which is projected to build up $900 million over two years [142]. He cited a 36% drop in traffic deaths, but Mission Local found that deaths of people walking and biking rose from 14 to 19 compared with 2025 [143]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jobs",
+   "label": "Engineering Job Market",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Boeing cuts 835 jobs in Washington, including engineers",
+     "paras": [
+      "Boeing filed notice of about 835 permanent layoffs in Washington, part of a plan announced in November to cut roughly 2,500 Commercial Airplanes jobs [144, 145]. SPEEA, the engineers' union, counts 332 affected members, 207 of them in Everett, mostly in production and development engineering support. The machinists' union, IAM 751, counts 152 affected members. Most layoffs begin Feb. 12, and more notices may follow as 737 MAX production stabilizes slowly [144, 145]. \"We're aligning our staffing levels to our revised business plan,\" Boeing said [144]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Higher H-1B wage floors",
+     "paras": [
+      "A Labor Department rule taking effect Feb. 9 raises the entry-level H-1B prevailing wage from the 17th to the 34th percentile of local pay, and the top level from the 67th to the 88th percentile [146]. Labor Secretary Keith Sonderling said it stops employers \"undercutting American workers with cheap foreign labor\" [146]. The $100,000 H-1B payment remains blocked by courts, and proposed fees on schools, $70,000 before recommending a student for initial OPT work authorization, have not taken effect [147]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Washington study: a quarter of jobs exposed to AI",
+     "paras": [
+      "Washington's Employment Security Department estimates that 874,600 jobs, about 25%, are exposed to AI, with software developers the largest group at 107,030 [148, 149]. The state still projects software developer jobs growing 1.64% a year from 2029 to 2032, about double the overall rate. Workers ages 22 to 25 in exposed jobs saw a 13% relative drop in employment after ChatGPT launched [148]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Chips and Big Tech",
+     "items": [
+      {
+       "t": "Memory boom, cautious outlook.",
+       "text": "Micron's revenue rose 366% from a year earlier, but CEO Sanjay Mehrotra said export licensing and data center financing have affected its demand outlook [109]."
+      },
+      {
+       "t": "Bay Area WARN notices.",
+       "text": "Cisco filed for 182 South Bay layoffs, Qualcomm 62 in Santa Clara and San Jose, and Intel 57 in Santa Clara, KQED reported Dec. 8 [150]. Intel's workforce was 81,100 in September, down from 108,900 a year earlier [151]."
+      },
+      {
+       "t": "Microsoft buyouts.",
+       "text": "Employees who took Microsoft's voluntary buyout leave Dec. 31; the company expects fewer than 5% of the 60,000 eligible to accept [152]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "label": "Sports",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "49ers win twice, clinch the NFC West and reach 13 and 1",
+     "paras": [
+      "The 49ers beat the Rams 27 to 12 at Levi's Stadium on Sunday to become the first NFL team to clinch a playoff spot and the NFC West title. The defense allowed only four field goals, Ji'Ayir Brown intercepted a pass for the fourth straight game, and Purdy threw touchdowns to Kyle Juszczyk and George Kittle [19, 153, 154]. On Thursday night they beat the Chargers 31 to 21 in Inglewood for their seventh straight win [18].",
+      "Brock Purdy went 24 of 33 for 327 yards and three touchdowns against the Chargers, giving him a career-high 32 touchdown passes, four short of Steve Young's franchise record [18, 155]. He is chasing Aaron Rodgers' single-season passer rating record of 122.5 [156]. San Francisco led 31 to 7 before late Chargers scores, including a blocked field goal returned for a touchdown [156, 18]. A Khalil Mack strip-sack ended the 49ers' streak of scoring on their first 49 red-zone trips, the longest to start a season since 1978 [157]. Christian McCaffrey caught seven passes for 113 yards, including a 50-yard touchdown, and became the second player with 6,000 yards both rushing and receiving [18, 158].",
+      "Receiver Mike Evans left the game with a left Achilles injury after missing three games earlier with a right Achilles injury. Kyle Shanahan had no update [159]. Deebo Samuel aggravated his right shoulder [18]. The 49ers play at Kansas City on Dec. 27 [18]. The San Francisco Standard says they have nearly locked up the NFC's top seed and first-round bye [156]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Giants: a slow winter under the lockout",
+     "paras": [
+      "With MLB owners locking out players since Dec. 2, big-league moves are frozen. The Giants traded two teenage prospects to the Yankees for $250,000 in international bonus money [160]. Their headline move came before the lockout: closer Kenley Jansen, 39, on a one-year deal [161]. The last bargaining session of the year on Thursday did not touch the owners' salary cap plan, and talks resume in January with spring training set for Feb. 9 [162, 163]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Around the leagues",
+     "items": [
+      {
+       "t": "Bills 34, Bears 28.",
+       "text": "Josh Allen threw four touchdowns as Buffalo erased a 14-point deficit Saturday to clinch the AFC East and end Chicago's eight-game winning streak [164]."
+      },
+      {
+       "t": "Seahawks 38, Giants 10.",
+       "text": "Jaxon Smith-Njigba caught three touchdowns and 171 yards [19]."
+      },
+      {
+       "t": "College Football Playoff.",
+       "text": "First-round wins went to BYU, Iowa (25 to 24 at Tennessee), Texas and Miami, which beat Texas Tech 35 to 33 in double overtime [165, 166]. Washington plays Arizona State in the Independence Bowl on Tuesday [167]."
+      },
+      {
+       "t": "NBA.",
+       "text": "Victor Wembanyama scored 46 as the Spurs rallied from 24 down to beat the Clippers in overtime [168]. The Warriors are 14 and 12 [169]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "label": "Culture & Entertainment",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Avengers and Dune open on the same night",
+     "paras": [
+      "*Avengers: Doomsday* and *Dune: Part Three* opened Friday. *Doomsday* set a record with $75 million in Thursday previews, beating the $60 million of *Avengers: Endgame*, and early estimates pointed to a weekend near $360 million to $380 million in North America [170, 171]. Reviews were less warm: 42% on Rotten Tomatoes, the lowest for any Avengers film, against 77% for *Dune* [170, 172]. *Dune* took $20 million in previews; BoxOfficePro had forecast an opening of $80 million to $100 million [170, 173]. Director Joe Russo said \"'Avengers: Doomsday' is not a safe movie\" [170].",
+      "The previous weekend, Angel Studios' *Zero A.D.: The Birth of Christ* opened at No. 1 with $14 million, the studio's best start, edging *The Hunger Games: Sunrise on the Reaping*, whose domestic total reached $289.9 million [174, 175]. Rounding out that weekend's top five were *Focker In-Law* with $6 million, *Hexed* with $4.5 million and *Ebenezer* with $3.6 million [174]. *The Odyssey* has earned $628.8 million in North America [174].",
+      "TD Cowen analyst Doug Creutz warned that putting a \"disappointing film\" in front of Marvel fans \"risks damage to one of Disney's most important brands\" [170]."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cool",
+   "label": "Cool Stuff",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "A new American mammal, smaller than a dime",
+     "paras": [
+      "Scientists at CU Boulder described *Sorex miipuvuchi*, a shrew about 3 inches long that lives only between 7,600 and 8,500 feet in Colorado's San Juan Mountains. Its name comes from the Ute word for \"tiny.\" It is the first new U.S. land mammal species in 88 years, and only nine have ever been caught [176, 177, 178]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Naked mole-rats breathe through their skin",
+     "paras": [
+      "A study in *Proceedings of the Royal Society B* found that newborn naked mole-rats take in 6.5% of their oxygen through their skin, and adults still manage 0.7%. Researchers tested 72 animals [179]. \"If any mammal is going to breathe through their skin as an adult, it's going to be the naked mole-rat,\" lead author Yvonne Dzal said [179]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Sound waves give the solar wind its first push",
+     "paras": [
+      "Using NASA's Parker Solar Probe, ESA's Solar Orbiter and telescopes trained on the April 2024 eclipse, researchers found that sound waves near the sun's surface give the solar wind its first boost before magnetic waves take over. Lead researcher Yeimy Rivera said the waves \"may act like first-stage booster rockets\" [180]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "The closest pair of early black holes",
+     "paras": [
+      "Astronomers using NASA's Chandra X-ray Observatory found two supermassive black holes just 570 light-years apart, seen as they were 11.8 billion years ago, with help from the European Southern Observatory's Very Large Telescope. \"This system feels like a gift from the universe,\" said researcher Anna Barnacka [181]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Odd finds and launches",
+     "items": [
+      {
+       "t": "A shipwreck instead of a jet.",
+       "text": "Searching Lake Superior for an Air Force jet lost in 1962, the Great Lakes Shipwreck Historical Society found the *Tom Boy*, a schooner that sank in 1880 with more than 2,000 kegs of black powder [182]."
+      },
+      {
+       "t": "Lost lines of a Babylonian epic.",
+       "text": "Researchers using an AI-assisted digital library recovered 120 lost lines of the 3,000-year-old Erra Epic, in which Babylon's own god orders its destruction [183]."
+      },
+      {
+       "t": "Amazon bread.",
+       "text": "Doughy lumps found at Amazon sites turned out to be bread, one about 750 years old [184]."
+      },
+      {
+       "t": "Artemis III reshaped.",
+       "text": "NASA's Artemis III is now planned for no earlier than June 2027 as a test flight in Earth orbit, with the Moon landing moved to Artemis IV [185]."
+      },
+      {
+       "t": "Starship goes for two catches.",
+       "text": "SpaceX set Starship Flight 16 for Sunday, Dec. 20, aiming to catch both the booster and the ship with the launch tower [186]."
+      },
+      {
+       "t": "Look up.",
+       "text": "The Geminid meteor shower peaked Dec. 13 to 14, and a supermoon rises Dec. 23 [187]."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was the Senate vote to override the Epstein files veto?",
+   "options": [
+    "52 to 48",
+    "98 to 1",
+    "67 to 33",
+    "88 to 9"
+   ],
+   "a": 1,
+   "why": "The Senate voted 98 to 1, with Sen. Tommy Tuberville the only no [1]."
+  },
+  {
+   "q": "Why did the annual defense bill fail?",
+   "options": [
+    "A dispute over limits on the Iran war",
+    "A shutdown deadline",
+    "A fight over SNAP",
+    "A filibuster on judicial nominees"
+   ],
+   "a": 0,
+   "why": "Democrats sought limits on the Iran war and talks fell apart over extra military funding [3, 25]."
+  },
+  {
+   "q": "How much did the S&P 500 gain for the week?",
+   "options": [
+    "0.4%",
+    "1.2%",
+    "3.3%",
+    "5.5%"
+   ],
+   "a": 2,
+   "why": "The S&P 500 rose 3.3%. The Nasdaq rose 5.5% and the Dow 1.2% [14]."
+  },
+  {
+   "q": "When did the U.S. last see a net outflow of international migration before this year?",
+   "options": [
+    "1932",
+    "1954",
+    "1975",
+    "2009"
+   ],
+   "a": 1,
+   "why": "The Census Bureau's estimates show the first net outflow since 1954 [16]."
+  },
+  {
+   "q": "What new species did CU Boulder scientists describe?",
+   "options": [
+    "A bat",
+    "A salamander",
+    "A shrew",
+    "A pocket mouse"
+   ],
+   "a": 2,
+   "why": "Sorex miipuvuchi is a tiny shrew from Colorado's San Juan Mountains [176]."
+  },
+  {
+   "q": "Which team did the 49ers beat on Thursday night?",
+   "options": [
+    "Rams",
+    "Chargers",
+    "Chiefs",
+    "Seahawks"
+   ],
+   "a": 1,
+   "why": "San Francisco won 31 to 21 at SoFi Stadium [18]."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Trump's Epstein veto overridden by House",
+   "publisher": "Axios",
+   "date": "Dec 17, 2026",
+   "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
+  },
+  {
+   "n": 2,
+   "title": "Rebuking Trump, House votes to override Epstein veto",
+   "publisher": "Roll Call",
+   "date": "Dec 17, 2026",
+   "url": "https://rollcall.com/2026/12/17/veto-override-epstein-trump"
+  },
+  {
+   "n": 3,
+   "title": "House's vote Wednesday on the NDAA failed, 205-216",
+   "publisher": "Stars and Stripes",
+   "date": "Dec 17, 2026",
+   "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
+  },
+  {
+   "n": 4,
+   "title": "US defense bill blocked in Senate 56-42 as Iran war dispute sinks $1.15T plan",
+   "publisher": "Türkiye Today",
+   "date": "Dec 20, 2026",
+   "url": "https://www.turkiyetoday.com/world/us-defense-bill-blocked-in-senate-56-42-as-iran-war-dispute-sinks-115t-plan-3234899"
+  },
+  {
+   "n": 5,
+   "title": "Senate passes 5-year farm bill to shore up food and agriculture support",
+   "publisher": "AP (via ABC News)",
+   "date": "Dec 18, 2026",
+   "url": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505"
+  },
+  {
+   "n": 6,
+   "title": "US spy powers set for temporary extension as Congress gives final approval",
+   "publisher": "AP (via WLWT)",
+   "date": "Dec 20, 2026",
+   "url": "https://www.wlwt.com/article/us-spy-powers-temporary-extension-congress-approval/74750998"
+  },
+  {
+   "n": 7,
+   "title": "Iran Hits at Least Eight Oil Tankers in a Day (Reuters)",
+   "publisher": "gCaptain",
+   "date": "Dec 17, 2026",
+   "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/"
+  },
+  {
+   "n": 8,
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "publisher": "Al Jazeera",
+   "date": "Dec 18, 2026",
+   "url": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
+  },
+  {
+   "n": 9,
+   "title": "Doral Declaration released at G20 Miami Summit",
+   "publisher": "People's Daily Online",
+   "date": "Dec 16, 2026",
+   "url": "https://en.people.cn/n3/2026/1216/c102775-20530105.html"
+  },
+  {
+   "n": 10,
+   "title": "G20 summit day 2 highlights: Xi-Trump dinner, Doral Declaration minus Brazil",
+   "publisher": "South China Morning Post",
+   "date": "Dec 16, 2026",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378280/g20-summit-day-2-highlights-xi-trump-dinner-doral-declaration-minus-brazil-and-more"
+  },
+  {
+   "n": 11,
+   "title": "DeBriefed 18 December 2026: Targets scrapped, Guterres departs, 'useless' G20 meeting",
+   "publisher": "Carbon Brief",
+   "date": "Dec 18, 2026",
+   "url": "https://www.carbonbrief.org/debriefed-18-december-2026-targets-scrapped-guterres-departs-useless-g20-meeting"
+  },
+  {
+   "n": 12,
+   "title": "Russia and Ukraine swap hundreds more prisoners in biggest release overseen by US envoys",
+   "publisher": "AP (via OPB)",
+   "date": "Dec 16, 2026",
+   "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"
+  },
+  {
+   "n": 13,
+   "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
+   "publisher": "AP (via Anchorage Daily News)",
+   "date": "Dec 14, 2026",
+   "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/"
+  },
+  {
+   "n": 14,
+   "title": "How major US stock indexes fared Friday 12/18/2026",
+   "publisher": "AP (via La Nación)",
+   "date": "Dec 18, 2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+  },
+  {
+   "n": 15,
+   "title": "S&P 500 posts biggest two-day gain since April 2025",
+   "publisher": "StockAnalysis",
+   "date": "Dec 18, 2026",
+   "url": "https://stockanalysis.com/news/sp-500-biggest-two-day-gain-week-reversal/"
+  },
+  {
+   "n": 16,
+   "title": "The US population grew at the slowest rate ever recorded",
+   "publisher": "AP (via ABC7)",
+   "date": "Dec 18, 2026",
+   "url": "https://abc7.com/story/us-population-growth-rate-slows-amid-trump-immigration-crackdown/20173407/"
+  },
+  {
+   "n": 17,
+   "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+   "publisher": "Al Jazeera",
+   "date": "Dec 17, 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
+  },
+  {
+   "n": 18,
+   "title": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+   "publisher": "AP (via ABC7 News)",
+   "date": "Dec 18, 2026",
+   "url": "https://abc7news.com/post/brock-purdy-throws-3-tds-49ers-beat-chargers-31-21-13-1-start/20174004/"
+  },
+  {
+   "n": 19,
+   "title": "Sunday Rundown: Key takeaways from Week 14's biggest games",
+   "publisher": "theScore",
+   "date": "Dec 14, 2026",
+   "url": "https://www.thescore.com/nfl/news/3682982"
+  },
+  {
+   "n": 20,
+   "title": "Senate wraps up votes for the year, leaving defense bill behind",
+   "publisher": "Politico (via Yahoo News)",
+   "date": "Dec 20, 2026",
+   "url": "https://yahoo.com/news/politics/articles/senate-wraps-votes-leaving-defense-092709311.html"
+  },
+  {
+   "n": 21,
+   "title": "Trump vetoes Epstein bill minutes before midnight deadline",
+   "publisher": "Al Jazeera",
+   "date": "Dec 17, 2026",
+   "url": "https://aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill"
+  },
+  {
+   "n": 22,
+   "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+   "publisher": "AP (via WCAX)",
+   "date": "Dec 16, 2026",
+   "url": "https://www.wcax.com/2026/12/17/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-more-transparency/?outputType=amp"
+  },
+  {
+   "n": 23,
+   "title": "Congress overrides Trump's Epstein files veto: What happens next?",
+   "publisher": "Al Jazeera",
+   "date": "Dec 17, 2026",
+   "url": "https://aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+  },
+  {
+   "n": 24,
+   "title": "GOP overrides Trump veto in rare rebuke as Epstein Files Transparency Act 2 becomes law",
+   "publisher": "The National News Desk (via KATV)",
+   "date": "Dec 17, 2026",
+   "url": "https://katv.com/news/nation-world/gop-overrides-trump-veto-in-rare-rebuke-as-epstein-files-transparency-act-2-becomes-law"
+  },
+  {
+   "n": 25,
+   "title": "Senators work to revive NDAA with potential vote on Iran war restrictions",
+   "publisher": "Jewish Insider",
+   "date": "Dec 19, 2026",
+   "url": "https://jewishinsider.com/2026/12/senators-work-to-revive-ndaa-with-potential-vote-on-iran-war-restrictions/"
+  },
+  {
+   "n": 26,
+   "title": "Farm bill passes Senate, heads to Trump",
+   "publisher": "KOTA-TV",
+   "date": "Dec 18, 2026",
+   "url": "https://www.kotatv.com/2026/12/18/thune-ag-groups-celebrate-5-year-farm-bills-passage/"
+  },
+  {
+   "n": 27,
+   "title": "House passes spy program extension, leaving fight over Americans' privacy unresolved",
+   "publisher": "Sinclair (via WJLA)",
+   "date": "Dec 17, 2026",
+   "url": "https://wjla.com/news/nation-world/house-passes-spy-program-extension-leaving-fight-over-americans-privacy-unresolved"
+  },
+  {
+   "n": 28,
+   "title": "Hawley drops hold on health package after abortion-pill assurances",
+   "publisher": "The National News Desk (via WGXA)",
+   "date": "Dec 19, 2026",
+   "url": "https://wgxa.tv/news/nation-world/hawley-drops-hold-on-health-package-after-abortion-pill-assurances"
+  },
+  {
+   "n": 29,
+   "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
+   "publisher": "The Hill (via Yahoo News)",
+   "date": "Dec 19, 2026",
+   "url": "https://www.yahoo.com/news/politics/articles/rick-scott-places-hold-health-184328337.html"
+  },
+  {
+   "n": 30,
+   "title": "House passes revised college sports bill with limits on international athletes and coaches' buyouts",
+   "publisher": "AP (via KCTV5)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.kctv5.com/2026/12/16/house-passes-revised-college-sports-bill-with-limits-international-athletes-coaches-buyouts/?outputType=amp"
+  },
+  {
+   "n": 31,
+   "title": "House passes sweeping college sports overhaul",
+   "publisher": "Axios",
+   "date": "Dec 16, 2026",
+   "url": "https://axios.com/2026/12/16/college-sports-bill-house-republicans"
+  },
+  {
+   "n": 32,
+   "title": "Senate Confirms Texas Judge in Saturday Session While FISA Extension Hits 60-Vote Wall",
+   "publisher": "Latin Times",
+   "date": "Dec 20, 2026",
+   "url": "https://www.latintimes.com/senate-confirms-texas-judge-saturday-session-while-fisa-extension-hits-60-vote-wall-603137"
+  },
+  {
+   "n": 33,
+   "title": "Government Shutdown Averted as Senate Clears 'Skinny' Funding Bill 82-14",
+   "publisher": "ENR",
+   "date": "Dec 14, 2026",
+   "url": "https://www.enr.com/articles/64532-government-shutdown-averted-as-senate-clears-skinny-funding-bill-82-14"
+  },
+  {
+   "n": 34,
+   "title": "Supreme Court to decide constitutionality of large-capacity magazines",
+   "publisher": "SCOTUSblog",
+   "date": "Dec 16, 2026",
+   "url": "https://scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/"
+  },
+  {
+   "n": 35,
+   "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+   "publisher": "Al Jazeera",
+   "date": "Dec 17, 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test"
+  },
+  {
+   "n": 36,
+   "title": "Supreme Court to review Trump's appeal of $83M verdict for E. Jean Carroll",
+   "publisher": "CNN (via KEYT)",
+   "date": "Dec 16, 2026",
+   "url": "https://keyt.com/politics/cnn-us-politics/2026/12/16/supreme-court-to-review-trumps-appeal-of-83m-verdict-for-e-jean-carroll/"
+  },
+  {
+   "n": 37,
+   "title": "Supreme Court vacates lower court ruling finding Alabama congressional map to be racially discriminatory",
+   "publisher": "SCOTUSblog",
+   "date": "Dec 16, 2026",
+   "url": "https://scotusblog.com/2026/12/supreme-court-vacates-lower-court-ruling-finding-alabama-congressional-map-to-be-racially-discri/"
+  },
+  {
+   "n": 38,
+   "title": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+   "publisher": "AP (via KTAR)",
+   "date": "Dec 16, 2026",
+   "url": "https://ktar.com/national-news/the-supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters"
+  },
+  {
+   "n": 39,
+   "title": "SCOTUS rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+   "publisher": "AP (via ABC7 News)",
+   "date": "Dec 14, 2026",
+   "url": "https://abc7news.com/post/supreme-court-rebuffs-challenges-laws-2-states-requiring-ten-commandments-public-schools/20161870/"
+  },
+  {
+   "n": 40,
+   "title": "A very significant week at SCOTUS",
+   "publisher": "SCOTUSblog",
+   "date": "Dec 18, 2026",
+   "url": "https://scotusblog.com/2026/12/a-very-significant-week-at-scotus/"
+  },
+  {
+   "n": 41,
+   "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+   "publisher": "MPR News",
+   "date": "Dec 15, 2026",
+   "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+  },
+  {
+   "n": 42,
+   "title": "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis",
+   "publisher": "AP (via WSMV)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.wsmv.com/2026/12/15/immigration-officer-charged-shooting-death-alex-pretti-minneapolis/"
+  },
+  {
+   "n": 43,
+   "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+   "publisher": "Reuters (via The Daily Record)",
+   "date": "Dec 15, 2026",
+   "url": "https://thedailyrecord.com/2026/12/15/us-border-patrol-agent-charged-with-murder-in-alex-pretti-killing/"
+  },
+  {
+   "n": 44,
+   "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+   "publisher": "Al Jazeera",
+   "date": "Dec 16, 2026",
+   "url": "https://aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster"
+  },
+  {
+   "n": 45,
+   "title": "Trump administration is ending temporary protected status for Sudanese nationals",
+   "publisher": "AP (via PBS NewsHour)",
+   "date": "Dec 17, 2026",
+   "url": "https://pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
+  },
+  {
+   "n": 46,
+   "title": "Venezuelan nationals ask Supreme Court to deny Trump administration's request to end their protections",
+   "publisher": "SCOTUSblog",
+   "date": "Dec 18, 2026",
+   "url": "https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protec/"
+  },
+  {
+   "n": 47,
+   "title": "Judge blocks Trump's plan to fast-track deportation appeals",
+   "publisher": "Newsweek",
+   "date": "Dec 17, 2026",
+   "url": "https://newsweek.com/judge-blocks-trumps-plan-fast-track-deportation-appeals-12834509"
+  },
+  {
+   "n": 48,
+   "title": "Federal Judge Blocks Trump Administration's 10-Day Immigration Appeal Deadline",
+   "publisher": "Davis Vanguard",
+   "date": "Dec 18, 2026",
+   "url": "https://davisvanguard.org/2026/12/judge-blocks-immigration-appeal-rule/"
+  },
+  {
+   "n": 49,
+   "title": "Mortality in the United States, 2025 (NCHS Data Brief No. 581)",
+   "publisher": "CDC National Center for Health Statistics",
+   "date": "Dec 17, 2026",
+   "url": "https://www.cdc.gov/nchs/data/databriefs/db581.pdf"
+  },
+  {
+   "n": 50,
+   "title": "U.S. life expectancy hits another record, topping 79 years",
+   "publisher": "AP (via Fox19)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.fox19.com/2026/12/17/us-life-expectancy-hits-another-record-topping-79-years/"
+  },
+  {
+   "n": 51,
+   "title": "Arkansas chief justice suspended for 'irreparable harm' in bar exam scandal",
+   "publisher": "ABA Journal",
+   "date": "Dec 17, 2026",
+   "url": "https://www.abajournal.com/news/article/arkansas-chief-justice-suspended-for-irreparable-harm-in-bar-exam-scandal"
+  },
+  {
+   "n": 52,
+   "title": "Arkansas Supreme Court suspends Chief Justice Baker effective immediately",
+   "publisher": "KATV (via WJLA)",
+   "date": "Dec 17, 2026",
+   "url": "https://wjla.com/news/nation-world/arkansas-supreme-court-suspends-chief-justice-baker-effective-immediately"
+  },
+  {
+   "n": 53,
+   "title": "Oklahoma's Richard Glossip won't return to prison over killing that put him close to execution",
+   "publisher": "AP (via AZFamily)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.azfamily.com/2026/12/18/oklahomas-richard-glossip-wont-return-prison-over-killing-that-put-him-close-execution/"
+  },
+  {
+   "n": 54,
+   "title": "Former Oklahoma death row inmate Glossip avoids return to prison",
+   "publisher": "Reuters (via SRN News)",
+   "date": "Dec 17, 2026",
+   "url": "https://srnnews.com/former-oklahoma-death-row-inmate-glossip-avoids-return-to-prison/"
+  },
+  {
+   "n": 55,
+   "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro's ouster",
+   "publisher": "AP (via KTAR)",
+   "date": "Dec 18, 2026",
+   "url": "https://ktar.com/national-news/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduros-ouster-in-venezuela"
+  },
+  {
+   "n": 56,
+   "title": "US soldier convicted of wire fraud after Polymarket bet on Maduro raid",
+   "publisher": "The National",
+   "date": "Dec 18, 2026",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/18/us-soldier-convicted-of-wire-fraud-after-polymarket-bet-on-maduro-raid/"
+  },
+  {
+   "n": 57,
+   "title": "US military strike on boat in the Caribbean kills three people",
+   "publisher": "Al Jazeera",
+   "date": "Dec 18, 2026",
+   "url": "https://aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people"
+  },
+  {
+   "n": 58,
+   "title": "American men ages 18-25 will soon be automatically registered for potential draft",
+   "publisher": "Gray News (via WSMV)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.wsmv.com/2026/12/17/american-men-ages-18-25-will-soon-be-automatically-registered-potential-draft/"
+  },
+  {
+   "n": 59,
+   "title": "121.5 million holiday travelers expected even as airfares climb 14%",
+   "publisher": "Travel Market Report",
+   "date": "Dec 14, 2026",
+   "url": "https://www.travelmarketreport.com/destinations/articles/121-5-million-holiday-travelers-expected-even-as-airfares-climb-14"
+  },
+  {
+   "n": 60,
+   "title": "AAA predicts 121.5 million Americans will travel for year-end holidays",
+   "publisher": "NACS",
+   "date": "Dec 18, 2026",
+   "url": "https://www.convenience.org/stay-current/news/2026/december/18/aaa-predicts-121-5-million-americans-will-travel-for-year-end-holidays_trends"
+  },
+  {
+   "n": 61,
+   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium (Reuters)",
+   "publisher": "BOE Report",
+   "date": "Dec 18, 2026",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/"
+  },
+  {
+   "n": 62,
+   "title": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums",
+   "publisher": "AP (via KTAR)",
+   "date": "Dec 12, 2026",
+   "url": "https://ktar.com/national-news/global-leaders-head-to-miami-for-the-g20-as-questions-abound-about-relevance-of-big-global-forums"
+  },
+  {
+   "n": 63,
+   "title": "G20 leaders diverge as Trump dines with Xi (Reuters)",
+   "publisher": "Al-Monitor",
+   "date": "Dec 16, 2026",
+   "url": "https://www.al-monitor.com/originals/2026/12/g20-leaders-diverge-trump-he-dines-xi"
+  },
+  {
+   "n": 64,
+   "title": "Trump gives Xi the VIP treatment at G20, but little substance followed",
+   "publisher": "AP (via Boston 25 News)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.boston25news.com/news/politics/trump-gives-xi-vip/OZVZRBTSG452LLZSWUFAASRQOM/"
+  },
+  {
+   "n": 65,
+   "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
+   "publisher": "Kyiv Independent",
+   "date": "Dec 14, 2026",
+   "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/"
+  },
+  {
+   "n": 66,
+   "title": "Kushner hails 'great breakthrough' as Russia, Ukraine exchange 3,404 POWs (Reuters)",
+   "publisher": "South China Morning Post",
+   "date": "Dec 16, 2026",
+   "url": "https://scmp.com/news/world/russia-central-asia/article/3378341/kushner-hails-great-breakthrough-russia-ukraine-exchange-3400-pows"
+  },
+  {
+   "n": 67,
+   "title": "Zelenskiy says he is ready to step down if Russia stops the war (Reuters)",
+   "publisher": "GV Wire",
+   "date": "Dec 15, 2026",
+   "url": "https://gvwire.com/2026/12/15/zelenskiy-says-he-is-ready-to-step-down-if-russia-stops-the-war/"
+  },
+  {
+   "n": 68,
+   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+   "publisher": "Al Jazeera",
+   "date": "Dec 16, 2026",
+   "url": "https://aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war"
+  },
+  {
+   "n": 69,
+   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "publisher": "Al Jazeera",
+   "date": "Dec 17, 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
+  },
+  {
+   "n": 70,
+   "title": "Russia hits Zaporizhzhia and Kharkiv as Ukraine targets Ryazan in drone attacks",
+   "publisher": "Euronews",
+   "date": "Dec 17, 2026",
+   "url": "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks"
+  },
+  {
+   "n": 71,
+   "title": "Los líderes de la UE responden a Trump: 'Nadie quiere más la paz que Ucrania'",
+   "publisher": "Euronews (Spanish)",
+   "date": "Dec 17, 2026",
+   "url": "https://es.euronews.com/2026/12/17/los-lideres-de-la-ue-responden-a-trump-nadie-quiere-mas-la-paz-que-ucrania"
+  },
+  {
+   "n": 72,
+   "title": "Spain's likely next PM brings far right into government transition process (AFP)",
+   "publisher": "The Local Spain",
+   "date": "Dec 14, 2026",
+   "url": "https://www.thelocal.es/20261214/spains-likely-next-pm-brings-far-right-into-government-transition-process"
+  },
+  {
+   "n": 73,
+   "title": "EU, India sign free trade agreement to liberalise over 96% of bilateral exports (WAM)",
+   "publisher": "Gulf Today",
+   "date": "Dec 18, 2026",
+   "url": "https://www.gulftoday.ae/business/2026/12/18/eu-india-sign-free-trade-agreement-to-liberalise-over-96-of-bilateral-exports"
+  },
+  {
+   "n": 74,
+   "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future' (AFP)",
+   "publisher": "Al-Monitor",
+   "date": "Dec 18, 2026",
+   "url": "https://al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future"
+  },
+  {
+   "n": 75,
+   "title": "Eisenkot says IDF will remain in Gaza for a very long time",
+   "publisher": "i24NEWS",
+   "date": "Dec 18, 2026",
+   "url": "https://www.i24news.tv/en/news/israel-at-war/artc-eisenkot-says-idf-will-remain-in-gaza-for-a-very-long-time-warns-force-may-be-needed-to-disarm-hamas"
+  },
+  {
+   "n": 76,
+   "title": "Humanitarian Situation Report, 17 December 2026",
+   "publisher": "UN OCHA",
+   "date": "Dec 18, 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+  },
+  {
+   "n": 77,
+   "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+   "publisher": "Al Jazeera",
+   "date": "Dec 15, 2026",
+   "url": "https://aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+  },
+  {
+   "n": 78,
+   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "publisher": "Al Jazeera",
+   "date": "Dec 17, 2026",
+   "url": "https://aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+  },
+  {
+   "n": 79,
+   "title": "Israel voices regret after its forces kill 4 Nepalese UN peacekeepers in Syria (AFP)",
+   "publisher": "Khaleej Times",
+   "date": "Dec 17, 2026",
+   "url": "https://www.khaleejtimes.com/world/mena/israel-kills-4-nepalese-un-peacekeepers-syria-expresses-regret"
+  },
+  {
+   "n": 80,
+   "title": "Sudan's army bombs RSF paramilitary headquarters in Nyala",
+   "publisher": "Al Jazeera",
+   "date": "Dec 15, 2026",
+   "url": "https://www.aljazeera.com/amp/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+  },
+  {
+   "n": 81,
+   "title": "G7 nations concerned by reported military build-up along Sudan-Ethiopia border (Reuters)",
+   "publisher": "The Star",
+   "date": "Dec 17, 2026",
+   "url": "https://www.thestar.com.my/news/world/2026/12/17/g7-nations-concerned-by-reported-military-build-up-along-sudan-ethiopia-border"
+  },
+  {
+   "n": 82,
+   "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+   "publisher": "Al Jazeera",
+   "date": "Dec 15, 2026",
+   "url": "https://aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa"
+  },
+  {
+   "n": 83,
+   "title": "Venezuela begins releasing prisoners after president announces pardons for more than 1,000 people",
+   "publisher": "AP (via Anchorage Daily News)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.adn.com/nation-world/2026/12/15/venezuela-begins-releasing-prisoners-after-president-announces-pardons-for-more-than-1000-people/"
+  },
+  {
+   "n": 84,
+   "title": "Venezuela frees at least 225 prisoners, rights group says (Reuters)",
+   "publisher": "The Star",
+   "date": "Dec 17, 2026",
+   "url": "https://www.thestar.com.my/news/world/2026/12/17/venezuela-frees-at-least-225-prisoners-rights-group-says"
+  },
+  {
+   "n": 85,
+   "title": "Taiwan, Japan sign economic pact covering semiconductors, AI (AFP)",
+   "publisher": "Korea Times",
+   "date": "Dec 16, 2026",
+   "url": "https://koreatimes.co.kr/world/20261216/taiwan-japan-sign-economic-pact-covering-semiconductors-ai"
+  },
+  {
+   "n": 86,
+   "title": "China protests trade pact between Japan and Taiwan (PTI)",
+   "publisher": "The Week",
+   "date": "Dec 17, 2026",
+   "url": "https://www.theweek.in/wire-updates/international/2026/12/17/china-protests-trade-pact-between-japan-and-taiwan.html"
+  },
+  {
+   "n": 87,
+   "title": "North Korea again launches ballistic missile toward the sea",
+   "publisher": "AP (via CP24)",
+   "date": "Dec 16, 2026",
+   "url": "https://cp24.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea"
+  },
+  {
+   "n": 88,
+   "title": "Fact Sheet: The United States and Colombia Reach a Framework for an Agreement on Reciprocal Trade",
+   "publisher": "Office of the U.S. Trade Representative",
+   "date": "Dec 2026",
+   "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+  },
+  {
+   "n": 89,
+   "title": "How major US stock indexes fared Monday 12/14/2026",
+   "publisher": "AP (via La Nación)",
+   "date": "Dec 14, 2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
+  },
+  {
+   "n": 90,
+   "title": "How major US stock indexes fared Tuesday 12/15/2026",
+   "publisher": "AP (via La Nación)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"
+  },
+  {
+   "n": 91,
+   "title": "Dow drops 786 points as energy shares weigh despite Oracle rally",
+   "publisher": "Reuters (via Honolulu Star-Advertiser)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/dow-drops-786-points-as-energy-shares-weigh-despite-oracle-rally/"
+  },
+  {
+   "n": 92,
+   "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026",
+   "publisher": "AP (via Anchorage Daily News)",
+   "date": "Dec 16, 2026",
+   "url": "https://adn.com/business-economy/2026/12/16/wall-street-wobbles-in-mixed-trading-a-day-after-the-dow-lost-all-of-its-gain-for-2026"
+  },
+  {
+   "n": 93,
+   "title": "Chip stocks lift Wall Street; Nvidia jumps nearly 12%",
+   "publisher": "HNGN",
+   "date": "Dec 17, 2026",
+   "url": "https://www.hngn.com/articles/274162/20261217/chip-stocks-lift-wall-street-nvidia-jumps-nearly-12.htm"
+  },
+  {
+   "n": 94,
+   "title": "S&P 500 rallies as Nvidia and other AI stocks lead Wall Street higher again",
+   "publisher": "AP (via Anchorage Daily News)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.adn.com/business-economy/2026/12/17/sp-500-rallies-2-as-nvidia-and-other-ai-stocks-lead-wall-street-higher-again/"
+  },
+  {
+   "n": 95,
+   "title": "How major US stock indexes fared Wednesday 12/16/2026",
+   "publisher": "AP (via La Nación)",
+   "date": "Dec 16, 2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/"
+  },
+  {
+   "n": 96,
+   "title": "How major US stock indexes fared Thursday 12/17/2026",
+   "publisher": "AP (via La Nación)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/"
+  },
+  {
+   "n": 97,
+   "title": "Producer prices dropped 0.1% last month on plunging energy prices",
+   "publisher": "AP (via Chattanooga Times Free Press)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.timesfreepress.com/news/2026/dec/15/producer-prices-dropped-0-1-last-month-on-plunging-energy-prices-but-inflation-remains-high/"
+  },
+  {
+   "n": 98,
+   "title": "Consumer prices up 3.7 percent over the year ended November 2026",
+   "publisher": "U.S. Bureau of Labor Statistics",
+   "date": "Dec 17, 2026",
+   "url": "https://www.bls.gov/opub/ted/2026/consumer-prices-up-3-7-percent-over-the-year-ended-november-2026.htm"
+  },
+  {
+   "n": 99,
+   "title": "US applications for jobless benefits fall to 181,000",
+   "publisher": "AP (via WSB-TV)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.wsbtv.com/news/business/us-applications/BX3G3FQWHEY5LKTJX7XRLKXJIY/?outputType=amp"
+  },
+  {
+   "n": 100,
+   "title": "U.S. stocks close higher, extending rebound for 3rd session",
+   "publisher": "Xinhua (via The Star)",
+   "date": "Dec 19, 2026",
+   "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+  },
+  {
+   "n": 101,
+   "title": "Federal Reserve issues FOMC statement",
+   "publisher": "Federal Reserve",
+   "date": "Dec 9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "n": 102,
+   "title": "Fed delivers 25bp hike at final meeting of 2026",
+   "publisher": "Central Banking",
+   "date": "Dec 2026",
+   "url": "https://www.centralbanking.com/node/7978186"
+  },
+  {
+   "n": 103,
+   "title": "The Employment Situation, November 2026",
+   "publisher": "U.S. Bureau of Labor Statistics",
+   "date": "Dec 4, 2026",
+   "url": "https://www.bls.gov/news.Release/empsit.htm"
+  },
+  {
+   "n": 104,
+   "title": "Brent and US crude fall 1.9% to four-month lows",
+   "publisher": "The Nation (Reuters)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.nationthailand.com/news/world/40074689"
+  },
+  {
+   "n": 105,
+   "title": "Dow adds 600 points as stocks secure weekly wins",
+   "publisher": "Schaeffer's (via Finviz)",
+   "date": "Dec 18, 2026",
+   "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+  },
+  {
+   "n": 106,
+   "title": "Oracle's cloud revenue jumps 80%, helping it to another solid earnings beat",
+   "publisher": "SiliconANGLE",
+   "date": "Dec 14, 2026",
+   "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
+  },
+  {
+   "n": 107,
+   "title": "Oracle spends $30.8bn in a quarter and says it is fully funded to 2030",
+   "publisher": "The Next Web",
+   "date": "Dec 15, 2026",
+   "url": "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus"
+  },
+  {
+   "n": 108,
+   "title": "Micron Technology fiscal Q1 2027 results (press release, Form 8-K Exhibit 99.1)",
+   "publisher": "Micron Technology / SEC",
+   "date": "Dec 17, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+  },
+  {
+   "n": 109,
+   "title": "Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours",
+   "publisher": "StockAnalysis",
+   "date": "Dec 17, 2026",
+   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+  },
+  {
+   "n": 110,
+   "title": "NIKE, Inc. reports fiscal 2027 second quarter results",
+   "publisher": "Business Wire (via Finviz)",
+   "date": "Dec 17, 2026",
+   "url": "https://finviz.com/news/435029/nike-inc-reports-fiscal-2027-second-quarter-results"
+  },
+  {
+   "n": 111,
+   "title": "Jack Dorsey's Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "publisher": "The Block",
+   "date": "Dec 18, 2026",
+   "url": "https://theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
+  },
+  {
+   "n": 112,
+   "title": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+   "publisher": "Reuters (via News-Tribune)",
+   "date": "Dec 15, 2026",
+   "url": "https://www.newstribune.com/news/2026/dec/15/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/"
+  },
+  {
+   "n": 113,
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "publisher": "TechCrunch",
+   "date": "Dec 15, 2026",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  {
+   "n": 114,
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "publisher": "NPR (via OPB)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/"
+  },
+  {
+   "n": 115,
+   "title": "Google settles with FTC for $1B, allows parents, schools opt out of AI mode for children",
+   "publisher": "The National News Desk (via KUTV)",
+   "date": "Dec 16, 2026",
+   "url": "https://kutv.com/news/nation-world/google-settles-with-ftc-for-1b-allows-parents-schools-opt-out-of-ai-mode-for-children-gemini-chatbot-coppa-rrt"
+  },
+  {
+   "n": 116,
+   "title": "Google agrees to allow schools to turn off AI features in $1B settlement",
+   "publisher": "Fox Business",
+   "date": "Dec 16, 2026",
+   "url": "https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement.amp"
+  },
+  {
+   "n": 117,
+   "title": "Introducing Gemini Helium",
+   "publisher": "Google",
+   "date": "Dec 18, 2026",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "n": 118,
+   "title": "Gemini Helium",
+   "publisher": "9to5Google",
+   "date": "Dec 18, 2026",
+   "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+  },
+  {
+   "n": 119,
+   "title": "Google launches Gemini Helium, steps up AI model cadence",
+   "publisher": "Constellation Research",
+   "date": "Dec 18, 2026",
+   "url": "https://www.constellationr.com/insights/news/google-launches-gemini-helium-steps-ai-model-cadence"
+  },
+  {
+   "n": 120,
+   "title": "Jeffries unveils Democrats' AI bill of rights framework",
+   "publisher": "Roll Call",
+   "date": "Dec 16, 2026",
+   "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+  },
+  {
+   "n": 121,
+   "title": "Can Democrats and Trump find common ground on AI regulation?",
+   "publisher": "CBS12 (Sinclair)",
+   "date": "Dec 17, 2026",
+   "url": "https://cbs12.com/news/nation-world/can-democrats-and-trump-find-common-ground-on-ai-regulation-encryption-recursive-self-improvement-data-centers"
+  },
+  {
+   "n": 122,
+   "title": "Stolen Nvidia chips recovered in California",
+   "publisher": "AP (via Boston Globe)",
+   "date": "Dec 16, 2026",
+   "url": "https://www.bostonglobe.com/2026/12/16/business/stolen-nvidia-chips-california/"
+  },
+  {
+   "n": 123,
+   "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
+   "publisher": "FreightWaves",
+   "date": "Dec 2026",
+   "url": "https://freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two"
+  },
+  {
+   "n": 124,
+   "title": "Strong earthquake in northwest China kills at least 62 people",
+   "publisher": "AP (via Scripps News)",
+   "date": "Dec 14, 2026",
+   "url": "https://www.scrippsnews.com/science-and-tech/natural-disasters/strong-earthquake-in-northwest-china-kills-at-least-62-people"
+  },
+  {
+   "n": 125,
+   "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+   "publisher": "AP (via WSB-TV)",
+   "date": "Dec 18, 2026",
+   "url": "https://www.wsbtv.com/news/world/quake-recording/NV6FAQA4HI3OXKH5MSYUXZU4RM/"
+  },
+  {
+   "n": 126,
+   "title": "M4.5+ Earthquakes, Past Week",
+   "publisher": "U.S. Geological Survey",
+   "date": "Dec 19, 2026",
+   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
+  },
+  {
+   "n": 127,
+   "title": "Magnitude 7.2 earthquake hits off Japan's Hokkaido coast, tsunami advisory issued",
+   "publisher": "Times of Oman",
+   "date": "Dec 18, 2026",
+   "url": "https://timesofoman.com/article/180537-magnitude-72-earthquake-hits-off-japans-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance"
+  },
+  {
+   "n": 128,
+   "title": "Atmospheric river to bring heavy rain, flooding risk and Cascade snow to Washington and Oregon",
+   "publisher": "Watchers.news",
+   "date": "Dec 17, 2026",
+   "url": "https://watchers.news/2026/12/17/pacific-northwest-atmospheric-river-flood-risk/"
+  },
+  {
+   "n": 129,
+   "title": "Seattle forecast: Active weather pattern brings week of rain, mountain snow",
+   "publisher": "FOX 13 Seattle",
+   "date": "Dec 16, 2026",
+   "url": "https://www.fox13seattle.com/weather/active-weather-pattern-brings-week-full-rain-mountain-snow"
+  },
+  {
+   "n": 130,
+   "title": "Mudslide kills at least 19 in Peruvian Andes (AFP)",
+   "publisher": "EWN",
+   "date": "Dec 18, 2026",
+   "url": "https://www.ewn.co.za/2026/12/18/mudslide-kills-at-least-19-in-peruvian-andes"
+  },
+  {
+   "n": 131,
+   "title": "Landslide in Peru's Andean region kills at least 13",
+   "publisher": "Al Jazeera",
+   "date": "Dec 17, 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13"
+  },
+  {
+   "n": 132,
+   "title": "Second winter storm threatens central China after more than 830 flight cancellations",
+   "publisher": "Watchers.news",
+   "date": "Dec 17, 2026",
+   "url": "https://watchers.news/2026/12/17/china-second-winter-storm-heavy-snow-freezing-rain/"
+  },
+  {
+   "n": 133,
+   "title": "Earth experienced warmest November on record: NOAA",
+   "publisher": "ABC News / Good Morning America",
+   "date": "Dec 10, 2026",
+   "url": "https://www.goodmorningamerica.com/news/story/earth-experienced-warmest-november-record-noaa-138793613"
+  },
+  {
+   "n": 134,
+   "title": "Seattle's plan to increase housing construction clears key hurdle",
+   "publisher": "KUOW",
+   "date": "Dec 17, 2026",
+   "url": "https://www.kuow.org/topics/politics/2026-12-17/seattles-plan-to-increase-housing-construction-clears-key-hurdle"
+  },
+  {
+   "n": 135,
+   "title": "NBA's return to Seattle inches closer, but still isn't final",
+   "publisher": "KUOW",
+   "date": "Dec 16, 2026",
+   "url": "https://www.kuow.org/sports/2026-12-16/nbas-return-to-seattle-inches-closer-but-still-isnt-final"
+  },
+  {
+   "n": 136,
+   "title": "Microsoft restores Azure storage after outage disrupts flights, school software and business apps",
+   "publisher": "GeekWire",
+   "date": "Dec 13, 2026",
+   "url": "https://geekwire.com/2026/microsoft-restores-azure-storage-after-outage-disrupts-flights-school-software-and-business-apps"
+  },
+  {
+   "n": 137,
+   "title": "Google's AI traffic light project now covers 44 Seattle intersections, saving drivers 86K hours a year",
+   "publisher": "GeekWire",
+   "date": "Dec 17, 2026",
+   "url": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/"
+  },
+  {
+   "n": 138,
+   "title": "Seattle school merger news starts to leak ahead of announcement",
+   "publisher": "KUOW",
+   "date": "Dec 16, 2026",
+   "url": "https://www.kuow.org/education/2026-12-16/seattle-school-merger-news-starts-to-leak-ahead-of-announcement"
+  },
+  {
+   "n": 139,
+   "title": "Research from UW Nobel laureate David Baker among publications flagged by AI for errors",
+   "publisher": "GeekWire",
+   "date": "Dec 16, 2026",
+   "url": "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/"
+  },
+  {
+   "n": 140,
+   "title": "BART became the Bay Area's unlikely success story",
+   "publisher": "The San Francisco Standard",
+   "date": "Dec 14, 2026",
+   "url": "https://sfstandard.com/2026/12/14/bart-became-bay-area-s-unlikely-success-story/"
+  },
+  {
+   "n": 141,
+   "title": "Interview: Mayor Lurie says AI firms can't repeat 2010s tech playbook",
+   "publisher": "Mission Local",
+   "date": "Dec 17, 2026",
+   "url": "https://missionlocal.org/2026/12/mayor-daniel-lurie-interview-housing-ai-tech/"
+  },
+  {
+   "n": 142,
+   "title": "Mayor Lurie wants voters to change San Francisco homeless fund",
+   "publisher": "Mission Local",
+   "date": "Dec 14, 2026",
+   "url": "https://missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c/"
+  },
+  {
+   "n": 143,
+   "title": "Mayor Lurie uses 'vanity statistic' for traffic deaths, safety advocate says",
+   "publisher": "Mission Local",
+   "date": "Dec 18, 2026",
+   "url": "https://missionlocal.org/2026/12/sf-traffic-deaths-increase-among-vulnerable-road-users-in-2026/"
+  },
+  {
+   "n": 144,
+   "title": "Boeing to lay off more than 800 employees across Washington state",
+   "publisher": "The Everett Herald",
+   "date": "Dec 14, 2026",
+   "url": "https://www.heraldnet.com/2026/12/14/boeing-to-lay-off-more-than-800-employees-across-washington-state/"
+  },
+  {
+   "n": 145,
+   "title": "Boeing layoffs hit 835 WA workers as 737 output slows",
+   "publisher": "FOX 13 Seattle",
+   "date": "Dec 14, 2026",
+   "url": "https://www.fox13seattle.com/news/boeing-layoffs-wa-737"
+  },
+  {
+   "n": 146,
+   "title": "DOL Issues Final Rule to Raise H-1B Wage Requirements",
+   "publisher": "SHRM",
+   "date": "Dec 11, 2026",
+   "url": "https://www.shrm.org/topics-tools/news/talent-acquisition/dol-final-rule-to-raise-h-1b-wage-requirements"
+  },
+  {
+   "n": 147,
+   "title": "Dead or Alive: Where the H-1B Payment and Proposed H-1B and OPT Fees Stand",
+   "publisher": "National Law Review",
+   "date": "Dec 17, 2026",
+   "url": "https://natlawreview.com/article/dead-or-alive-where-h-1b-payment-and-proposed-h-1b-and-opt-fees-stand"
+  },
+  {
+   "n": 148,
+   "title": "AI may impact 874,600 Washington jobs, but state still projects growth for software developers",
+   "publisher": "GeekWire",
+   "date": "Dec 14, 2026",
+   "url": "https://www.geekwire.com/2026/study-ai-may-impact-1-in-4-washington-jobs-yet-state-projects-growth-for-software-developers/"
+  },
+  {
+   "n": 149,
+   "title": "Study Finds AI May Affect 1 in 4 Jobs in Washington",
+   "publisher": "Washington State Standard",
+   "date": "Dec 13, 2026",
+   "url": "https://washingtonstatestandard.com/2026/12/13/study-finds-ai-may-affect-1-in-4-jobs-in-washington/"
+  },
+  {
+   "n": 150,
+   "title": "Bay Area tech companies slash 447 jobs in Silicon Valley",
+   "publisher": "KQED",
+   "date": "Dec 8, 2026",
+   "url": "https://www.kqed.org/news/12113027/bay-area-tech-companies-slash-447-jobs-in-silicon-valley"
+  },
+  {
+   "n": 151,
+   "title": "Intel continues layoffs with cuts to its IT department",
+   "publisher": "Tom's Hardware",
+   "date": "Nov 19, 2026",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-continues-layoffs-with-cuts-to-its-it-department-hundreds-of-employees-reportedly-affected-companys-workforce-reduced-by-27-800-under-lip-bu-tan"
+  },
+  {
+   "n": 152,
+   "title": "Microsoft's buyout offer to 60,000 employees closes December 9 in the US",
+   "publisher": "StockAnalysis",
+   "date": "Dec 3, 2026",
+   "url": "https://stockanalysis.com/news/microsoft-buyout-offer-deadline-60000-employees/"
+  },
+  {
+   "n": 153,
+   "title": "Recap: Rams fall 27-12 to the 49ers at Levi's Stadium (Spanish)",
+   "publisher": "TheRams.com",
+   "date": "Dec 13, 2026",
+   "url": "https://www.therams.com/news/recap-del-juego-los-rams-caen-27-12-ante-los-49ers-el-levis-stadium-semana-14"
+  },
+  {
+   "n": 154,
+   "title": "Ji'Ayir Brown records four straight games with an INT: stats and facts from LARvsSF",
+   "publisher": "49ers.com",
+   "date": "Dec 14, 2026",
+   "url": "https://www.49ers.com/news/ji-ayir-brown-records-four-straight-games-with-an-int-defense-allows-zero-tds-stats-and-facts-from-larvssf"
+  },
+  {
+   "n": 155,
+   "title": "McCaffrey reaches fifth-most TDs in franchise history: stats and facts from SFvsLAC",
+   "publisher": "49ers.com",
+   "date": "Dec 18, 2026",
+   "url": "https://www.49ers.com/news/mccaffrey-reaches-fifth-most-tds-scored-in-franchise-history-stats-and-facts-from-sfvslac"
+  },
+  {
+   "n": 156,
+   "title": "49ers-Chargers takeaways: Purdy passer rating record",
+   "publisher": "The San Francisco Standard",
+   "date": "Dec 17, 2026",
+   "url": "https://sfstandard.com/2026/12/17/49ers-chargers-takeaways-purdy-passer-rating-record/"
+  },
+  {
+   "n": 157,
+   "title": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+   "publisher": "ESPN (via ABC7 News)",
+   "date": "Dec 18, 2026",
+   "url": "https://abc7news.com/post/mvp-leader-brock-purdy-49ers-deliver-jolt-chargers/20174006/"
+  },
+  {
+   "n": 158,
+   "title": "49ers Observations: Purdy win vs. Chargers",
+   "publisher": "NBC Sports Bay Area",
+   "date": "Dec 18, 2026",
+   "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-win-analysis-los-angeles-chargers/1989447/"
+  },
+  {
+   "n": 159,
+   "title": "Evans injures Achilles in other leg during 49ers win over Chargers",
+   "publisher": "AP (via TSN)",
+   "date": "Dec 18, 2026",
+   "url": "https://www.tsn.ca/nfl/article/evans-injures-achilles-in-other-leg-during-49ers-win-over-chargers/"
+  },
+  {
+   "n": 160,
+   "title": "Amid MLB lockout, Giants trade two minor league players to Yankees",
+   "publisher": "NBC Bay Area",
+   "date": "Dec 14, 2026",
+   "url": "https://www.nbcbayarea.com/mlb/san-francisco-giants/new-york-yankees-minor-league-trade/4191069/"
+  },
+  {
+   "n": 161,
+   "title": "Giants add closer Jansen on free-agent deal",
+   "publisher": "MLB.com",
+   "date": "Dec 1, 2026",
+   "url": "https://www.mlb.com/cubs/news/kenley-jansen-giants-contract"
+  },
+  {
+   "n": 162,
+   "title": "MLB, union don't discuss key salary cap proposal in final bargaining of 2026",
+   "publisher": "AP (via TSN)",
+   "date": "Dec 17, 2026",
+   "url": "https://www.tsn.ca/mlb/article/mlb-union-dont-discuss-key-salary-cap-proposal-in-final-bargaining-of-2026/"
+  },
+  {
+   "n": 163,
+   "title": "MLB lockout holiday break narrows window to save full season",
+   "publisher": "Front Office Sports",
+   "date": "Dec 18, 2026",
+   "url": "https://frontofficesports.com/article/mlb-lockout-holiday-break-narrows-window-to-save-full-season/"
+  },
+  {
+   "n": 164,
+   "title": "Josh Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+   "publisher": "ESPN",
+   "date": "Dec 19, 2026",
+   "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams"
+  },
+  {
+   "n": 165,
+   "title": "College Football Playoff bracket: full schedule, scores 2026-27",
+   "publisher": "CBS Sports",
+   "date": "Dec 19, 2026",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
+  },
+  {
+   "n": 166,
+   "title": "CFP scores: Miami holds off Texas Tech in double-OT",
+   "publisher": "Yahoo Sports",
+   "date": "Dec 19, 2026",
+   "url": "https://sports.yahoo.com/college-football/live/college-football-playoff-scores-results-miami-holds-off-texas-tech-in-wild-double-overtime-win-to-wrap-up-first-round-051106181.html"
+  },
+  {
+   "n": 167,
+   "title": "2026-27 college football bowl game schedule, scores",
+   "publisher": "NCAA.com",
+   "date": "Dec 19, 2026",
+   "url": "https://www.ncaa.com/news/football/article/2026-12-19/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+  },
+  {
+   "n": 168,
+   "title": "Starting 5 (Dec. 13 games)",
+   "publisher": "NBA.com",
+   "date": "Dec 14, 2026",
+   "url": "https://www.nba.com/news/starting-5-december-14-2026"
+  },
+  {
+   "n": 169,
+   "title": "NBA power rankings: Knicks rising, 76ers falling",
+   "publisher": "Bleacher Report",
+   "date": "Dec 18, 2026",
+   "url": "https://bleacherreport.com/articles/25546237-new-nba-power-rankings-new-york-knicks-rising-philadelphia-76ers-falling"
+  },
+  {
+   "n": 170,
+   "title": "'Dunesday' draws crowds to cinemas for epic box office battle (Reuters)",
+   "publisher": "GV Wire",
+   "date": "Dec 18, 2026",
+   "url": "https://gvwire.com/2026/12/18/dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle/"
+  },
+  {
+   "n": 171,
+   "title": "Avengers: Doomsday breaks Thursday preview record",
+   "publisher": "Laughing Place",
+   "date": "Dec 19, 2026",
+   "url": "https://www.laughingplace.com/disney-entertainment/avengers-doomsday-box-office/"
+  },
+  {
+   "n": 172,
+   "title": "Avengers: Doomsday box office: record previews",
+   "publisher": "Yahoo Entertainment",
+   "date": "Dec 18, 2026",
+   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-box-office-record-141723180.html"
+  },
+  {
+   "n": 173,
+   "title": "Weekend Preview: Avengers: Doomsday x Dune: Part Three and a record-breaking weekend",
+   "publisher": "BoxOfficePro",
+   "date": "Dec 16, 2026",
+   "url": "https://boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+  },
+  {
+   "n": 174,
+   "title": "Zero A.D. weekend box office, December 13, 2026",
+   "publisher": "Seat42F",
+   "date": "Dec 14, 2026",
+   "url": "https://seat42f.com/zero-ad-weekend-box-office-december-13-2026/"
+  },
+  {
+   "n": 175,
+   "title": "Zero A.D.: The Birth of Christ beats Sunrise on the Reaping",
+   "publisher": "BigScreen",
+   "date": "Dec 14, 2026",
+   "url": "https://www.bigscreen.com/j/Zero-A.D.-The-Birth-of-Christ-Beats-Sunrise-on-the-Reaping/8531"
+  },
+  {
+   "n": 176,
+   "title": "CU scientists discover new shrew species",
+   "publisher": "CU Boulder Today",
+   "date": "Dec 15, 2026",
+   "url": "https://www.colorado.edu/today/node/57278"
+  },
+  {
+   "n": 177,
+   "title": "Tiny shrew discovered in Colorado mountains makes scientific history",
+   "publisher": "Axios Boulder",
+   "date": "Dec 15, 2026",
+   "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"
+  },
+  {
+   "n": 178,
+   "title": "A teensy, furry shrew is the United States' first brand-new land mammal species in 88 years",
+   "publisher": "Smithsonian Magazine",
+   "date": "Dec 17, 2026",
+   "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/"
+  },
+  {
+   "n": 179,
+   "title": "Naked mole-rats just got weirder: they can breathe partly through their skin",
+   "publisher": "Smithsonian Magazine",
+   "date": "Dec 18, 2026",
+   "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/"
+  },
+  {
+   "n": 180,
+   "title": "Astronomers have discovered a new energy source driving the solar wind",
+   "publisher": "Smithsonian Astrophysical Observatory (Smithsonian Magazine)",
+   "date": "Dec 14, 2026",
+   "url": "https://www.smithsonianmag.com/blogs/smithsonian-astrophysical-observatory/2026/12/14/astronomers-have-discovered-a-new-energy-source-driving-the-solar-wind/"
+  },
+  {
+   "n": 181,
+   "title": "Two supermassive black holes from the early cosmos are just 570 light-years apart",
+   "publisher": "Smithsonian Magazine",
+   "date": "Dec 17, 2026",
+   "url": "https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/"
+  },
+  {
+   "n": 182,
+   "title": "Researchers went looking for a lost Air Force jet at the bottom of Lake Superior and found a 145-year-old shipwreck",
+   "publisher": "Smithsonian Magazine",
+   "date": "Dec 18, 2026",
+   "url": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/"
+  },
+  {
+   "n": 183,
+   "title": "Researchers recovered 120 lost lines of a 3,000-year-old Babylonian epic poem",
+   "publisher": "Smithsonian Magazine",
+   "date": "Dec 17, 2026",
+   "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/"
+  },
+  {
+   "n": 184,
+   "title": "Archaeologists kept finding mysterious doughy blobs in the Amazon. They turned out to be centuries-old bread",
+   "publisher": "Smithsonian Magazine",
+   "date": "Dec 14, 2026",
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/"
+  },
+  {
+   "n": 185,
+   "title": "Artemis III December 2026 update",
+   "publisher": "BBC Sky at Night Magazine",
+   "date": "Dec 18, 2026",
+   "url": "https://www.skyatnightmagazine.com/news/artemis-iii-december-2026-update"
+  },
+  {
+   "n": 186,
+   "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+   "publisher": "Space Launch Schedule (via Ars Technica)",
+   "date": "Dec 14, 2026",
+   "url": "https://www.spacelaunchschedule.com/space-news/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+  },
+  {
+   "n": 187,
+   "title": "December stargazing: two meteor showers, the most super of moons, and winter begins",
+   "publisher": "Popular Science",
+   "date": "Dec 2026",
+   "url": "https://www.popsci.com/science/skygazing-guide-december-2026/"
+  }
+ ]
+}

@@ -1,3 +1,22 @@
 {
-  "issues": []
+  "issues": [
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "weekOf": "Dec 13 to 19, 2026",
+      "title": "Congress overrides Trump on the Epstein files as Iran hits Gulf tankers",
+      "dek": "Lawmakers forced a second Epstein records law past a veto, the defense bill collapsed over the Iran war, and Iran struck a record number of oil tankers. Stocks swung from a two-day slide to their best two-day run since April 2025.",
+      "accent": "#a4262c",
+      "minutes": 30,
+      "bullets": [
+        "Congress overrides Epstein files veto",
+        "Defense bill fails over Iran war",
+        "Iran hits record number of tankers",
+        "Trump hosts G20 at Doral",
+        "Record Russia-Ukraine prisoner swap",
+        "49ers clinch NFC West at 13 and 1"
+      ],
+      "file": "world/2026-12-20.json"
+    }
+  ]
 }
