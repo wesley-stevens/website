@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
     // where detail matters (banners, project cards, project page images).
     qualities: [75, 90],
   },
+  // The resume was renamed so browsers save it as WesleyStevens_resume.pdf; keep
+  // old links to /resume.pdf working.
+  async redirects() {
+    return [{ source: "/resume.pdf", destination: "/WesleyStevens_resume.pdf", permanent: false }];
+  },
 };
 
 export default nextConfig;
