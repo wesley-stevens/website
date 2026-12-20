@@ -1,0 +1,629 @@
+{
+ "id": "2026-12-17",
+ "date": "2026-12-17",
+ "title": "The Liberator's Borrowed Shirt",
+ "dek": "On December 17, 1830, the man who had helped free six future countries from Spain died in a stranger's house. He was 47, he was on his way out of the country, and the shirt they buried him in belonged to someone else.",
+ "yearLabel": "1830",
+ "year": 1830,
+ "region": "Central and South America and the Caribbean",
+ "place": "Santa Marta, Colombia",
+ "themes": [
+  "Influential people",
+  "Turning points",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#8a6110",
+ "accent2": "#1f3f73",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='bolivar-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='190' fill='url(#bolivar-sky)'/>\n<circle class='glow' cx='64' cy='112' r='17' opacity='.9'/>\n<path class='far' d='M70 140 L118 96 L140 108 L186 52 L214 78 L238 60 L286 104 L318 88 L400 132 V170 H70 Z'/>\n<path class='paper' opacity='.85' d='M186 52 L170 72 L180 69 L188 78 L196 68 L208 73 Z'/><path class='paper' opacity='.85' d='M238 60 L225 70 L234 70 L242 79 L248 69 Z'/>\n<rect class='water' y='136' width='160' height='44'/>\n<rect class='water-hi' x='44' y='142' width='42' height='2' rx='1'/><rect class='water-hi' x='52' y='149' width='26' height='2' rx='1'/><rect class='water-hi' x='10' y='158' width='36' height='2' rx='1'/><rect class='water-hi' x='96' y='154' width='30' height='2' rx='1'/>\n<g><path class='ink' d='M14 134 H52 L47 142 H19 Z'/><rect class='ink' x='24' y='106' width='1.6' height='28'/><rect class='ink' x='39' y='104' width='1.6' height='30'/><path class='paper' d='M18 109 H32 L34 119 H16 Z M17 121 H33 L34 131 H16 Z M33 107 H47 L49 118 H35 Z M34 120 H48 L49 131 H35 Z'/></g>\n<path class='far' d='M100 178 Q180 150 400 158 V200 H100 Z'/>\n<path class='house' d='M0 180 Q120 164 400 186 V240 H0 Z'/>\n<path class='fg' d='M0 204 Q160 184 400 200 V240 H0 Z'/>\n<rect class='paper' x='196' y='146' width='164' height='46'/>\n<path class='roof' d='M186 147 L214 120 H342 L370 147 Z'/>\n<rect class='acc' x='190' y='146' width='176' height='3'/>\n<path class='roof' d='M206 190 V166 Q217 152 228 166 V190 Z'/><path class='glow' d='M236 190 V166 Q247 152 258 166 V190 Z'/><path class='glow' d='M266 190 V166 Q277 152 288 166 V190 Z'/><path class='roof' d='M296 190 V166 Q307 152 318 166 V190 Z'/><path class='roof' d='M326 190 V166 Q337 152 348 166 V190 Z'/>\n<rect class='wood' x='238' y='180' width='48' height='3'/><path class='paper' d='M240 180 Q240 174 246 174 H258 V180 Z'/><circle class='ink' cx='251' cy='172.5' r='3'/><path class='acc' d='M256 180 Q262 172 284 176 V180 Z'/>\n<rect class='paper' x='258' y='158' width='8' height='32'/>\n<rect class='wood' x='196' y='190' width='164' height='4'/>\n<g class='ink' transform='translate(180 206) scale(1.0)'><circle cx='0' cy='-25' r='3.4'/><path d='M-4.5 -20 Q0 -23 4.5 -20 L5.5 -8 L3.5 0 H0.8 L0 -8 L-0.8 0 H-3.5 L-5.5 -8 Z'/><path d='M-6.5 -26.5 Q0 -35 6.5 -26.5 Z'/></g><g class='ink' transform='translate(166 210) scale(1.08)'><circle cx='0' cy='-25' r='3.4'/><path d='M-4.5 -20 Q0 -23 4.5 -20 L5.5 -8 L3.5 0 H0.8 L0 -8 L-0.8 0 H-3.5 L-5.5 -8 Z'/><path d='M-6.5 -26.5 Q0 -35 6.5 -26.5 Z'/></g><g class='ink' transform='translate(148 207) scale(1.0)'><circle cx='0' cy='-25' r='3.4'/><path d='M-4.5 -20 Q0 -23 4.5 -20 L5.5 -8 L3.5 0 H0.8 L0 -8 L-0.8 0 H-3.5 L-5.5 -8 Z'/></g><g class='ink' transform='translate(300 206) scale(1.0)'><circle cx='0' cy='-25' r='3.4'/><path d='M-4.5 -20 Q0 -23 4.5 -20 L5.5 -8 L3.5 0 H0.8 L0 -8 L-0.8 0 H-3.5 L-5.5 -8 Z'/><path d='M-6.5 -26.5 Q0 -35 6.5 -26.5 Z'/></g>\n<path class='wood' d='M113.125 212 Q115 170.0 119.45 128 L122.9 128 Q119 170.0 119.45 212 Z'/><g class='fg' transform='translate(120.6 128) scale(1.15)'><path d='M0 0 Q-14 -14 -30 -2 Q-14 -7 0 3 Z'/><path d='M0 0 Q14 -14 30 -2 Q14 -7 0 3 Z'/><path d='M0 0 Q-20 -2 -24 16 Q-12 4 2 3 Z'/><path d='M0 0 Q20 -2 24 16 Q12 4 -2 3 Z'/><path d='M0 1 Q-8 -20 -18 -22 Q-4 -18 3 1 Z'/><path d='M0 1 Q8 -20 18 -22 Q4 -18 -3 1 Z'/></g><path class='wood' d='M377.0 214 Q379 165.0 383.6 116 L387.2 116 Q383 165.0 383.6 214 Z'/><g class='fg' transform='translate(384.8 116) scale(1.2)'><path d='M0 0 Q-14 -14 -30 -2 Q-14 -7 0 3 Z'/><path d='M0 0 Q14 -14 30 -2 Q14 -7 0 3 Z'/><path d='M0 0 Q-20 -2 -24 16 Q-12 4 2 3 Z'/><path d='M0 0 Q20 -2 24 16 Q12 4 -2 3 Z'/><path d='M0 1 Q-8 -20 -18 -22 Q-4 -18 3 1 Z'/><path d='M0 1 Q8 -20 18 -22 Q4 -18 -3 1 Z'/></g><path class='wood' d='M89.875 216 Q91 187.0 94.55 158 L97.1 158 Q95 187.0 94.55 216 Z'/><g class='fg' transform='translate(95.4 158) scale(0.85)'><path d='M0 0 Q-14 -14 -30 -2 Q-14 -7 0 3 Z'/><path d='M0 0 Q14 -14 30 -2 Q14 -7 0 3 Z'/><path d='M0 0 Q-20 -2 -24 16 Q-12 4 2 3 Z'/><path d='M0 0 Q20 -2 24 16 Q12 4 -2 3 Z'/><path d='M0 1 Q-8 -20 -18 -22 Q-4 -18 3 1 Z'/><path d='M0 1 Q8 -20 18 -22 Q4 -18 -3 1 Z'/></g>\n<path class='acc' d='M0 232 Q30 218 62 226 Q96 216 130 228 Q170 220 210 231 Q260 221 310 231 Q360 222 400 230 V240 H0 Z' opacity='.55'/>\n</svg>",
+ "heroAlt": "Illustration: a white hacienda with an arched porch at dusk. A sick man lies in bed in a lit archway while officers wait outside. Palms, a sailing ship and snow-capped mountains stand behind.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "47",
+     "l": "Bolívar's age when he died"
+    },
+    {
+     "v": "3,960 m",
+     "l": "height of the pass his army crossed in 1819"
+    },
+    {
+     "v": "27 days",
+     "l": "for news of a friend's murder to reach him"
+    },
+    {
+     "v": "12 years",
+     "l": "before his home city took his body back"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A patient arrives by sea",
+   "paras": [
+    "On the evening of December 1, 1830, a small ship called the Manuel reached Santa Marta, on the Caribbean coast of what is now Colombia. The passenger was too weak to walk, so he was carried ashore in a chair. A general sent for the local doctor, a Frenchman from Normandy named **Alejandro Próspero Révérend**.",
+    "The patient was **Simón Bolívar**. Eleven months earlier he had been president of a republic that covered today's Colombia, Venezuela, Ecuador and Panama. Now he had no office, and he had been trying to reach Europe. On December 6 a carriage took him to San Pedro Alejandrino, a sugar estate outside town. Its owner, Joaquín de Mier, was a Spaniard, from the nation Bolívar had spent his adult life fighting.",
+    "Révérend wrote 33 medical bulletins in 17 days. They are the reason we can follow the end of Bolívar's life almost hour by hour. To see why he was dying there, start in Caracas."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-17/deathbed-painting-1883.jpg",
+   "caption": "The Death of the Liberator, painted in 1883 by the Venezuelan artist Antonio Herrera Toro. He worked 53 years after the event, so the room and the poses are his reconstruction.",
+   "credit": "Antonio Herrera Toro (1857 to 1914), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:La_muerte_del_Libertador_1883_000.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The rich orphan",
+   "paras": [
+    "Bolívar was born in Caracas in 1783 to a wealthy family whose plantations ran on enslaved labor. His father died when he was two and his mother when he was nine. He married in Madrid at 18, and his wife, María Teresa, died within months of reaching Venezuela. In Rome in 1805 he swore to free South America from Spain.",
+    "Venezuela declared independence in July 1811. The new republic was already short of money and under attack when, at about 4:07 p.m. on March 26, 1812, an earthquake hit Caracas. It was Holy Thursday. By July the republic had fallen to the royalists."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "How many died in Caracas in 1812? It depends who counted",
+   "unit": "deaths",
+   "items": [
+    {
+     "label": "Forrest, 1812 (low end of his range)",
+     "value": 15000
+    },
+    {
+     "label": "Centeno Graü, 1940",
+     "value": 14000
+    },
+    {
+     "label": "Rojas, 1879",
+     "value": 10000
+    },
+    {
+     "label": "Semple, 1812",
+     "value": 3000
+    },
+    {
+     "label": "Altez, 2010 (from burial books)",
+     "value": 2000
+    }
+   ],
+   "note": "Historian Rogelio Altez collected these estimates, then went to three surviving books of funeral records and got about 2,000. The big numbers were repeated for nearly two centuries."
+  },
+  {
+   "type": "text",
+   "h": "Haiti's price",
+   "paras": [
+    "Bolívar took Caracas back in 1813 and lost it again the next year. When a large Spanish army landed in 1815 he fled to Jamaica and then to Haiti, the country that formerly enslaved people had founded by defeating France.",
+    "Haiti's president, **Alexandre Pétion**, promised him at least 1,000 rifles, ammunition, a printing press, and hundreds of Haitian sailors and soldiers. In return Bolívar had to abolish slavery in the lands he freed. He agreed. His first landing failed, and Pétion supplied him a second time.",
+    "He kept the promise only in part. Black soldiers made up between a third and a half of his armies, and he did press for emancipation. The law that Congress passed on July 21, 1821, banned the import of enslaved people and declared their newborn children free, then bound those children to their mothers' owners until they turned 18. More than 100,000 people were affected, and anyone already enslaved stayed enslaved unless they could buy, win or run to their freedom."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-17/petion-portrait.jpg",
+   "caption": "Alexandre Pétion, president of Haiti. The French motto under his portrait says he never made anyone shed tears. He died in 1818, before the cause he had armed won its big victories.",
+   "credit": "Unknown engraver, 19th-century print, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Portrait_du_pr%C3%A9sident_Alexandre_P%C3%A9tion.jpg"
+  },
+  {
+   "type": "figure",
+   "h": "Map: the republic Bolívar built",
+   "svg": "<svg viewBox='0 0 360 380' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='380'/>\n<path class='mland coast' fill-rule='evenodd' d='M14.6 329.0 L17.1 323.9 L21.8 324.5 L18.2 326.9 L17.0 330.2 Z M0.0 93.3 L28.5 78.1 L49.9 81.9 L58.3 85.3 L73.1 97.3 L83.0 108.2 L81.5 110.6 L84.3 111.4 L84.5 103.8 L81.6 98.5 L94.5 90.2 L99.5 82.7 L107.2 81.0 L106.4 75.4 L109.2 65.9 L105.9 67.1 L111.0 57.8 L123.1 47.8 L133.4 50.1 L129.7 52.7 L132.0 54.7 L137.1 43.6 L153.7 44.1 L165.5 35.8 L174.5 32.2 L177.3 26.2 L188.1 21.3 L194.8 23.3 L197.2 29.1 L191.7 34.9 L180.9 38.6 L183.3 46.2 L187.1 49.7 L185.3 50.1 L188.1 56.8 L177.7 73.7 L187.6 89.0 L195.1 86.8 L198.3 83.0 L199.0 75.9 L190.1 59.3 L189.1 54.4 L190.6 50.7 L215.4 42.5 L218.0 39.6 L223.9 40.5 L223.7 36.6 L216.2 37.5 L214.3 32.3 L215.9 28.0 L219.9 26.4 L222.8 28.9 L227.4 40.4 L235.3 39.6 L243.5 41.4 L252.0 46.8 L254.5 52.4 L254.0 56.2 L257.2 60.1 L295.1 57.4 L303.0 64.9 L317.4 68.6 L323.0 68.0 L336.3 60.8 L345.3 59.9 L335.0 59.1 L334.0 57.3 L360.0 55.7 L360.0 380.0 L1.4 380.0 L0.0 377.9 L0.0 349.9 L4.1 344.6 L20.8 333.1 L25.4 321.6 L23.1 311.3 L21.5 321.0 L19.4 321.1 L19.9 317.1 L14.3 324.2 L1.4 315.4 L0.7 313.8 L4.6 311.5 L4.8 308.7 L2.0 291.6 L8.9 287.0 L10.9 281.7 L14.3 282.4 L10.4 277.3 L19.1 266.9 L18.2 254.3 L25.1 250.4 L42.0 245.9 L42.8 240.9 L39.5 237.5 L44.2 233.0 L48.5 234.5 L48.2 222.9 L51.6 220.3 L58.7 219.8 L63.7 215.7 L66.6 212.4 L66.1 209.2 L68.9 208.5 L72.9 203.0 L78.4 191.7 L74.8 192.1 L74.5 188.8 L72.8 191.1 L71.8 185.1 L69.6 185.8 L73.0 182.0 L74.3 175.5 L72.5 163.5 L69.3 159.3 L75.0 154.4 L70.6 146.5 L72.6 138.5 L56.6 119.1 L51.6 108.8 L54.2 108.2 L54.4 105.0 L57.2 102.3 L64.8 107.3 L58.0 100.1 L55.5 102.1 L52.0 99.9 L51.8 102.9 L49.7 97.4 L40.9 91.4 L31.2 89.9 L26.2 93.0 L23.7 97.2 L25.0 98.1 L10.8 105.7 L10.8 108.5 L19.7 120.0 L14.3 121.5 L11.3 124.5 L2.0 124.4 L0.0 117.4 Z M338.9 52.3 L336.8 50.8 L331.9 50.4 L335.8 48.3 L339.4 50.0 L342.2 46.7 L343.5 50.5 Z'/>\n<path class='coast' fill='none' d='M124 51 Q126 70 131 85 Q146 106 143 129 Q126 148 125 166 Q122 190 114 212'/>\n<path class='coast' fill='none' d='M360 100 Q320 112 272 118 Q268 130 271 146 Q266 170 264 190'/>\n<path class='route' d='M237 119 Q208 132 185 141 L168 151 L151 161 L138 178'/>\n<path class='route2' d='M138 178 L125 166 Q129 148 146 129 Q148 106 133 85 L109 62 L124 52 L136 45'/>\n<text class='lbl-w' x='210' y='18' text-anchor='middle'>Caribbean Sea</text>\n<text class='lbl-w' x='34' y='170' text-anchor='middle'>Pacific</text>\n<text class='lbl-p' x='296' y='96' text-anchor='middle'>VENEZUELA</text>\n<text class='lbl-p' x='196' y='214' text-anchor='middle'>NEW GRANADA</text>\n<text class='lbl-p' x='66' y='306' text-anchor='middle'>ECUADOR</text>\n<text class='lbl-p' x='150' y='356' text-anchor='middle'>PERU</text>\n<text class='lbl' x='24' y='74' text-anchor='middle'>Panama</text>\n<text class='lbl' x='282' y='78' text-anchor='middle'>Caracas</text>\n<text class='lbl' x='148' y='41'>Santa Marta</text>\n<text class='lbl' x='98' y='58' text-anchor='end'>Cartagena</text>\n<text class='lbl' x='128' y='190' text-anchor='end'>Bogotá</text>\n<text class='lbl' x='62' y='276'>Quito</text><g class='compass'><path d='M51 272 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0 Z'/></g>\n<text class='lbl' x='91' y='244'>Berruecos</text>\n<text class='lbl' x='212' y='146'>Llanos (plains)</text>\n<g class='compass'><path d='M336 26 L342 44 L336 40 L330 44 Z'/><text class='lbl' x='336' y='20' text-anchor='middle'>N</text></g>\n<g class='compass'><path d='M240 352 H330 V355 H240 Z'/></g><text class='lbl' x='240' y='346'>500 km (approx.)</text>\n<g class='pin'><circle cx='282' cy='60' r='8'/><text x='282' y='63.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='151' cy='161' r='8'/><text x='151' y='164.5' text-anchor='middle'>3</text></g>\n<g class='pin pin-acc'><circle cx='168' cy='151' r='8'/><text x='168' y='154.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='138' cy='178' r='8'/><text x='138' y='181.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='109' cy='62' r='8'/><text x='109' y='65.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='78' cy='240' r='8'/><text x='78' y='243.5' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='136' cy='45' r='8'/><text x='136' y='48.5' text-anchor='middle'>7</text></g>\n</svg>",
+   "caption": "Roughly to scale. The gold dashed line is the 1819 march from the plains to Bogotá. The finer dashed line is his last journey in 1830, down the Magdalena River and along the coast.",
+   "legend": [
+    "Caracas, where he was born in 1783 and where his body returned in 1842",
+    "Páramo de Pisba, the freezing pass his army crossed in July 1819",
+    "Boyacá bridge, the battle of August 7, 1819",
+    "Bogotá, the capital he left for good on May 8, 1830",
+    "Cartagena, where the news about Sucre reached him on July 1, 1830",
+    "Berruecos, where Antonio José de Sucre was shot on June 4, 1830",
+    "San Pedro Alejandrino, near Santa Marta, where he died"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Over the top",
+   "paras": [
+    "By 1819 Bolívar held the hot eastern plains, and Spain held the highlands around Bogotá. Four routes led up. Spanish troops watched three of them. The fourth crossed the Páramo de Pisba, a wet, treeless moor close to 4,000 meters up, and it was left almost unguarded, since it was the rainy season and a crossing looked absurd.",
+    "He took about 2,500 men that way. Most came from the plains and were used to heat. Many wore one shirt, one pair of trousers and sandals. They had already waded through weeks of floodwater, and they carried food for two days."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "The climb to Pisba",
+   "svg": "<svg viewBox='0 0 360 210' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='bolivar-pisba' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='360' height='210' fill='url(#bolivar-pisba)'/>\n<path class='far' d='M360 160 L300 120 L262 70 L238 84 L206 40 L176 92 L150 80 L120 118 L60 112 L0 130 V210 H360 Z'/>\n<g class='smoke2' opacity='.5'><ellipse cx='190' cy='44' rx='46' ry='9'/><ellipse cx='226' cy='34' rx='38' ry='8'/></g>\n<path class='house' d='M360 186 H270 L246 172 L226 138 L206 120 L188 78 L170 58 L152 72 L132 108 L108 122 L84 128 L0 132 V210 H360 Z'/>\n<rect class='water' x='272' y='184' width='88' height='5'/>\n<path class='route' d='M352 178 L272 178 L248 165 L229 131 L209 113 L191 71 L170 49 L148 64 L128 100 L104 114 L60 120'/>\n<text class='lbl' x='170' y='22' text-anchor='middle'>Pass: about 3,960 m</text>\n<text class='lbl' x='10' y='106'>Socha</text>\n<text class='lbl' x='306' y='160' text-anchor='middle'>Flooded plains</text>\n<g class='pin'><circle cx='320' cy='178' r='8'/><text x='320' y='181.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='238' cy='148' r='8'/><text x='238' y='151.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='170' cy='48' r='8'/><text x='170' y='51.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='62' cy='120' r='8'/><text x='62' y='123.5' text-anchor='middle'>4</text></g>\n</svg>",
+   "caption": "A sketch of the route, read from right to left. Heights and distances are not to scale.",
+   "legend": [
+    "The plains. The army spent weeks crossing flooded grassland, and horses and mules drowned.",
+    "The climb, roughly 3,000 meters of ascent. Lower down it was about 15 to 16 °C.",
+    "The pass, at about 5 °C with hail, fog and wind. Campfires would not light.",
+    "Socha, which the first troops reached on July 4. Villagers gave them food and clothes."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a plainsman on the pass",
+   "prompt": "It is early July 1819, high on the Páramo de Pisba. You have marched all day in soaked cotton and hail. You have stopped shivering, and you feel wonderfully sleepy. There is a dry-looking patch beside the trail. What do you do?",
+   "options": [
+    {
+     "label": "Lie down for ten minutes, then catch up",
+     "result": "Many men did. One veteran described this overpowering drowsiness as the sign that death was close."
+    },
+    {
+     "label": "Keep walking, whatever it takes",
+     "result": "This was the best choice you had. Moving muscles make heat, and the only real shelter was down the far side."
+    },
+    {
+     "label": "Stop and try to light a fire",
+     "result": "Others tried. The drizzle, hail and wind put the fires out."
+    }
+   ],
+   "reveal": "Officers whipped men who sat down to keep them awake and moving, according to **Daniel O'Leary**, Bolívar's Irish aide. Sleepiness after shivering stops is a sign of severe hypothermia. Nobody agrees on the toll. A recent Colombian study puts deaths in the rear division's crossing at about 100. The British volunteers crossed a week later, and about a quarter of their soldiers died. The Library of Congress says the whole march cost Bolívar a third of his men. Every horse was lost."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-17/pisba-crossing-painting-1922.jpg",
+   "caption": "Bolívar stops beside a fallen soldier in the páramo. Francisco Antonio Cano finished this painting in 1922 for the house museum in Bogotá where Bolívar once lived.",
+   "credit": "Francisco Antonio Cano (1865 to 1935), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Paso_del_ej%C3%A9rcito_del_Libertador_por_el_P%C3%A1ramo_de_Pisba.jpg"
+  },
+  {
+   "type": "text",
+   "h": "Two thousand shirts",
+   "paras": [
+    "The army that came down the other side had no horses, few working guns and hardly any clothes. The villages rebuilt it. Socha's priest and mayor sent up 18 boxes of clothing. Near Tunja, a wealthy woman named **Juana Velasco de Gallo** spent her savings on cloth and seamstresses and is credited with at least 2,000 shirts. She also sent horses and two of her sons. Groups of women known as *las Juanas* marched with the troops, cooking, nursing and scouting, and at least two women are recorded fighting in the ranks.",
+    "On August 7, at a small bridge called Boyacá, about 2,850 patriots met roughly 2,670 royalists. It took about two hours. Some 1,600 royalists were captured, and the viceroy fled Bogotá in disguise. Bolívar rode in three days later.",
+    "Venezuela followed in 1821, Ecuador in 1822 and Peru in 1824. Upper Peru took the name Bolivia in his honor in 1825."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-17/bolivar-portrait-c1823.jpg",
+   "caption": "Bolívar at about 40, painted in Lima around 1823 by the Peruvian artist José Gil de Castro. Seven years later he could not walk off a ship.",
+   "credit": "José Gil de Castro, Museo de Arte de Lima, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Gil_de_Castro_-_Sim%C3%B3n_Bol%C3%ADvar_-_Google_Art_Project.jpg"
+  },
+  {
+   "type": "text",
+   "h": "Too big to hold",
+   "paras": [
+    "Bolívar wanted one strong republic, large enough that Europe would leave it alone. Historians call it **Gran Colombia**. It had almost no roads between its regions, and its generals were local strongmen first. Venezuela's, José Antonio Páez, revolted in 1826. In August 1828, after a convention failed to agree on a constitution, Bolívar made himself dictator. To young liberals in Bogotá he now looked like the kind of ruler they had fought to remove."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-17/colombia-in-1824-map.jpg",
+   "caption": "Gran Colombia as it was divided in 1824, from a historical atlas published in 1890. The red line marks New Granada, roughly today's Colombia and Panama.",
+   "credit": "Atlas geográfico e histórico de la República de Colombia (1890), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Gran_Colombia_map_1824.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're Manuela Sáenz",
+   "prompt": "It's around midnight on September 25, 1828, in the presidential palace in Bogotá. Bolívar is feverish and you have been looking after him. Armed men have broken in and are killing the guards. There is one window, over the street. What do you do?",
+   "options": [
+    {
+     "label": "Let him fight at the door",
+     "result": "The attackers had already killed two guards and were right outside. He would have been one sick man against a group."
+    },
+    {
+     "label": "Send him out of the window and face them alone",
+     "result": "This is what she did, and it left her in the room with armed men."
+    },
+    {
+     "label": "Hide together in the palace",
+     "result": "The rooms were about to be searched, and there was no other way out."
+    }
+   ],
+   "reveal": "**Sáenz**, a political organizer from Quito, talked him into jumping, then faced the attackers and misled them about where he was. When they understood, they beat her with the flats of their swords. Bolívar hid for two or three hours under a bridge with the palace baker. The reprisals reached past the plotters. **José Padilla**, a Black and Wayuu admiral who had won the Battle of Lake Maracaibo, was shot on October 2. The white vice president, Santander, had his own death sentence changed to exile. Padilla was cleared four years later."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: governing with a 27-day lag",
+   "intro": "On June 4, 1830, Sucre, the general Bolívar most wanted as his successor, was murdered at Berruecos. Bolívar heard on July 1, in Cartagena. Treat the country as a network and work out its latency.",
+   "lines": [
+    "Delay: June 4 to July 1 = 26 days left in June + 1 = 27 days",
+    "Distance: great circle from Berruecos (1.5° N, 77.1° W) to Cartagena (10.4° N, 75.5° W) ≈ 1,010 km",
+    "Speed: v = d ÷ t = 1,010 km ÷ 27 days ≈ 37 km per day ≈ 1.6 km/h",
+    "Bogotá to Caracas is about 1,030 km, so one way ≈ 1,030 ÷ 37 ≈ 28 days, and a question plus its answer ≈ 56 days",
+    "Optical fiber: light travels at about c ÷ 1.5 = 2 × 10⁸ m/s, so t = 1.01 × 10⁶ m ÷ 2 × 10⁸ m/s ≈ 5.1 ms",
+    "Ratio: 27 days = 27 × 86,400 s ≈ 2.33 × 10⁶ s, and 2.33 × 10⁶ ÷ 5.1 × 10⁻³ ≈ 4.6 × 10⁸"
+   ],
+   "note": "Assumptions: straight-line distance (the real route over mountains and rivers was much longer, so riders and boats moved faster than 1.6 km/h), the same pace on the Caracas route, a refractive index of 1.5, and no delay in switches. In control terms, Bogotá was running a feedback loop with about eight weeks of dead time. By the time a correction arrived, the rebellion it was meant for had moved on."
+  },
+  {
+   "type": "text",
+   "h": "Ploughing the sea",
+   "paras": [
+    "In 1830 everything came apart within months. Congress accepted his resignation in April. He left Bogotá on May 8, and five days later Ecuador declared itself separate. Venezuela's new congress had already met without him. Then came the news about Sucre.",
+    "He waited on the coast, ill, for a ship and for money from the sale of his family's copper mines. On November 9 he wrote to General Flores in Ecuador that after 20 years in command he was sure of only a few things. The first was that \"America is ungovernable for us.\" The second was that \"he who serves a revolution ploughs the sea.\"",
+    "On December 10 he dictated a will and a last proclamation. \"If my death can help to destroy the spirit of partisanship, and strengthen union,\" it said, \"I shall tranquilly descend to my grave.\" He died a week later, at about one in the afternoon."
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Bolívar died so poor that he was buried in a borrowed shirt.",
+   "verdict": "The shirt is real, the poverty is doubtful",
+   "text": "Révérend wrote that the shirt brought to dress the body was torn. He refused to use it, and General Laurencio Silva gave one of his own. Venezuelan historian Inés Quintero says this proves little about money, because Bolívar's luggage was stuck in customs at Cartagena. His will lists the Aroa copper mines, which his sisters sold in 1832 for 38,000 pounds. It also leaves 8,000 pesos to José Palacios, his longtime steward, who had to collect it in installments. Bolívar was short of cash, and he owned a mine."
+  },
+  {
+   "type": "text",
+   "h": "What killed him?",
+   "paras": [
+    "Révérend opened the body that afternoon, found tubercles through both lungs and a large cavity in the right one, and wrote down tuberculosis. Nobody looked at the tissue under a microscope. In 2010 an infectious disease doctor at Johns Hopkins, Paul Auwaerter, argued that slow arsenic poisoning fitted the symptoms better, probably from medicine or bad water. Venezuela's president, Hugo Chávez, took this as support for his belief in a murder, which Auwaerter had never proposed, and had the tomb opened that July.",
+    "A year later the official inquiry reported. DNA showed the bones were Bolívar's. Traces of toxins were probably from medicines of the time. Tuberculosis could not be ruled out, and no evidence established murder. Most historians still say tuberculosis."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Jul 24, 1783",
+     "title": "Born in Caracas",
+     "text": "He is born into one of the colony's wealthy landowning families. Both parents are dead by the time he is nine."
+    },
+    {
+     "when": "Aug 15, 1805",
+     "title": "The oath in Rome",
+     "text": "He swears to free South America from Spain or die trying."
+    },
+    {
+     "when": "Mar 26, 1812",
+     "title": "The Caracas earthquake",
+     "text": "The young republic is hit by disaster in the middle of a war. It falls in July."
+    },
+    {
+     "when": "Dec 1815",
+     "title": "Refuge in Haiti",
+     "text": "Pétion offers rifles and men, and asks for the end of slavery in return."
+    },
+    {
+     "when": "Jul 1 to 7, 1819",
+     "title": "Over the Páramo de Pisba",
+     "text": "The army crosses a pass nearly 4,000 meters high and comes down without its horses."
+    },
+    {
+     "when": "Aug 7, 1819",
+     "title": "Boyacá",
+     "text": "Two hours of fighting open the road to Bogotá."
+    },
+    {
+     "when": "Jul 21, 1821",
+     "title": "A partial freedom",
+     "text": "Children born to enslaved mothers are declared free, yet must work for their mothers' owners until 18."
+    },
+    {
+     "when": "Dec 9, 1824",
+     "title": "Ayacucho",
+     "text": "Sucre defeats the last large Spanish army, in Peru."
+    },
+    {
+     "when": "Sep 25, 1828",
+     "title": "The window",
+     "text": "Manuela Sáenz faces down assassins in Bogotá while Bolívar escapes."
+    },
+    {
+     "when": "May 8, 1830",
+     "title": "Leaving Bogotá",
+     "text": "He has resigned and sets off down the Magdalena River, meaning to sail for Europe."
+    },
+    {
+     "when": "Jul 1, 1830",
+     "title": "News from Berruecos",
+     "text": "He learns that Sucre has been dead for 27 days."
+    },
+    {
+     "when": "Dec 17, 1830",
+     "title": "San Pedro Alejandrino",
+     "text": "Bolívar dies at about 1 p.m. The Republic of Colombia is formally dissolved the next year."
+    },
+    {
+     "when": "Dec 17, 1842",
+     "title": "Home",
+     "text": "Caracas receives his body in a state procession, 12 years to the day after his death."
+    },
+    {
+     "when": "Jul 2010 to Jul 2011",
+     "title": "The tomb reopened",
+     "text": "Venezuela tests the remains. The inquiry confirms who he is and cannot settle how he died."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Twelve years to the day",
+   "paras": [
+    "Bolívar had asked in his will to be buried in Caracas. The government there waited until 1842 to send a ship. By then Páez, the general who had led Venezuela out of the union, was pushing for it himself. The procession entered the city on December 17. The doctors had removed his heart, and it stayed behind in Santa Marta.",
+    "The people who carried him fared unevenly. Colombia ended slavery only in 1852, 31 years after the free birth law and 36 after Pétion's bargain. Manuela Sáenz was driven into exile, lost the use of her legs and died of diphtheria in 1856. She was put in a common grave, and Venezuela gave her a symbolic state burial in 2010.",
+    "Two countries have since carried his name, Bolivia and the Bolivarian Republic of Venezuela, and leaders on the left and the right still claim him. The sugar estate is now a museum. It is holding a commemoration today, 196 years after he died there."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Video",
+     "title": "Simón Bolívar, a lecture by biographer Marie Arana (2014)",
+     "source": "University of Mary Washington, Great Lives series",
+     "url": "https://umw.edu/greatlives/?p=1661"
+    },
+    {
+     "kind": "Audio",
+     "title": "In Our Time: Bolívar (2008), three historians in conversation",
+     "source": "BBC Radio 4, via the Braggoscope index",
+     "url": "https://www.braggoscope.com/2008/10/30/bolivar.html",
+     "note": "Links to the BBC player."
+    },
+    {
+     "kind": "Objects",
+     "title": "The house where he died, now a museum",
+     "source": "Museo Bolivariano, Santa Marta",
+     "url": "https://www.museobolivariano.org.co/",
+     "note": "In Spanish."
+    },
+    {
+     "kind": "Interactive",
+     "title": "The Liberator Army crossing the Pisba páramo, a close look at Cano's painting",
+     "source": "Casa Museo Quinta de Bolívar, on Google Arts & Culture",
+     "url": "https://artsandculture.google.com/story/the-liberator-army-crossing-through-the-pisba-paramo-casa-museo-quinta-de-bolivar/ogUBRvknHHY1Hw?hl=en"
+    },
+    {
+     "kind": "Letter",
+     "title": "Letter from Jamaica (1815), in English",
+     "source": "Brown University Library",
+     "url": "https://library.brown.edu/create/modernlatinamerica/?p=1708"
+    },
+    {
+     "kind": "Letter",
+     "title": "His last proclamation (December 10, 1830), in English",
+     "source": "North Carolina State University",
+     "url": "https://faculty.chass.ncsu.edu/slatta/hi216/documents/bolivar/sb1830.htm"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Alexandre Pétion ask for in exchange for arming Bolívar?",
+   "options": [
+    "A share of the silver mines",
+    "The end of slavery in the lands Bolívar freed",
+    "A naval base at Cartagena",
+    "Recognition of Haiti by Spain"
+   ],
+   "a": 1,
+   "why": "Pétion gave rifles, ammunition, a printing press and men on that condition. The 1821 law met it only in part."
+  },
+  {
+   "q": "Why was the Páramo de Pisba route left almost unguarded in 1819?",
+   "options": [
+    "Spain had no troops in the highlands",
+    "A local treaty made it neutral ground",
+    "It was a freezing high pass in the rainy season, so a crossing seemed absurd",
+    "The earthquake had blocked it"
+   ],
+   "a": 2,
+   "why": "Spanish troops watched the other three routes. The fourth went over a wet moor at nearly 4,000 meters."
+  },
+  {
+   "q": "What did burial records suggest about the 1812 Caracas earthquake?",
+   "options": [
+    "The famous death tolls were far too high",
+    "The earthquake never happened",
+    "Everyone in the city died",
+    "The tolls were far too low"
+   ],
+   "a": 0,
+   "why": "Altez's count from three funeral books came to about 2,000, against popular figures of 10,000 to 20,000."
+  },
+  {
+   "q": "How did Bolívar survive the attack of September 25, 1828?",
+   "options": [
+    "He fought his way out with a sword",
+    "The conspirators went to the wrong building",
+    "He was away from Bogotá",
+    "Manuela Sáenz sent him out of a window and stalled the attackers"
+   ],
+   "a": 3,
+   "why": "She misdirected them and was beaten for it. He hid under a bridge for two or three hours."
+  },
+  {
+   "q": "What is the best reading of the borrowed shirt?",
+   "options": [
+    "It was invented in the 20th century",
+    "It happened, but he still owned copper mines and his luggage was in customs",
+    "It proves he was penniless",
+    "It was a military tradition"
+   ],
+   "a": 1,
+   "why": "The doctor recorded the shirt. The will and the later mine sale show he had property, even if he was short of cash."
+  },
+  {
+   "q": "What did Venezuela's 2011 inquiry conclude about his death?",
+   "options": [
+    "He was murdered with arsenic",
+    "He died of yellow fever",
+    "The bones belonged to someone else",
+    "It could not establish murder or settle the cause"
+   ],
+   "a": 3,
+   "why": "DNA confirmed the remains were his. Traces of toxins were probably from medicines, and tuberculosis was not ruled out."
+  }
+ ],
+ "sources": [
+  {
+   "title": "El Libertador y su médico el Dr. Révérend: la historia clínica y la autopsia de Simón Bolívar",
+   "publisher": "Vergara García and Toro González, Revista de la Facultad de Medicina, Universidad Nacional de Colombia, 2005",
+   "url": "https://revistas.unal.edu.co/index.php/revfacmed/article/view/43566"
+  },
+  {
+   "title": "Article on Bolívar's last illness and his doctor (full text, used for the arrival, the shirt and the autopsy)",
+   "publisher": "Revista de la Facultad de Medicina, Universidad Nacional de Colombia",
+   "url": "https://revistas.unal.edu.co/index.php/revfacmed/article/download/23554/24241/82040"
+  },
+  {
+   "title": "Bolívar y su autopsia",
+   "publisher": "Revista Medicina, Academia Nacional de Medicina de Colombia, via Encolombia",
+   "url": "https://encolombia.com/medicina/revistas-medicas/academedicina/va-09/bolivar-autopsia/"
+  },
+  {
+   "title": "Bolívar's Final Proclamation to the People of Colombia",
+   "publisher": "North Carolina State University",
+   "url": "https://faculty.chass.ncsu.edu/slatta/hi216/documents/bolivar/sb1830.htm"
+  },
+  {
+   "title": "Testamento del Libertador (Bolívar's will)",
+   "publisher": "Dialnet, Universidad de La Rioja",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/5317899.pdf"
+  },
+  {
+   "title": "Column quoting the letter to Flores, November 9, 1830 (our translation)",
+   "publisher": "Xavier Flores, Expreso, Ecuador",
+   "url": "https://www.expreso.ec/opinion/columnas/xavier-flores-dios-olmedo-bolivar-204105.html"
+  },
+  {
+   "title": "The Bicentennial of the Battle of Boyacá",
+   "publisher": "Library of Congress, 2019",
+   "url": "https://blogs.loc.gov/international-collections/2019/07/the-bicentennial-of-the-battle-of-boyac/"
+  },
+  {
+   "title": "Por qué fue tan heroico el paso del Ejército Libertador por el Páramo de Pisba",
+   "publisher": "Radio Nacional de Colombia",
+   "url": "https://www.radionacional.co/cultura/por-que-fue-tan-heroico-el-paso-del-ejercito-libertador-por-el-paramo-de-pisba"
+  },
+  {
+   "title": "El emparamamiento del Ejército Libertador en el Páramo de Pisba",
+   "publisher": "El Diario de Salud",
+   "url": "https://eldiariodesalud.com/catedra/el-emparamamiento-del-ejercito-libertador-en-el-paramo-de-pisba"
+  },
+  {
+   "title": "Article on the Pisba march and Vargas Swamp (the 18 boxes of clothing)",
+   "publisher": "Revista Fuerzas Armadas, Escuela Superior de Guerra, Colombia",
+   "url": "https://esdegrevistas.edu.co/index.php/refa/article/download/4550/4804/9381"
+  },
+  {
+   "title": "Juana Velasco de Gallo, la diseñadora del Ejército Libertador",
+   "publisher": "Radio Nacional de Colombia, 2020",
+   "url": "https://radionacional.co/cultura/historia-colombiana/juana-velasco-de-gallo-la-disenadora-del-ejercito-libertador"
+  },
+  {
+   "title": "Mujeres en la Independencia y su papel clave en la lucha libertadora",
+   "publisher": "Radio Nacional de Colombia",
+   "url": "https://www.radionacional.co/cultura/historia-colombiana/mujeres-en-la-independencia-y-su-papel-clave-en-la-lucha-libertadora"
+  },
+  {
+   "title": "Simón Bolívar's British Soldiers",
+   "publisher": "HistoryNet",
+   "url": "https://www.historynet.com/simon-bolivars-british-soldiers/"
+  },
+  {
+   "title": "Bolívar in Haiti",
+   "publisher": "JSTOR Daily",
+   "url": "https://daily.jstor.org/bolivar-haiti/"
+  },
+  {
+   "title": "Pétion and Bolívar, by Chelsea Stieber",
+   "publisher": "Haiti: An Island Luminous, Florida International University",
+   "url": "https://islandluminous.fiu.edu/part03-slide03.html"
+  },
+  {
+   "title": "Freedom's Captives (introduction), by Yesenia Barragan",
+   "publisher": "Cambridge University Press, 2021",
+   "url": "https://assets.cambridge.org/97811088/32328/excerpt/9781108832328_excerpt.pdf"
+  },
+  {
+   "title": "New interpretations of the social and material impacts of the 1812 earthquake in Caracas, by Rogelio Altez",
+   "publisher": "Geological Society of America Special Paper 471, 2010, via Universidad Central de Venezuela",
+   "url": "https://saber.ucv.ve/jspui/bitstream/10872/23360/1/New_interpretations_of_the_social_and_ma%20%281%29.pdf"
+  },
+  {
+   "title": "The Liberator's Saviour is 'Buried' (Manuela Sáenz)",
+   "publisher": "History Today, 2010",
+   "url": "https://www.historytoday.com/node/54453"
+  },
+  {
+   "title": "La ventana salvadora del Libertador Simón Bolívar",
+   "publisher": "Radio Nacional de Colombia",
+   "url": "https://www.radionacional.co/noticia/la-ventana-salvadora-del-libertador-simon-bolivar"
+  },
+  {
+   "title": "José Prudencio Padilla López",
+   "publisher": "BlackPast",
+   "url": "https://www.blackpast.org/gah/padilla-lopez-jose-prudencio-1784-1828"
+  },
+  {
+   "title": "Simón Bolívar",
+   "publisher": "Store norske leksikon (Norwegian national encyclopedia)",
+   "url": "https://snl.no/Sim%C3%B3n_Bol%C3%ADvar"
+  },
+  {
+   "title": "Gran Colombia",
+   "publisher": "Encyclopedia.com",
+   "url": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/gran-colombia"
+  },
+  {
+   "title": "Las minas de Aroa and the myth that Bolívar died in poverty",
+   "publisher": "BBC News Mundo, via Acento",
+   "url": "https://acento.com.do/bbc-news-mundo/las-minas-de-aroa-el-valioso-yacimiento-de-cobre-que-bolivar-lego-a-su-familia-y-que-desmiente-el-mito-de-que-murio-en-la-pobreza-9614282.html"
+  },
+  {
+   "title": "El pago testamentario de Bolívar al negro Palacios (installments only)",
+   "publisher": "Aporrea",
+   "url": "https://www.aporrea.org/cultura/a353371.html"
+  },
+  {
+   "title": "What killed Bolívar?",
+   "publisher": "Johns Hopkins Magazine, 2010",
+   "url": "https://magazine.jhu.edu/2010/09/03/what-killed-bolivar"
+  },
+  {
+   "title": "The death of Simón Bolívar, by Philip Mackowiak",
+   "publisher": "Oxford University Press blog, 2015",
+   "url": "https://blog.oup.com/2015/12/simon-bolivar-death/"
+  },
+  {
+   "title": "Chavez wrong on Bolivar murder theory: inquiry",
+   "publisher": "Stabroek News, 2011",
+   "url": "https://stabroeknews.com/2011/07/26/news/regional/chavez-wrong-on-bolivar-murder-theory-inquiry"
+  },
+  {
+   "title": "Venezuela probe unable to pin down Bolivar's death",
+   "publisher": "The Siasat Daily, 2011",
+   "url": "https://archive.siasat.com/news/venezuela-probe-unable-pin-down-bolivars-death-209317"
+  },
+  {
+   "title": "De Templo de la Santísima Trinidad a Panteón Nacional (the 1842 return)",
+   "publisher": "Lindarte Castro and Lameda Luna, Universidad Central de Venezuela",
+   "url": "https://saber.ucv.ve/bitstream/10872/23617/1/De_Templo_de_la_Santisima_Trinidad_a_Pan.pdf"
+  },
+  {
+   "title": "Museo Bolivariano, Quinta de San Pedro Alejandrino",
+   "publisher": "Official museum site",
+   "url": "https://www.museobolivariano.org.co/"
+  },
+  {
+   "title": "Simón Bolívar (used for the July 1 date and the fate of his heart)",
+   "publisher": "Wikipedia, citing Masur, Lynch and Arana",
+   "url": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar"
+  },
+  {
+   "title": "Bolívar's campaign to liberate New Granada (army sizes and the toll of about 100)",
+   "publisher": "Wikipedia, citing Gutiérrez Ardila, 2019",
+   "url": "https://en.wikipedia.org/wiki/Bol%C3%ADvar%27s_campaign_to_liberate_New_Granada"
+  },
+  {
+   "title": "World Atlas coastline data (map outline, from Natural Earth)",
+   "publisher": "topojson/world-atlas",
+   "url": "https://github.com/topojson/world-atlas"
+  },
+  {
+   "title": "Portraits of Simón Bolívar (category)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Portraits_of_Sim%C3%B3n_Bol%C3%ADvar"
+  }
+ ]
+}

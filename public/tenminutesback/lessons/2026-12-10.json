@@ -1,0 +1,528 @@
+{
+ "id": "2026-12-10",
+ "date": "2026-12-10",
+ "title": "The Last Case of Smallpox",
+ "dek": "In October 1977 a hospital cook in Merca, Somalia, rode for a few minutes with two sick patients. He became the last person on Earth to catch smallpox in the wild, and on December 9, 1979, scientists signed the paper that said so.",
+ "yearLabel": "1977 to 1979",
+ "year": 1977,
+ "region": "Africa",
+ "place": "Merca, Somalia",
+ "themes": [
+  "Science & engineering",
+  "Influential people",
+  "Turning points"
+ ],
+ "minutes": 12,
+ "accent": "#1f5f99",
+ "accent2": "#9c4f22",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='sp-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='152' fill='url(#sp-sky)'/>\n<circle class='glow' cx='318' cy='118' r='24' opacity='.85'/>\n<rect class='water' y='148' width='400' height='92'/>\n<rect class='water-hi' x='286' y='156' width='64' height='2' rx='1'/><rect class='water-hi' x='300' y='166' width='40' height='2' rx='1'/><rect class='water-hi' x='250' y='176' width='54' height='2' rx='1'/><rect class='water-hi' x='40' y='170' width='50' height='2' rx='1'/>\n<path class='far' d='M0 152 C30 140 90 134 150 136 C190 138 222 144 246 152 Z'/>\n<g class='house'><rect x='14' y='126' width='26' height='22'/><rect x='38' y='120' width='22' height='28'/><rect x='62' y='128' width='30' height='20'/><rect x='118' y='124' width='24' height='24'/><rect x='140' y='130' width='28' height='18'/><rect x='170' y='134' width='26' height='14'/></g>\n<g class='house2'><rect x='90' y='92' width='9' height='56'/><circle cx='94.5' cy='92' r='6.5'/><rect x='93.5' y='80' width='2' height='8'/><rect x='99' y='118' width='20' height='30'/></g>\n<g class='glow' opacity='.9'><rect x='20' y='132' width='4' height='5'/><rect x='44' y='127' width='4' height='5'/><rect x='70' y='134' width='4' height='5'/><rect x='104' y='124' width='4' height='5'/><rect x='126' y='130' width='4' height='5'/><rect x='150' y='136' width='4' height='5'/></g>\n<g><path class='ink' d='M286 160 H334 L326 170 H292 Z'/><rect class='ink' x='309' y='118' width='2' height='42'/><path class='acc2' d='M311 120 L311 156 L338 156 Z'/></g>\n<path class='fg' d='M0 196 C70 182 170 180 250 194 C300 203 350 210 400 208 V240 H0 Z'/>\n<g><path class='ink' d='M42 194 L45 164 L48 194 Z'/><ellipse class='ink' cx='46' cy='162' rx='32' ry='7'/><ellipse class='ink' cx='58' cy='156' rx='17' ry='5'/></g>\n<g><rect class='ink' x='118' y='174' width='70' height='20' rx='3'/><rect class='ink' x='128' y='160' width='42' height='16' rx='2'/><rect class='sky2' x='133' y='163' width='14' height='9'/><rect class='sky2' x='151' y='163' width='14' height='9'/><rect class='acc' x='122' y='180' width='62' height='4'/><rect class='glow' x='184' y='178' width='5' height='4'/><circle class='ink' cx='134' cy='195' r='8'/><circle class='far' cx='134' cy='195' r='3'/><circle class='ink' cx='174' cy='195' r='8'/><circle class='far' cx='174' cy='195' r='3'/></g>\n<g class='ink'><circle cx='212' cy='166' r='4'/><path d='M206 172 H218 L220 196 H204 Z'/><circle cx='228' cy='168' r='3.6'/><path d='M223 173 H233 L235 196 H221 Z'/><rect x='217' y='178' width='7' height='2.4' rx='1'/></g>\n</svg>",
+ "heroAlt": "Illustration: a white-walled coastal town with a minaret at dusk, a dhow with an ochre sail on the sea, and a field vehicle stopped on the shore road beside two people under an acacia tree.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "300 million",
+     "l": "people killed by smallpox in the 20th century (WHO estimate)"
+    },
+    {
+     "v": "10M+",
+     "l": "estimated cases worldwide in 1967 (10 to 15 million), when the final push began"
+    },
+    {
+     "v": "3,229",
+     "l": "cases in Somalia's 1977 epidemic, the world's last"
+    },
+    {
+     "v": "54,777",
+     "l": "people vaccinated around the last patient in two weeks"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "An old enemy",
+   "paras": [
+    "Smallpox was caused by the variola virus, and it spread only from person to person, through close face-to-face contact. A high fever came first, then a rash that turned into deep, fluid-filled blisters. About 3 in 10 people who caught the common, severe form died, most of them children, and many survivors were left scarred or blind. Rashes on Egyptian mummies suggest it had been with us for at least 3,000 years. WHO estimates it killed about 300 million people in the 20th century alone.",
+    "People fought back long before anyone knew what a virus was. Chinese accounts from the mid-1500s describe drying smallpox scabs, grinding them up and blowing the powder into a child's nose. In India, healers scratched material from a sore into a healthy child's skin. This was called **variolation**: you caught a milder case on purpose and were protected for life, though a small share of people died from it. In West Africa it was common practice. In 1716 an enslaved West African man in Boston named **Onesimus** described it to the preacher Cotton Mather, who pushed for it when a deadly epidemic hit the city in 1721. In 1796 the English doctor **Edward Jenner** showed that material from cowpox, a mild cattle disease, could do the same job far more safely. The word vaccine comes from the Latin *vacca*, cow."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-10/gillray-cow-pock-1802.jpg",
+   "caption": "James Gillray's 1802 cartoon The Cow-Pock plays on a popular fear that Jenner's vaccine would turn people into cattle. Tiny cows burst out of the newly vaccinated patients.",
+   "credit": "James Gillray, published by Hannah Humphrey, 1802, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg"
+  },
+  {
+   "type": "myth",
+   "claim": "The smallpox vaccine used to wipe out the disease was made from cowpox.",
+   "verdict": "Jenner's was. The 20th-century vaccine was something else.",
+   "text": "Somewhere in the 1800s the virus passed from arm to arm and calf to calf changed. In 1939 researchers showed that the vaccine virus, now called *vaccinia*, is a different virus from natural cowpox. Genetic studies place it closest to horsepox, and a sample of a 1902 American vaccine turned out to be horsepox-like. Where vaccinia came from exactly is still an open question. It also contains no smallpox virus at all, which is why it was safe."
+  },
+  {
+   "type": "text",
+   "h": "A plan nobody funded",
+   "paras": [
+    "In 1958 the Soviet Union proposed that the world wipe smallpox out completely, and the World Health Assembly agreed the next year. For eight years the effort limped along with little money, few staff and poor vaccine. By then rich countries had already beaten the disease at home (North America in 1952, Europe in 1953), but they kept spending heavily on vaccination and border checks to keep it out.",
+    "In January 1967 WHO launched an **Intensified Eradication Programme** with a budget of $2.5 million a year. That year countries reported 131,000 cases, but the programme's leaders estimated that at most one case in twenty was ever reported. The real number was 10 to 15 million. Forty-three countries reported cases, and in 33 of them smallpox was endemic, meaning it circulated all the time. The man put in charge was **D.A. Henderson**, an American epidemiologist who ran the global campaign from Geneva until 1977. The Soviet Union donated more than 140 million doses of freeze-dried vaccine a year, a type that kept working without a refrigerator in tropical heat."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-10/niger-jet-injector-1969.jpg",
+   "caption": "A man in Niger is vaccinated with a Ped-O-Jet jet injector in February 1969, during a combined smallpox and measles campaign. Jet injectors fired the vaccine through the skin with compressed air, with no needle.",
+   "credit": "Dr. J. D. Millar, CDC Public Health Image Library (#1985), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Fighting_smallpox_in_Niger,_1969.jpg"
+  },
+  {
+   "type": "text",
+   "h": "A needle with two prongs",
+   "paras": [
+    "The tool that won the campaign was simpler than any jet injector. In late 1967 the programme adopted a short steel needle made by Wyeth Laboratories with a fork at the tip instead of a point. Dip the **bifurcated needle** into vaccine and one dose clings between the two prongs. The vaccinator then makes about fifteen quick punctures in one small spot on the arm. Takes were high, and each person needed less than a quarter of the vaccine the older methods used. After a redesign the needles could be sterilized and reused hundreds of times."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-10/bifurcated-needle.jpg",
+   "caption": "A bifurcated needle. The forked tip holds one dose by surface tension, so there is no syringe and nothing to measure.",
+   "credit": "James Gathany, CDC Public Health Image Library (#2672), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccination_needle.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're Bill Foege, eastern Nigeria, December 1966",
+   "prompt": "You are an American doctor who has just joined CDC's smallpox effort in Nigeria, and an outbreak has started in a remote part of the region you cover. Your vaccine shipment is delayed. You have nowhere near enough doses for everyone. What do you do with the doses you have?",
+   "options": [
+    {
+     "label": "Vaccinate as many people as possible, starting with the biggest towns",
+     "result": "This was the standard approach: mass vaccination, aiming for near-total coverage. With a fraction of the vaccine you need, it leaves big gaps for the virus to travel through."
+    },
+    {
+     "label": "Find every case first, then vaccinate only the people around each one",
+     "result": "This is what Foege did. He and his team tracked down infected people and vaccinated their contacts and the places they were likely to travel."
+    }
+   ],
+   "reveal": "Foege's team stopped the outbreak by vaccinating only 7 to 8 percent of the population. The method became known as **surveillance and containment**, or ring vaccination, and it was adopted across West Africa, which became free of smallpox about a year and a half ahead of schedule. Nigeria's last case came in June 1970. Foege went on to direct CDC's smallpox eradication program from 1970 to 1973."
+  },
+  {
+   "type": "text",
+   "h": "Find the fire, then build a firebreak",
+   "paras": [
+    "Ring vaccination worked because of how smallpox behaved. Patients usually weren't contagious until they were visibly sick, the rash was easy to recognize, and the virus spread more slowly than measles or flu, usually to two to five close contacts. Smallpox had no animal host to hide in. If you could find every case and wall it off with immune people, the chain broke.",
+    "India showed how hard that could be. From October 1973, teams of health workers searched every house in the country for seven days each month. The first search in the state of Uttar Pradesh found over 7,000 cases. Reported cases climbed past 218,000 in 1974, the most since 1958. Then the searches began to win: infected villages fell from over 7,000 in July 1974 to about 300 by November. India's last case was in May 1975. Bangladesh followed. On October 16, 1975, a three-year-old girl named **Rahima Banu**, on Bhola Island, fell ill with the last known case of variola major, the deadly form. An eight-year-old girl who reported her case received a reward of 250 taka, and vaccinators covered everyone within about 1.5 miles of Rahima's home. That left the Horn of Africa, where the virus circulating was a milder form, **variola minor**, which killed roughly 1 percent of its victims or fewer."
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: why ring vaccination beat the math",
+   "intro": "Classic epidemic theory says that to stop a disease with mass vaccination, enough people must be immune that each case infects fewer than one other person on average. That fraction is the herd immunity threshold. Here's what it would have taken for smallpox.",
+   "lines": [
+    "Herd immunity threshold: p = 1 - 1/R0, where R0 is how many people one case infects in a fully susceptible population",
+    "Smallpox R0 (Gani and Leach, Nature, 2001): 3.5 to 6",
+    "Low end: p = 1 - 1/3.5 = 1 - 0.286 = 0.714, so about 71% of people must be immune",
+    "High end: p = 1 - 1/6 = 1 - 0.167 = 0.833, so about 83% must be immune",
+    "The vaccine protected about 95% of people who got it, so required coverage = p / 0.95",
+    "Low end: 0.714 / 0.95 = 0.752, about 75% of everyone vaccinated",
+    "High end: 0.833 / 0.95 = 0.877, about 88% of everyone vaccinated",
+    "Foege in Nigeria: 7 to 8% vaccinated, outbreak contained within 2 weeks",
+    "Somali nomads, early 1977: only 10 to 20% immune when the epidemic took off"
+   ],
+   "note": "Assumptions: the threshold formula assumes a well-mixed population where everyone is equally likely to meet everyone else, and it treats the vaccine as giving full immunity to 95% of people and none to the rest. Real villages are clumpy. Smallpox moved along chains of household and close contacts, so vaccinating the ring around each case pushed the effective reproduction number of that chain below 1 even while the national average stayed far below 75%."
+  },
+  {
+   "type": "figure",
+   "h": "Map: the last stronghold, 1976 to 1977",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M111.6 0 L129 12.4 L140.1 47.1 L148.1 53.3 L186 76.9 L235.6 59.5 L290.2 54.6 L342.2 40.9 L344.7 76.9 L324.9 111.6 L305 136.4 L272.8 202.1 L235.6 253 L194.7 284 L180.3 292.4 L161.9 307.3 L125 343.7 L101.7 375.7 L84.3 391.1 L64.5 414.2 L54.6 440 L360 440 L360 0 Z'/>\n<path class='mland coast' d='M143.8 0 L146.3 21.1 L173.6 18.6 L186 17.4 L223 5 L245.5 0 Z'/>\n<ellipse class='zone' cx='163' cy='162' rx='42' ry='29'/>\n<path class='route2' d='M133.9 62 L161.2 111.6 L260.4 136.4 L184.8 213.3 L113.3 231.1 L109.1 236.6 L86.8 265.4 L86.8 357.1 L100.7 375.9'/>\n<path class='route2' d='M109.1 236.6 L49.6 249.2 L0 228.2'/>\n<text class='lbl-w' x='272' y='38' text-anchor='middle'>Gulf of Aden</text>\n<text class='lbl-w' x='292' y='318' text-anchor='middle'>Indian Ocean</text>\n<text class='lbl-p' x='188' y='240' text-anchor='middle'>SOMALIA</text>\n<text class='lbl-p' x='70' y='128' text-anchor='middle'>ETHIOPIA</text>\n<text class='lbl-p' x='44' y='304' text-anchor='middle'>KENYA</text>\n<text class='lbl' x='163' y='166' text-anchor='middle'>Ogaden</text>\n<circle class='ink' cx='194.7' cy='284' r='3'/>\n<text class='lbl' x='202' y='280'>Mogadishu</text>\n<text class='lbl' x='168' y='305' text-anchor='end'>Merca</text>\n<g class='compass'><path d='M30 26 L36 44 L30 40 L24 44 Z'/><text class='lbl' x='30' y='20' text-anchor='middle'>N</text></g>\n<rect class='ink' x='262' y='414' width='45' height='3'/><text class='lbl' x='262' y='408'>200 km (approx.)</text>\n<g class='pin'><circle cx='114' cy='191' r='8'/><text x='114' y='194.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='180.3' cy='292.4' r='8'/><text x='180.3' y='295.9' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='108' cy='237' r='8'/><text x='108' y='240.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='118.5' cy='276.8' r='8'/><text x='118.5' y='280.3' text-anchor='middle'>4</text></g>\n</svg>",
+   "caption": "Borders are approximate. The shaded area is the Ogaden, a region of Ethiopia inhabited largely by ethnic Somalis, where war broke out between Ethiopia and Somalia in 1977.",
+   "legend": [
+    "El Kere, Ethiopia: Ethiopia's last case, August 9, 1976, a three-year-old Somali nomad girl.",
+    "Merca, Somalia: Ali Maow Maalin's rash appears on October 26, 1977. He is the last person known to catch smallpox naturally.",
+    "Mandera, Kenya: Kenya's last case, February 5, 1977, after the virus crossed the border from Somalia.",
+    "Bardere: five outbreaks here were still officially open in December 1977."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The last stronghold",
+   "paras": [
+    "Ethiopia was the last big endemic country. Its campaign began with 70 staff and grew to more than 1,000, many of them local villagers. Its final case was a three-year-old girl from a Somali nomad family in August 1976. By then the virus had already slipped across the border. In late September 1976, cases turned up in Mogadishu, Somalia's capital.",
+    "Somalia was a hard place to finish the job. About three-quarters of its people were nomadic herders who moved with the rains and rarely stayed anywhere more than two or three weeks. When the epidemic began, only 10 to 20 percent of nomads had immunity. On May 18, 1977, the government declared an emergency. By mid-June more than 3,000 Somali health workers and 23 WHO epidemiologists were in the field with 52 vehicles. Then, in July 1977, the Somali army moved into Ethiopia's Ogaden region, and Ethiopian search teams on the other side of the border had to stop work.",
+    "The year's count in Somalia reached 3,229 cases in 947 separate outbreaks, and 570 of the outbreaks with good records were among nomads. Because this was variola minor, 13 deaths were recorded. By late August the epidemic had dropped to very low levels."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're running the search in Somalia",
+   "prompt": "It's 1977. The people most at risk are nomads who move every few weeks across a huge, dry country, and a war is starting on the border. You have a few thousand workers and a few dozen vehicles. Where do you put your effort?",
+   "options": [
+    {
+     "label": "Offer cash rewards for anyone who reports a case",
+     "result": "Somalia did this from March 1977: 200 shillings, about US$32. By late August, surveys found 77% of settled residents knew about the reward."
+    },
+    {
+     "label": "Watch the places everyone has to pass through",
+     "result": "Teams staked out waterholes where herds had to drink, plus markets, teashops and schools, and screened pilgrims leaving for Mecca."
+    },
+    {
+     "label": "Search house to house, at night",
+     "result": "In towns, night searches found people at home. In Merca, 23 teams combed every section of a town of about 40,000."
+    }
+   ],
+   "reveal": "They did all three. The program depended on information, and the reward gave ordinary people a reason to report a sick neighbour or stranger. The numbers fell steadily through the second half of 1977."
+  },
+  {
+   "type": "text",
+   "h": "Fifteen minutes in a car",
+   "paras": [
+    "**Ali Maow Maalin** was a 23-year-old cook at the hospital in Merca, an old port town south of Mogadishu. He had worked for a while as a temporary vaccinator in the campaign, but he had never been vaccinated himself. Years later he told an interviewer, *\"I was scared of being vaccinated then. It looked like the shot hurt.\"*",
+    "On October 12, 1977, a vehicle arrived at night carrying two smallpox patients from a nomad camp about 90 km away, on their way to an isolation camp near Merca. Maalin rode along to show the way. WHO's official history says he was exposed for only a few minutes, while later accounts from WHO's polio programme and Gavi say about 15 minutes. One of the patients, a six-year-old girl, died two days later.",
+    "Maalin's fever started on October 22, and the rash appeared on October 26. Doctors at first thought it was chickenpox, and he was sent home on October 27, where friends came to visit. On October 30 he was reported as a suspected smallpox case and isolated. The containment teams moved in. The hospital stopped admissions and everyone inside was vaccinated. Investigators found 91 people who had been face to face with him. Five of them ran a fever, and none developed a rash. From October 31 to November 14, teams vaccinated 54,777 people around Merca, including every resident of the 50 houses around his home. Nobody caught smallpox from him, Maalin recovered, and no one anywhere has caught smallpox in the wild since."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Mid-1500s",
+     "title": "Variolation in China",
+     "text": "Written accounts describe blowing powdered smallpox scabs into the nose to give a milder, protective case."
+    },
+    {
+     "when": "1721",
+     "title": "Onesimus in Boston",
+     "text": "An enslaved West African man's knowledge of variolation is used during a Boston epidemic, though he goes uncredited for centuries."
+    },
+    {
+     "when": "1796",
+     "title": "Jenner's vaccine",
+     "text": "Edward Jenner inoculates eight-year-old James Phipps with cowpox and shows he is protected."
+    },
+    {
+     "when": "1959",
+     "title": "The world signs on",
+     "text": "The World Health Assembly backs a Soviet proposal to eradicate smallpox. Money and staff stay thin."
+    },
+    {
+     "when": "Dec 1966",
+     "title": "Ring vaccination",
+     "text": "Bill Foege, short on vaccine in eastern Nigeria, finds cases first and vaccinates around them."
+    },
+    {
+     "when": "Jan 1967",
+     "title": "The final push",
+     "text": "WHO's Intensified Eradication Programme starts, led by D.A. Henderson. Smallpox is endemic in 33 countries."
+    },
+    {
+     "when": "May 1975",
+     "title": "India is clear",
+     "text": "After two years of monthly house-to-house searches, India records its last case."
+    },
+    {
+     "when": "Oct 16, 1975",
+     "title": "Rahima Banu",
+     "text": "A three-year-old on Bhola Island, Bangladesh, has the world's last case of variola major."
+    },
+    {
+     "when": "Aug 9, 1976",
+     "title": "Ethiopia's last case",
+     "text": "A three-year-old Somali nomad girl. The virus has already crossed into Somalia."
+    },
+    {
+     "when": "May 18, 1977",
+     "title": "Emergency in Somalia",
+     "text": "Thousands of health workers fan out with rewards, roadblocks and night searches."
+    },
+    {
+     "when": "Oct 26, 1977",
+     "title": "The last natural case",
+     "text": "Ali Maow Maalin's rash appears in Merca. Containment teams vaccinate 54,777 people around him."
+    },
+    {
+     "when": "Sep 11, 1978",
+     "title": "A laboratory accident",
+     "text": "Janet Parker, a medical photographer in Birmingham, England, dies after catching smallpox linked to a university lab. She is the last person to die of it."
+    },
+    {
+     "when": "Dec 9, 1979",
+     "title": "Certified",
+     "text": "In Geneva, the Global Commission for the Certification of Smallpox Eradication signs a parchment declaring the disease gone."
+    },
+    {
+     "when": "May 8, 1980",
+     "title": "Declared",
+     "text": "The 33rd World Health Assembly announces that the world is free of smallpox."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Proving that something is gone",
+   "paras": [
+    "Ending smallpox turned out to be easier than proving it had ended. Twice during the campaign, smallpox had popped up again after seven weeks or more with no known cases, so the rule was two full years of intense searching after the last case. Teams kept chasing every rumour of a rash and fever, showing people photographs of smallpox patients, Maalin among them, and asking if anyone had seen anything like it.",
+    "The only cases after Maalin came from a laboratory. In August 1978, **Janet Parker**, a medical photographer at the University of Birmingham medical school in England, fell ill. She worked in a building that also held a smallpox research laboratory, and investigators concluded the virus probably reached her through the building's ducts or by contact in the microbiology corridor. She died on September 11, 1978, the last person known to die of smallpox. Her mother, who had cared for her, also caught it.",
+    "On December 9, 1979, the **Global Commission for the Certification of Smallpox Eradication**, an independent panel of scientists from 19 countries, met in Geneva and signed a small parchment stating that smallpox had been eradicated. The World Health Assembly made it official on May 8, 1980."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-10/smallpox-is-dead-1980.jpg",
+   "caption": "Three former directors of CDC's smallpox eradication program in 1980, holding WHO's magazine with the headline \"smallpox is dead!\" From left: J. Donald Millar, William Foege and J. Michael Lane.",
+   "credit": "CDC Public Health Image Library (#7079), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Directors_of_Global_Smallpox_Eradication_Program.jpg"
+  },
+  {
+   "type": "bars",
+   "h": "What it cost, and what it saved",
+   "unit": "million US dollars",
+   "items": [
+    {
+     "label": "Smallpox's cost, every year",
+     "value": 1000
+    },
+    {
+     "label": "Whole campaign, 1967 to 1979",
+     "value": 300
+    },
+    {
+     "label": "Paid by endemic countries",
+     "value": 200
+    },
+    {
+     "label": "Paid by donors abroad",
+     "value": 100
+    }
+   ],
+   "note": "Not adjusted for inflation. The top bar is an estimate of what smallpox, and vaccination and quarantine to keep it out, cost the world each year before eradication. It comes from D.A. Henderson's 1976 Lasker Award remarks. The campaign total and the two-thirds share paid by endemic countries come from WHO. Henderson's own 1976 tally of international money was about $96 million."
+  },
+  {
+   "type": "text",
+   "h": "What it left behind",
+   "paras": [
+    "Smallpox is still the only human disease ever eradicated. The campaign that did it was run by Americans and Soviets cooperating in the middle of the Cold War, but most of the work was done by more than 150,000 national health workers in the countries where the disease lived: vaccinators, searchers, village volunteers and house guards whose names mostly went unrecorded. Endemic countries paid about two-thirds of the bill themselves.",
+    "Routine vaccination stopped once the disease was gone, so most people alive today have no immunity. Live variola virus is still kept in two high-security labs, at CDC in Atlanta and at the VECTOR institute in Koltsovo, Russia, and the world has argued for decades about whether to destroy it. The campaign's methods are still in use: surveillance, contact tracing and ring vaccination have been used against polio and Ebola.",
+    "Ali Maow Maalin spent much of the rest of his life on that work. He became a vaccinator and later a WHO district polio officer in Somalia, going door to door in dangerous areas. He said, *\"When I meet parents who refuse to give their children the polio vaccine, I tell them my story.\"* He died of malaria on July 22, 2013, at 59, while working on a polio vaccination campaign."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Film",
+     "title": "Smallpox: The Last Case (UN film on the Merca search)",
+     "source": "The Global Health Chronicles (CDC Foundation and Emory University)",
+     "url": "https://www.globalhealthchronicles.org/items/show/3012",
+     "note": "Shows the teams, roadblocks and night searches in Merca."
+    },
+    {
+     "kind": "Photos",
+     "title": "Smallpox: last case, photo story",
+     "source": "World Health Organization",
+     "url": "https://www.who.int/news-room/photo-story/detail/smallpox-last-case",
+     "note": "Portraits of the last cases in Somalia, Bangladesh, Ethiopia, Botswana and Pakistan, and the signed parchment."
+    },
+    {
+     "kind": "Photos",
+     "title": "The Global Commission in Geneva, December 9, 1979",
+     "source": "WHO on Google Arts & Culture",
+     "url": "https://artsandculture.google.com/asset/members-of-the-global-commission-for-the-certification-of-smallpox-eradication-geneva-9-december-1979/GwFwFNwzQ06AEA"
+    },
+    {
+     "kind": "Objects",
+     "title": "Smallpox: A Great and Terrible Scourge (online exhibition)",
+     "source": "US National Library of Medicine",
+     "url": "https://nlm.nih.gov/exhibition/smallpox/sp_success.html",
+     "note": "Includes the WHO \"Smallpox Zero\" stamp."
+    },
+    {
+     "kind": "Interactive",
+     "title": "History of smallpox vaccination",
+     "source": "World Health Organization",
+     "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why was smallpox a disease that could be eradicated at all?",
+   "options": [
+    "It only struck in winter",
+    "It had no animal host, so it could hide only in people",
+    "It had no vaccine side effects",
+    "It only spread through water"
+   ],
+   "a": 1,
+   "why": "Smallpox spread only between humans. Once every chain of human cases was broken, the virus had nowhere left to survive in nature."
+  },
+  {
+   "q": "What was the big advantage of the bifurcated needle?",
+   "options": [
+    "It worked without any vaccine",
+    "It used less than a quarter of the vaccine and was easy to learn",
+    "It could vaccinate a whole village at once",
+    "It was powered by compressed air"
+   ],
+   "a": 1,
+   "why": "The two prongs held a fixed tiny dose, cutting vaccine use to under a quarter, and the simple technique was easy to teach. The compressed-air device was the jet injector."
+  },
+  {
+   "q": "Roughly what share of the population did Foege's team vaccinate to stop the eastern Nigeria outbreak?",
+   "options": [
+    "7 to 8%",
+    "40%",
+    "75%",
+    "Over 95%"
+   ],
+   "a": 0,
+   "why": "By finding cases and vaccinating around them, the team contained the outbreak with only 7 to 8% of people vaccinated, far below the herd immunity threshold."
+  },
+  {
+   "q": "What did Somalia offer people who reported a smallpox case in 1977?",
+   "options": [
+    "A free radio",
+    "200 shillings, about US$32",
+    "A camel",
+    "Nothing, reporting was required by law"
+   ],
+   "a": 1,
+   "why": "From March 1977 the reward was 200 Somali shillings. Surveys found 77% of settled residents knew about it by late August."
+  },
+  {
+   "q": "Why did WHO wait two years after the last case before certifying eradication?",
+   "options": [
+    "The commission only met every two years",
+    "Smallpox had reappeared before after quiet periods of seven weeks or more",
+    "They were waiting for Maalin to recover",
+    "The Ogaden war had to end first"
+   ],
+   "a": 1,
+   "why": "Earlier outbreaks had resurfaced after quiet spells, so two years of intense searching was the safety margin."
+  },
+  {
+   "q": "What did Ali Maow Maalin do later in life?",
+   "options": [
+    "He became a doctor in Europe",
+    "He ran the Somali health ministry",
+    "He worked as a polio vaccinator and WHO district polio officer",
+    "He never spoke about his illness"
+   ],
+   "a": 2,
+   "why": "Maalin joined the polio eradication campaign and used his own story to persuade hesitant parents. He died in 2013 while working on a polio campaign."
+  }
+ ],
+ "sources": [
+  {
+   "title": "WHO commemorates the 40th anniversary of smallpox eradication",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/news/item/13-12-2019-who-commemorates-the-40th-anniversary-of-smallpox-eradication"
+  },
+  {
+   "title": "History of smallpox vaccination",
+   "publisher": "World Health Organization",
+   "url": "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+  },
+  {
+   "title": "Smallpox: last case (photo story)",
+   "publisher": "World Health Organization",
+   "url": "https://www.who.int/news-room/photo-story/detail/smallpox-last-case"
+  },
+  {
+   "title": "Smallpox and Its Eradication, chapter 22: Ethiopia and Somalia (Fenner, Henderson et al., WHO, 1988)",
+   "publisher": "World Health Organization (via LSU Law Center mirror)",
+   "url": "https://biotech.law.lsu.edu/blaw/bt/smallpox/who/red-book/9241561106_chp22.pdf"
+  },
+  {
+   "title": "History of Smallpox",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/smallpox/about/history.html"
+  },
+  {
+   "title": "Smallpox surveillance, worldwide (MMWR landmark report, January 1978)",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/lmrk041.htm"
+  },
+  {
+   "title": "Smallpox eradication: D.A. Henderson's 1976 Lasker Award remarks",
+   "publisher": "Lasker Foundation",
+   "url": "https://laskerfoundation.org/winners/smallpox-eradication/"
+  },
+  {
+   "title": "William Foege: Stopping smallpox in its tracks",
+   "publisher": "Lasker Foundation",
+   "url": "https://laskerfoundation.org/stopping-smallpox-in-its-tracks/"
+  },
+  {
+   "title": "Smallpox",
+   "publisher": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/science/smallpox"
+  },
+  {
+   "title": "How did ring vaccination stop chains of smallpox transmission?",
+   "publisher": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/science/How-did-ring-vaccination-stop-chains-of-smallpox-transmission"
+  },
+  {
+   "title": "How effective was the smallpox vaccine at preventing smallpox infection?",
+   "publisher": "Encyclopaedia Britannica",
+   "url": "https://www.britannica.com/science/How-effective-was-the-smallpox-vaccine-at-preventing-smallpox-infection"
+  },
+  {
+   "title": "Transmission potential of smallpox in contemporary populations (Gani and Leach, 2001)",
+   "publisher": "Nature",
+   "url": "https://www.nature.com/articles/414748a"
+  },
+  {
+   "title": "Beyond the myths: Novel findings for old paradigms in the history of the smallpox vaccine (2018)",
+   "publisher": "PLOS Pathogens",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6062137"
+  },
+  {
+   "title": "Remembering Ali Maalin",
+   "publisher": "Global Polio Eradication Initiative",
+   "url": "https://polioeradication.org/news/remembering-ali-maalin/"
+  },
+  {
+   "title": "The world's last smallpox patient",
+   "publisher": "Gavi, the Vaccine Alliance (VaccinesWork)",
+   "url": "https://www.gavi.org/vaccineswork/how-covid-19-world-can-learn-last-person-get-smallpox"
+  },
+  {
+   "title": "The Last Case (Vignette series, 1979 to 1980), script and catalogue record",
+   "publisher": "United Nations Audiovisual Library",
+   "url": "https://media.un.org/avlibrary/en/asset/d210/d2104797"
+  },
+  {
+   "title": "How African Indigenous knowledge helped shape modern medicine",
+   "publisher": "PBS NOVA",
+   "url": "https://www.pbs.org/wgbh/nova/article/smallpox-epidemic-boston-onesimus-african-indigenous/"
+  },
+  {
+   "title": "D.A. Henderson, who led effort to eradicate smallpox, dies at 87",
+   "publisher": "Johns Hopkins University (Hub)",
+   "url": "https://hub.jhu.edu/2016/08/20/da-henderson-smallpox-public-health-obituary/"
+  },
+  {
+   "title": "Smallpox: A Great and Terrible Scourge",
+   "publisher": "US National Library of Medicine",
+   "url": "https://nlm.nih.gov/exhibition/smallpox/sp_success.html"
+  },
+  {
+   "title": "Members of the Global Commission for the Certification of Smallpox Eradication, Geneva, 9 December 1979",
+   "publisher": "WHO on Google Arts & Culture",
+   "url": "https://artsandculture.google.com/asset/members-of-the-global-commission-for-the-certification-of-smallpox-eradication-geneva-9-december-1979/GwFwFNwzQ06AEA"
+  },
+  {
+   "title": "Public Health Image Library images #1985, #2672, #7079",
+   "publisher": "US Centers for Disease Control and Prevention",
+   "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=7079"
+  },
+  {
+   "title": "Photos used in this lesson (public domain CDC images)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Fighting_smallpox_in_Niger,_1969.jpg"
+  }
+ ]
+}

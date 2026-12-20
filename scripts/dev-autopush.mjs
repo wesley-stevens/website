@@ -76,6 +76,9 @@ async function publish() {
       await git("commit", "-m", message, "--", ...FOLDERS);
       log(`committed "${message}"`);
     }
+    // A daily job also pushes to main (new Ten Minutes Back lessons), so bring in
+    // anything new from GitHub first; otherwise the push below gets rejected.
+    await git("pull", "--rebase", "--autostash");
     const ahead = Number(await git("rev-list", "--count", "@{u}..HEAD"));
     if (ahead > 0) {
       const branch = await git("rev-parse", "--abbrev-ref", "HEAD");

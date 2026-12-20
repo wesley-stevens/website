@@ -1,0 +1,502 @@
+{
+ "id": "2026-12-12",
+ "date": "2026-12-12",
+ "title": "The Battle That Broke Two Empires",
+ "dek": "On December 12, 627, a Roman emperor fighting deep inside Persia broke the last army between him and the Persian king. Within three months the king was dead, and within fifteen years both empires had lost to someone else.",
+ "yearLabel": "627 to 628",
+ "year": 627,
+ "region": "Middle East and West Asia",
+ "place": "Nineveh, near Mosul, Iraq",
+ "themes": [
+  "Turning points",
+  "Influential people",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#6a2c70",
+ "accent2": "#8a5a12",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='nv-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='160' fill='url(#nv-sky)'/>\n<circle class='glow' cx='312' cy='54' r='18' opacity='.75'/>\n<path class='far' d='M0 122 C50 114 90 118 140 110 C190 102 230 114 280 106 C330 98 370 110 400 104 V160 H0 Z' opacity='.6'/>\n<path class='far' d='M150 134 C170 108 240 102 280 108 C300 112 316 124 326 134 Z'/>\n<rect class='far' x='214' y='98' width='26' height='10'/>\n<path class='fg' d='M0 146 C80 138 160 142 240 136 C300 132 350 138 400 134 V240 H0 Z'/>\n<g class='smoke2' opacity='.35'><ellipse cx='120' cy='146' rx='150' ry='9'/><ellipse cx='320' cy='142' rx='120' ry='8'/></g>\n<path class='water' d='M400 196 C360 204 330 220 304 240 H362 C374 228 386 220 400 216 Z'/>\n<rect class='water-hi' x='352' y='214' width='22' height='2' rx='1'/>\n<ellipse class='ink' cx='46' cy='186' rx='13.75' ry='5.75'/><path class='ink' d='M57.25 183.5 L64.75 174.75 L68.5 177.25 L62.25 187.25 Z'/><rect class='ink' x='34.875' y='188.5' width='2.25' height='11.25'/><rect class='ink' x='39.875' y='188.5' width='2.25' height='11.25'/><rect class='ink' x='51.125' y='188.5' width='2.25' height='11.25'/><rect class='ink' x='56.125' y='188.5' width='2.25' height='11.25'/><path class='ink' d='M41.0 182.25 L43.5 169.75 L49.75 169.75 L49.75 182.25 Z'/><circle class='ink' cx='46.625' cy='166.0' r='3.75'/><path class='ink' stroke-width='1.5' d='M33.5 183.5 L73.5 153.5' fill='none' stroke-linecap='round'/>\n<ellipse class='ink' cx='96' cy='180' rx='13.75' ry='5.75'/><path class='ink' d='M107.25 177.5 L114.75 168.75 L118.5 171.25 L112.25 181.25 Z'/><rect class='ink' x='84.875' y='182.5' width='2.25' height='11.25'/><rect class='ink' x='89.875' y='182.5' width='2.25' height='11.25'/><rect class='ink' x='101.125' y='182.5' width='2.25' height='11.25'/><rect class='ink' x='106.125' y='182.5' width='2.25' height='11.25'/><path class='ink' d='M91.0 176.25 L93.5 163.75 L99.75 163.75 L99.75 176.25 Z'/><circle class='ink' cx='96.625' cy='160.0' r='3.75'/><path class='ink' stroke-width='1.5' d='M83.5 177.5 L123.5 147.5' fill='none' stroke-linecap='round'/>\n<ellipse class='ink' cx='146' cy='188' rx='13.75' ry='5.75'/><path class='ink' d='M157.25 185.5 L164.75 176.75 L168.5 179.25 L162.25 189.25 Z'/><rect class='ink' x='134.875' y='190.5' width='2.25' height='11.25'/><rect class='ink' x='139.875' y='190.5' width='2.25' height='11.25'/><rect class='ink' x='151.125' y='190.5' width='2.25' height='11.25'/><rect class='ink' x='156.125' y='190.5' width='2.25' height='11.25'/><path class='ink' d='M141.0 184.25 L143.5 171.75 L149.75 171.75 L149.75 184.25 Z'/><circle class='ink' cx='146.625' cy='168.0' r='3.75'/><path class='ink' stroke-width='1.5' d='M133.5 185.5 L173.5 155.5' fill='none' stroke-linecap='round'/>\n<rect class='ink' x='100' y='120' width='1.8' height='48'/><path class='acc2' d='M101.8 121 L126 127 L101.8 135 Z'/>\n<ellipse class='ink' cx='240' cy='182' rx='13.75' ry='5.75'/><path class='ink' d='M228.75 179.5 L221.25 170.75 L217.5 173.25 L223.75 183.25 Z'/><rect class='ink' x='248.875' y='184.5' width='2.25' height='11.25'/><rect class='ink' x='243.875' y='184.5' width='2.25' height='11.25'/><rect class='ink' x='232.625' y='184.5' width='2.25' height='11.25'/><rect class='ink' x='227.625' y='184.5' width='2.25' height='11.25'/><path class='ink' d='M245.0 178.25 L242.5 165.75 L236.25 165.75 L236.25 178.25 Z'/><circle class='ink' cx='239.375' cy='162.0' r='3.75'/><path class='ink' stroke-width='1.5' d='M252.5 179.5 L212.5 149.5' fill='none' stroke-linecap='round'/>\n<ellipse class='ink' cx='290' cy='176' rx='13.75' ry='5.75'/><path class='ink' d='M278.75 173.5 L271.25 164.75 L267.5 167.25 L273.75 177.25 Z'/><rect class='ink' x='298.875' y='178.5' width='2.25' height='11.25'/><rect class='ink' x='293.875' y='178.5' width='2.25' height='11.25'/><rect class='ink' x='282.625' y='178.5' width='2.25' height='11.25'/><rect class='ink' x='277.625' y='178.5' width='2.25' height='11.25'/><path class='ink' d='M295.0 172.25 L292.5 159.75 L286.25 159.75 L286.25 172.25 Z'/><circle class='ink' cx='289.375' cy='156.0' r='3.75'/><path class='ink' stroke-width='1.5' d='M302.5 173.5 L262.5 143.5' fill='none' stroke-linecap='round'/>\n<ellipse class='ink' cx='338' cy='186' rx='13.75' ry='5.75'/><path class='ink' d='M326.75 183.5 L319.25 174.75 L315.5 177.25 L321.75 187.25 Z'/><rect class='ink' x='346.875' y='188.5' width='2.25' height='11.25'/><rect class='ink' x='341.875' y='188.5' width='2.25' height='11.25'/><rect class='ink' x='330.625' y='188.5' width='2.25' height='11.25'/><rect class='ink' x='325.625' y='188.5' width='2.25' height='11.25'/><path class='ink' d='M343.0 182.25 L340.5 169.75 L334.25 169.75 L334.25 182.25 Z'/><circle class='ink' cx='337.375' cy='166.0' r='3.75'/><path class='ink' stroke-width='1.5' d='M350.5 183.5 L310.5 153.5' fill='none' stroke-linecap='round'/>\n<rect class='ink' x='286' y='114' width='1.8' height='48'/><path class='acc' d='M286 115 L262 121 L286 129 Z'/>\n<g class='smoke' opacity='.22'><ellipse cx='200' cy='204' rx='170' ry='6'/><ellipse cx='90' cy='224' rx='110' ry='5'/></g>\n</svg>",
+ "heroAlt": "Illustration: two lines of horsemen with lances face each other across a foggy plain by a river at dawn, with a low ancient mound behind them and banners on each side.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "Dec 12, 627",
+     "l": "the battle near the ruins of Nineveh"
+    },
+    {
+     "v": "25 years",
+     "l": "of war between Rome and Persia, 603 to 628"
+    },
+    {
+     "v": "300",
+     "l": "captured Roman battle standards found in Khosrow's palace"
+    },
+    {
+     "v": "78 days",
+     "l": "from the battle to the death of the Persian king"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Two old rivals",
+   "paras": [
+    "On the morning of December 12, 627, two armies faced each other on a plain in what is now northern Iraq, a short ride from the modern city of Mosul. Behind them rose the mounds of **Nineveh**, the old Assyrian capital, already ruined for more than a thousand years. One army belonged to the Eastern Roman Empire, which historians now call Byzantium, though its people simply called themselves Romans. The other belonged to Sasanian Persia, the empire of Iran. The two powers had been fighting each other, on and off, for about four centuries.",
+    "This round had started with a favor. In 590 a young Persian king, **Khosrow II**, lost his throne to a rebel general and fled to Roman territory. The Roman emperor Maurice sent an army that put him back in power. For about ten years the two empires got along. Then in November 602 a junior officer named Phocas overthrew Maurice and had him executed. Khosrow declared war in 603, saying he was avenging the man who had saved him. It was also a chance to take everything Rome had in the east."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The world turned upside down",
+   "paras": [
+    "For fifteen years Persia won almost everywhere. Its armies took Edessa in 609, Antioch in 612 and Jerusalem in 614. From Jerusalem they carried off the relic Christians believed was the cross Jesus died on, the **True Cross**, and sent it to Persia. Egypt, the grain supply of Constantinople, fell next (sources put it between 616 and 619). At one point a Persian army camped at Chalcedon, across the water from the Roman capital.",
+    "In 610 a new emperor had taken over from Phocas. **Heraclius** was about 35, the son of the Roman governor of North Africa, and probably of Armenian descent. He sailed from Carthage, overthrew Phocas and was crowned on October 5, 610. He tried to make peace. Khosrow had his envoys killed around 611, and in 615 he refused another offer and kept the ambassadors as prisoners.",
+    "For ordinary people the war meant sieges, deportations and mass graves. A monk named Strategius wrote that thousands were killed in Jerusalem in 614. His figures vary between copies of the text, from about 4,500 to over 24,000. Archaeologists have found mass burials outside the city walls, including a cave near the Mamilla pool holding hundreds of skeletons, many of them young people and more women than men. Gideon Avni of the Israel Antiquities Authority notes that the excavated buildings show much less destruction than the written accounts suggest, so the true toll is uncertain."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-12/ctesiphon-arch.jpg",
+   "caption": "The great vaulted hall at Ctesiphon, the Sasanian capital on the Tigris just south of modern Baghdad, in an old photograph. Heraclius never reached it. The arch still stands today.",
+   "credit": "Photographer unknown (Commons dates it to 1864), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Ctesiphon-ruin_1864.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're Heraclius",
+   "prompt": "It's the summer of 626. You've spent four years campaigning deep in Persian territory. Now news arrives that a huge army of Avars and Slavs is attacking Constantinople from the European side, and a Persian army is camped across the Bosporus, hoping to join them. Your young son, the co-emperor, is in the city. What do you do?",
+   "options": [
+    {
+     "label": "Rush home with your whole army",
+     "result": "This would save the capital for sure, but it would hand the east back to Persia and throw away four years of work."
+    },
+    {
+     "label": "Split your forces and stay in the east yourself",
+     "result": "This is what Heraclius did. It was a huge gamble on the city's walls and its defenders."
+    },
+    {
+     "label": "Offer Khosrow peace on his terms",
+     "result": "Khosrow had already turned down peace twice. There was little reason to think he'd stop now."
+    }
+   ],
+   "reveal": "Heraclius sent part of his army back to the capital and kept fighting in the east. The siege failed. The Persians couldn't get across the Bosporus because the Roman fleet controlled the water, and the land walls held against the Avars. Heraclius used the time to make a deal with a new ally from the steppe, the Turks."
+  },
+  {
+   "type": "text",
+   "h": "The emperor goes east",
+   "paras": [
+    "In April 622 Heraclius took to the field himself. Over the next years he moved troops by sea, to Issus on the Mediterranean coast and to Trebizond on the Black Sea, and struck into the Persian heartland from the north. In 624 he reached **Adur Gushnasp**, one of the three holiest fire temples of the Zoroastrian faith, and destroyed it. To his soldiers it was payback for Jerusalem.",
+    "In 627 the war turned. Turkic armies from the steppe invaded Persia's northern provinces and met Heraclius near Tiflis (today's Tbilisi in Georgia). A large Turkic force, put at about 40,000 in one estimate, joined him for a while and then went home as winter came. Heraclius marched south anyway, in autumn, straight at the heart of Mesopotamia. Persia was running out of men. The Byzantine chronicler Theophanes claims Khosrow had to raise an army of slaves and foreigners."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the 627 campaign",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M0 0 H75 L62 22 L59 47 L40 62 L21 72 L0 74 Z'/>\n<path class='mwater coast' d='M360 40 C352 60 346 80 350 100 C340 118 326 140 320 160 C316 178 322 200 330 220 C336 232 346 240 360 242 Z'/>\n<ellipse class='mwater coast' cx='196.2' cy='219.8' rx='11' ry='29' transform='rotate(8 196.2 219.8)'/>\n<path class='coast' fill='none' stroke-width='3' stroke-linecap='round' d='M-1.4 208.7 L44.9 224.2 L80.5 236.2 L98.3 255.3 L113.6 280.2 L119.7 299.7 L125.0 326.4 L133.2 357.4 L140.0 375.2 L151.7 397.4 L158.8 415.2 L165.2 424.5 L176.6 437.4'/>\n<path class='coast' fill='none' stroke-width='2' d='M155.3 233.1 L144.6 250.9 L135.7 268.6 L128.6 282.0 L121.5 295.3'/>\n<path class='coast' fill='none' stroke-width='1.5' d='M180.2 277.5 L162.4 299.7 L144.6 313.0 L130.4 326.4 L125.0 328.6'/>\n<path class='coast' fill='none' stroke-width='1.5' d='M212.2 339.7 L194.4 366.3 L180.2 384.1 L169.5 401.8 L164.2 417.4'/>\n<path class='coast' fill='none' stroke-width='3' stroke-linecap='round' d='M0.1 339.7 L34.2 364.1 L71.6 363.2 L102.9 400.1 L136.8 412.9 L148.2 432.9 L155.3 446.2'/>\n<path class='zone' d='M230 300 C250 270 280 250 320 236 L345 262 C310 280 280 310 262 350 C250 380 236 410 228 440 L200 440 C206 400 214 340 230 300 Z' opacity='.5'/>\n<path class='route' fill='none' d='M172.7 41.3 L158.8 91.0 L148.2 135.4 L166.0 179.8 L166.0 219.8 L148.2 250.9 L130.4 273.1 L119.7 278.4'/>\n<path class='route' fill='none' d='M119.7 278.4 L126.8 313.0 L151.7 348.6 L177.7 385.0 L178.4 406.3'/>\n<path class='route2' fill='none' d='M178.4 406.3 L201.6 357.4 L226.5 313.0 L259.9 268.6'/>\n<circle class='zone' cx='123.2' cy='282.0' r='14'/>\n<text class='lbl-p' x='182.7' y='45.3'>TIFLIS</text>\n<text class='lbl-p' x='157.2' y='428.5' text-anchor='end'>CTESIPHON</text>\n<text class='lbl-p' x='105.6' y='272.2' text-anchor='end'>NINEVEH</text>\n<text class='lbl-w' x='14' y='34'>Black Sea</text>\n<text class='lbl-w' transform='rotate(-80 344 150)' x='344' y='150' text-anchor='middle'>Caspian Sea</text>\n<text class='lbl-w' x='212.2' y='199.8'>Lake Urmia</text>\n<text class='lbl-w' transform='rotate(62 130.4 344.1)' x='130.4' y='344.1' text-anchor='middle'>Tigris</text>\n<text class='lbl-w' transform='rotate(18 59.2 375.2)' x='59.2' y='387.2' text-anchor='middle'>Euphrates</text>\n<text class='lbl' transform='rotate(-58 276 330)' x='276' y='330' text-anchor='middle'>ZAGROS MOUNTAINS</text>\n<text class='lbl' x='73.4' y='108.8' text-anchor='middle'>ARMENIA</text>\n<text class='lbl' x='67.4' y='313.0' text-anchor='middle'>MESOPOTAMIA</text>\n<g class='compass'><path d='M30 150 L36 168 L30 164 L24 168 Z'/><text class='lbl' x='30' y='144' text-anchor='middle'>N</text></g>\n<rect class='ink' x='244' y='26' width='80' height='3'/><text class='lbl' x='244' y='20'>200 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='133.2' cy='270.0' r='8'/><text x='133.2' y='273.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='189.7' cy='385.0' r='8'/><text x='189.7' y='388.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='185.3' cy='412.5' r='8'/><text x='185.3' y='416.0' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='259.9' cy='268.6' r='8'/><text x='259.9' y='272.1' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='172.7' cy='41.3' r='8'/><text x='172.7' y='44.8' text-anchor='middle'>5</text></g>\n<path class='route2' fill='none' d='M66 120 L18 100'/><text class='lbl' x='8' y='92'>to Constantinople</text>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The solid line is Heraclius's route south in late 627, and the dashed line his withdrawal north in early 628. Exact routes are reconstructions.",
+   "legend": [
+    "The battle near Nineveh, west of the Great Zab River, December 12, 627",
+    "Dastagerd, Khosrow's favorite palace, captured about New Year 628",
+    "Nahrawan Canal, where a broken bridge stopped the Roman advance on Ctesiphon",
+    "Adur Gushnasp fire temple (Takht-e Soleyman in Iran today), sacked by Heraclius in 624",
+    "Tiflis, where Heraclius met his Turkic allies in 627"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Fog on the Zab",
+   "paras": [
+    "Khosrow sent a general named **Rhahzadh** to stop the invasion. By the reconstruction of historian Walter Kaegi, Rhahzadh had about 12,000 men, with 3,000 more on the way. Heraclius had camped near the ruins of Nineveh. On December 12, a Saturday, Rhahzadh attacked in three divisions. Kaegi argues that fog that morning blunted the Persian archers, who were their army's strength at long range, and let the Roman cavalry close the distance.",
+    "The fighting lasted most of the day. Theophanes, writing about two centuries later from older records, says Heraclius rode in the front ranks. His tawny horse, Dorkon, took a spear in the thigh, but its armour of sinew protected it from worse. Rhahzadh died, and so did the three Persian division commanders and most of their officers. The Romans captured 28 standards and Rhahzadh's gold shield, made of 120 plates. Estimates of the Persian dead run from about 6,000 (Kaegi) to most of the army (Theophanes). The 3,000 reinforcements arrived too late.",
+    "The Persians didn't run far. They regrouped at the foot of the hills nearby, and their camp was never taken. But there was no longer an army between Heraclius and the king."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-12/piero-battle-fresco.jpg",
+   "wide": true,
+   "caption": "Piero della Francesca's Battle between Heraclius and Chosroes, painted about 1452 to 1466 in the church of San Francesco in Arezzo, Italy. It follows a medieval legend, so the armour, flags and faces are 15th-century Italian.",
+   "credit": "Piero della Francesca, photo by the Web Gallery of Art, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_8._Battle_between_Heraclius_and_Chosroes_-_WGA17551.jpg"
+  },
+  {
+   "type": "myth",
+   "claim": "Heraclius killed Rhahzadh himself in single combat between the armies.",
+   "verdict": "Possible, but told long after",
+   "text": "The duel story comes from two Byzantine writers, Nikephoros and Theophanes, both writing in the early ninth century. Nikephoros says Rhahzadh challenged the emperor and Heraclius cut him down. Theophanes has Heraclius fighting several Persians and doesn't clearly say he killed Rhahzadh in a duel. A later Persian tradition has Heraclius issuing the challenge. Heraclius was in his early fifties at the time. The sources agree that he fought that day, was wounded on the lip and killed a high-ranking Persian. Whether that was a formal duel with the commander is uncertain."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-12/david-goliath-plate.jpg",
+   "caption": "A silver plate showing David fighting Goliath, made in Constantinople in 629 or 630, just after the war. It weighs 5.78 kg. Art historian Steven Wander suggested in 1973 that the set of nine plates was made with Heraclius's battlefield fight in mind, while admitting no document links them.",
+   "credit": "The Metropolitan Museum of Art, gift of J. Pierpont Morgan, 1917 (17.190.396), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Plate_with_the_Battle_of_David_and_Goliath_MET_DP244564.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The king's palace",
+   "paras": [
+    "Khosrow had been staying at **Dastagerd**, his favorite palace, northeast of Ctesiphon. As the Romans came south he left on December 23, by one account through a hole in the city wall. When Heraclius's army arrived, about nine days later according to Theophanes, it found 300 Roman standards captured over the years of the war, stores of aloe wood, silk and pepper, and many prisoners from Edessa and Alexandria. Those were Roman civilians who had been deported into Persia, a common practice in this war, and they were now free. The soldiers burned what they couldn't carry and tore down the palaces.",
+    "Heraclius didn't go on to the capital. A bridge over the Nahrawan Canal, a big irrigation channel east of the Tigris, had collapsed, blocking the way to Ctesiphon. He turned north and pulled back across the Zagros mountains for the rest of the winter. As it turned out, he didn't need to, because within two months Khosrow's own court turned on him."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "What an army of 25,000 needs every day",
+   "unit": "tonnes per day",
+   "items": [
+    {
+     "label": "Grain for the soldiers",
+     "value": 34
+    },
+    {
+     "label": "Feed for horses and pack animals",
+     "value": 57
+    },
+    {
+     "label": "Water for the soldiers",
+     "value": 47
+    },
+    {
+     "label": "Water for the animals",
+     "value": 379
+    }
+   ],
+   "note": "Worked out in the Engineer's corner below, from rule-of-thumb rations historians use for ancient armies. The size of Heraclius's army is not known; 25,000 is an assumption near the low end of modern estimates."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: why armies follow rivers",
+   "intro": "A winter campaign deep in enemy land is a supply problem before it is a fighting problem. Here's a rough budget using rations historians use for ancient armies (from Donald Engels's study of Alexander's army): about 3 lb of grain and 2 quarts of water per soldier per day, and about 10 lb of feed and 8 gallons of water per horse or mule. Assume 25,000 soldiers and one animal for every two soldiers, so 12,500 animals.",
+   "lines": [
+    "Soldiers' grain: 25,000 × 3 lb = 75,000 lb; 75,000 × 0.4536 kg/lb ≈ 34,000 kg ≈ 34 t",
+    "Animal feed: 12,500 × 10 lb = 125,000 lb; 125,000 × 0.4536 ≈ 56,700 kg ≈ 57 t",
+    "Food total ≈ 34 + 57 = 91 t per day",
+    "Soldiers' water: 25,000 × 2 qt = 50,000 qt = 12,500 gal; 12,500 × 3.785 L/gal ≈ 47,300 L ≈ 47 t (1 L of water ≈ 1 kg)",
+    "Animals' water: 12,500 × 8 gal = 100,000 gal; 100,000 × 3.785 ≈ 378,500 L ≈ 379 t",
+    "Everything: 91 + 47 + 379 ≈ 517 t per day",
+    "A pack animal carries about 200 lb ≈ 90.7 kg, so one day of food alone = 91,000 kg ÷ 90.7 kg ≈ 1,000 animal loads",
+    "And each animal eats 10 lb a day, so it eats its own 200 lb load in 200 ÷ 10 = 20 days"
+   ],
+   "note": "Assumptions: rations are rough averages, the army size and animal ratio are guesses, and grazing, wine, oil and meat are ignored. The water figure is why the route hugs the Tigris and the Zabs, and the 20-day limit is why armies on long marches lived off the land. Heraclius fed his men from Persian royal estates and storehouses as he went."
+  },
+  {
+   "type": "text",
+   "h": "A king falls",
+   "paras": [
+    "Khosrow wanted to fight on. His nobles and generals did not. On the night of February 23 to 24, 628, a group of conspirators seized Ctesiphon in the name of his son **Kavad II**, also known as Shiroe. Kavad was crowned on February 25, and on February 28 his father was executed. Kavad also had his brothers killed, possibly 17 or 18 of them.",
+    "Kavad made peace quickly. Persia gave up everything it had taken since 603, released its prisoners and agreed to return the True Cross. Then a plague swept through the empire, and Kavad himself died after less than eight months on the throne, probably of the disease. Persia went through a string of short-lived rulers over the next few years. Heraclius brought the True Cross back to Jerusalem in a grand procession, in 630 by most accounts (some historians argue for 629)."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a Persian noble at Ctesiphon",
+   "prompt": "It's February 628. The army that was supposed to protect the empire is broken, the Romans have burned the king's palace, and Khosrow still refuses to talk peace. A group of officers quietly asks whether you'll back the king's son Kavad. What do you do?",
+   "options": [
+    {
+     "label": "Stay loyal to Khosrow",
+     "result": "Loyalty had kept you safe for 38 years of his reign. But a king who has just lost a war can't protect anyone."
+    },
+    {
+     "label": "Back Kavad and the conspirators",
+     "result": "This is the side the generals and great nobles chose. It ended the war within weeks."
+    },
+    {
+     "label": "Leave the capital and wait to see who wins",
+     "result": "It might keep you alive, but it gives you no say in what comes next."
+    }
+   ],
+   "reveal": "The coup succeeded within days. Khosrow, who had been one of the most powerful rulers in the world two years earlier, was executed by his own son's government on February 28, 628. The peace that followed saved Persia from more Roman raids, but the killing of the royal brothers left the dynasty with few heirs, and the next four years were chaotic."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-12/piero-fresco-detail.jpg",
+   "caption": "Detail of the same fresco. In the medieval legend Piero was painting, Heraclius defeats Khosrow and beheads him for refusing to become a Christian. The kneeling king on the right is waiting for that. The real Khosrow was killed by his own court.",
+   "credit": "Piero della Francesca, photo by the Web Gallery of Art, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_8._Battle_between_Heraclius_and_Chosroes_(detail)_-_WGA17562.jpg"
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "590 to 591",
+     "title": "A king restored",
+     "text": "Khosrow II loses his throne to a rebel and gets it back with help from the Roman emperor Maurice."
+    },
+    {
+     "when": "Nov 602",
+     "title": "Coup in Constantinople",
+     "text": "Phocas overthrows and executes Maurice."
+    },
+    {
+     "when": "603",
+     "title": "War",
+     "text": "Khosrow declares war, claiming to avenge Maurice."
+    },
+    {
+     "when": "Oct 5, 610",
+     "title": "Heraclius crowned",
+     "text": "Heraclius sails from Africa, overthrows Phocas and becomes emperor."
+    },
+    {
+     "when": "614",
+     "title": "Jerusalem falls",
+     "text": "Persian forces take the city and carry off the True Cross."
+    },
+    {
+     "when": "616 to 619",
+     "title": "Egypt lost",
+     "text": "Persia takes Egypt and Alexandria, cutting off the capital's main grain supply."
+    },
+    {
+     "when": "April 622",
+     "title": "The counterattack",
+     "text": "Heraclius leads his army in person and begins striking into Persian territory."
+    },
+    {
+     "when": "624",
+     "title": "Fire temple burned",
+     "text": "Heraclius destroys Adur Gushnasp, one of Zoroastrianism's holiest sites."
+    },
+    {
+     "when": "Summer 626",
+     "title": "Siege fails",
+     "text": "Avars, Slavs and a Persian army fail to take Constantinople."
+    },
+    {
+     "when": "Dec 12, 627",
+     "title": "Battle of Nineveh",
+     "text": "Rhahzadh is killed and his army broken."
+    },
+    {
+     "when": "Dec 23, 627",
+     "title": "The king runs",
+     "text": "Khosrow flees Dastagerd. The Romans loot it days later."
+    },
+    {
+     "when": "Feb 28, 628",
+     "title": "Khosrow executed",
+     "text": "A coup puts his son Kavad II on the throne, and peace follows."
+    },
+    {
+     "when": "630",
+     "title": "The cross returns",
+     "text": "Heraclius restores the True Cross to Jerusalem (some date this to 629)."
+    },
+    {
+     "when": "636 to 642",
+     "title": "A new power",
+     "text": "Arab Muslim armies defeat Byzantium at the Yarmuk and Persia at Qadisiyya, and conquer most of Persia by about 642."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The winners who lost",
+   "paras": [
+    "Heraclius had pulled off one of the great comebacks in military history. Within ten years it fell apart. In the 630s Arab armies, newly united under Islam, came out of Arabia into the lands both empires had just spent a generation wrecking. They beat the Romans at the Yarmuk River in 636. Jerusalem surrendered in 637, only seven years after the cross came home. Heraclius died in February 641, and Egypt was lost the same year. On the other front, Arab forces defeated the Persians at Qadisiyya in the mid-630s (scholars argue over 636 or 637, or earlier), and the Sasanian empire was largely conquered by about 642.",
+    "Historians still argue about how much the war of 602 to 628 caused this. Both empires were broke, their frontier defenses had been stripped, and many of their subjects, Christian, Jewish and Zoroastrian, had seen their cities change hands several times. A new ruler who left local life alone in exchange for taxes was not always unwelcome. The Byzantine Empire survived, smaller and more Greek, for another eight centuries. Persia's empire ended, but its language and court culture shaped the Islamic world that followed. The Oxford historian James Howard-Johnston called his 2021 book about the war *The Last Great War of Antiquity*.",
+    "You can still see traces of it. The arch at Ctesiphon stands at Salman Pak, south of Baghdad. The fire temple site Heraclius burned, Takht-e Soleyman, is a UNESCO World Heritage Site in northwest Iran. And the silver plates made in Constantinople just after the war sit in New York and Nicosia, showing a young hero who beats a giant against the odds."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Objects",
+     "title": "Plate with the Battle of David and Goliath (629 to 630)",
+     "source": "The Metropolitan Museum of Art",
+     "url": "https://www.metmuseum.org/art/collection/search/464377",
+     "note": "Zoomable photos of the 5.78 kg silver plate."
+    },
+    {
+     "kind": "Photos",
+     "title": "Piero della Francesca's True Cross frescoes, scene by scene",
+     "source": "Web Gallery of Art",
+     "url": "https://www.wga.hu/html_m/p/piero/2/index.html"
+    },
+    {
+     "kind": "Photos",
+     "title": "Takht-e Soleyman, the fire temple site Heraclius sacked",
+     "source": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/en/list/1077"
+    },
+    {
+     "kind": "Objects",
+     "title": "Heraclius in the Met's Byzantium and Islam exhibition",
+     "source": "The Metropolitan Museum of Art",
+     "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/characters/posts/heraclius"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Near which modern city was the Battle of Nineveh fought?",
+   "options": [
+    "Mosul, Iraq",
+    "Istanbul, Turkey",
+    "Jerusalem",
+    "Tbilisi, Georgia"
+   ],
+   "a": 0,
+   "why": "The battle was fought near the ruins of ancient Nineveh, beside the Great Zab River, close to modern Mosul in northern Iraq."
+  },
+  {
+   "q": "What did Persian forces take from Jerusalem in 614?",
+   "options": [
+    "The Ark of the Covenant",
+    "The emperor's crown",
+    "The True Cross",
+    "The city's grain stores"
+   ],
+   "a": 2,
+   "why": "They carried off the relic believed to be the cross of Jesus and sent it to Persia. Its return was part of the 628 peace."
+  },
+  {
+   "q": "Who ended Khosrow II's reign?",
+   "options": [
+    "Heraclius, in single combat",
+    "His own son Kavad II and a court conspiracy",
+    "An Arab army",
+    "The general Rhahzadh"
+   ],
+   "a": 1,
+   "why": "A coup in February 628 put Kavad II on the throne, and Khosrow was executed on February 28. The beheading by Heraclius is a medieval legend."
+  },
+  {
+   "q": "Why didn't Heraclius march on Ctesiphon after taking Dastagerd?",
+   "options": [
+    "His Turkic allies had taken it first",
+    "A plague broke out in his army",
+    "Khosrow had already surrendered",
+    "A collapsed bridge over the Nahrawan Canal blocked the way"
+   ],
+   "a": 3,
+   "why": "The broken bridge over the Nahrawan Canal blocked the approach. He withdrew north instead, and the Persian court overthrew Khosrow on its own."
+  },
+  {
+   "q": "In the Engineer's corner, what is the biggest daily need of the army?",
+   "options": [
+    "Grain for the soldiers",
+    "Water for the animals",
+    "Feed for the animals",
+    "Water for the soldiers"
+   ],
+   "a": 1,
+   "why": "At about 8 gallons per animal, 12,500 animals need roughly 379 tonnes of water a day, far more than everything else combined. That's why armies stayed near rivers."
+  },
+  {
+   "q": "Within about 15 years of the battle, who had conquered Persia and Byzantium's richest provinces?",
+   "options": [
+    "The Avars",
+    "The Turks",
+    "Arab Muslim armies",
+    "The Franks"
+   ],
+   "a": 2,
+   "why": "Arab armies won at the Yarmuk (636) and Qadisiyya (mid-630s), took Jerusalem and Egypt, and conquered most of Persia by about 642."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Khosrow II",
+   "publisher": "Encyclopaedia Iranica",
+   "url": "https://iranicaonline.org/articles/khosrow-ii"
+  },
+  {
+   "title": "Byzantine-Iranian relations",
+   "publisher": "Encyclopaedia Iranica",
+   "url": "https://www.iranicaonline.org/articles/byzantine-iranian-relations/"
+  },
+  {
+   "title": "Kawad II",
+   "publisher": "Encyclopaedia Iranica",
+   "url": "https://www.iranicaonline.org/articles/kawad-ii/"
+  },
+  {
+   "title": "Qadesiya, battle of",
+   "publisher": "Encyclopaedia Iranica",
+   "url": "https://iranicaonline.org/articles/qadesiya-battle"
+  },
+  {
+   "title": "The Campaigns of Emperor Herakleios, from the Chronicle of Theophanes Confessor (trans. Mango and Scott)",
+   "publisher": "De Re Militari",
+   "url": "https://deremilitari.org/?p=873"
+  },
+  {
+   "title": "Heraclius: Emperor of Byzantium, sample chapter (Walter E. Kaegi)",
+   "publisher": "Cambridge University Press",
+   "url": "https://assets.cambridge.org/97805218/14591/sample/9780521814591ws.pdf"
+  },
+  {
+   "title": "The Avar Siege of Constantinople in 626 (Martin Hurbanič), chapter 10",
+   "publisher": "Palgrave Macmillan",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-16684-7_10"
+  },
+  {
+   "title": "The Persian Conquest of Jerusalem (614 CE): An Archaeological Assessment (Gideon Avni)",
+   "publisher": "The Bible and Interpretation, University of Arizona",
+   "url": "https://bibleinterp.arizona.edu/node/2487"
+  },
+  {
+   "title": "Plate with the Battle of David and Goliath",
+   "publisher": "The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/464377"
+  },
+  {
+   "title": "Heraclius (Byzantium and Islam exhibition)",
+   "publisher": "The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/characters/posts/heraclius"
+  },
+  {
+   "title": "The Cyprus Plates: The Story of David and Goliath (Steven H. Wander)",
+   "publisher": "Metropolitan Museum Journal, vol. 8 (1973)",
+   "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_Cyprus_Plates_The_Story_of_David_and_Goliath_The_Metropolitan_Museum_Journal_v_8_1973.pdf"
+  },
+  {
+   "title": "Single Combat? The Duel between Heraclius and Razhadh at the Battle of Nineveh",
+   "publisher": "Medieval World magazine, Karwansaray Publishers",
+   "url": "https://karwansaraypublishers.com/mwblog/single-combat-the-duel-between-heraclius-and-razhadh-at-the-battle-of-nineveh"
+  },
+  {
+   "title": "Heraclius",
+   "publisher": "Livius.org (Jona Lendering)",
+   "url": "https://www.livius.org/articles/person/heraclius/"
+  },
+  {
+   "title": "Battle between Heraclius and Chosroes, and the Legend of the True Cross cycle",
+   "publisher": "Web Gallery of Art",
+   "url": "https://www.wga.hu/html_m/p/piero/2/8/index.html"
+  },
+  {
+   "title": "Takht-e Soleyman",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1077"
+  },
+  {
+   "title": "Taking Measure: The March of Alexander the Great's Army (ration figures after Engels)",
+   "publisher": "Hunt et al., The Making of the West, Macmillan Learning",
+   "url": "https://digfir-published.macmillanusa.com/hunt5e/hunt5e_ch04_45.html"
+  },
+  {
+   "title": "Alexander's Mules (review of Engels, pack-animal loads)",
+   "publisher": "The New York Review of Books",
+   "url": "https://www.nybooks.com/articles/1979/12/20/alexanders-mules/"
+  },
+  {
+   "title": "Battle of Nineveh (627), used for leads and source references only",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627)"
+  },
+  {
+   "title": "Image files: Ctesiphon arch; Piero della Francesca fresco and detail; Met David and Goliath plate",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Battle_between_Heraclius_and_Chosroes_by_Piero_della_Francesca"
+  }
+ ]
+}

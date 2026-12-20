@@ -1,0 +1,554 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "title": "Five Days Under the Lid",
+ "dek": "On December 5, 1952, cold, still air pressed London's coal smoke down into the streets and held it there. By the time a wind cleared it four days later, thousands of people were dying, and the government would take three and a half years to pass a law.",
+ "yearLabel": "1952",
+ "year": 1952,
+ "region": "Europe",
+ "place": "London, England",
+ "themes": [
+  "Disasters",
+  "Science & engineering",
+  "Turning points",
+  "Influential people"
+ ],
+ "minutes": 11,
+ "accent": "#6e5d14",
+ "accent2": "#3b4a5e",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='smog52-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='240' fill='url(#smog52-sky)'/>\n<path class='smoke2' opacity='.75' d='M0 58 C70 50 130 66 200 58 C270 50 330 64 400 56 V82 C330 90 260 78 200 86 C130 94 70 80 0 88 Z'/>\n<g class='far'><rect x='280' y='108' width='84' height='52'/><rect x='272' y='124' width='100' height='36'/><rect x='286' y='70' width='8' height='40'/><rect x='300' y='70' width='8' height='40'/><rect x='336' y='70' width='8' height='40'/><rect x='350' y='70' width='8' height='40'/></g>\n<g class='smoke2'><circle cx='290' cy='64' r='6'/><circle cx='296' cy='56' r='8'/><circle cx='305' cy='52' r='7'/><circle cx='340' cy='64' r='6'/><circle cx='347' cy='57' r='8'/><circle cx='356' cy='52' r='7'/></g>\n<g class='far' opacity='.7'><rect x='40' y='96' width='10' height='60'/><rect x='38' y='92' width='14' height='6'/><path d='M120 156 V112 L134 100 L148 112 V156 Z'/><rect x='200' y='118' width='40' height='38'/></g>\n<rect class='smoke' opacity='.55' y='104' width='400' height='70'/>\n<g class='house'><rect x='0' y='142' width='212' height='46'/></g>\n<path class='roof' d='M-4 144 L30 128 L64 144 L98 128 L132 144 L166 128 L200 144 L216 144 L216 150 L-4 150 Z'/>\n<g class='house2'><rect x='22' y='118' width='9' height='16'/><rect x='88' y='118' width='9' height='16'/><rect x='156' y='118' width='9' height='16'/></g>\n<g class='smoke'><circle cx='27' cy='112' r='4'/><circle cx='31' cy='104' r='5'/><circle cx='93' cy='112' r='4'/><circle cx='97' cy='104' r='5'/><circle cx='161' cy='112' r='4'/><circle cx='165' cy='104' r='5'/></g>\n<g class='glow'><rect x='12' y='156' width='10' height='12'/><rect x='46' y='156' width='10' height='12'/><rect x='112' y='156' width='10' height='12'/><rect x='146' y='156' width='10' height='12'/><rect x='180' y='156' width='10' height='12'/></g>\n<rect class='ink' x='76' y='160' width='12' height='28'/>\n<rect class='smoke' opacity='.3' y='120' width='400' height='76'/>\n<path class='fg' d='M0 186 H400 V240 H0 Z'/>\n<rect class='water-hi' opacity='.35' x='20' y='208' width='70' height='2' rx='1'/><rect class='water-hi' opacity='.35' x='150' y='218' width='90' height='2' rx='1'/><rect class='water-hi' opacity='.35' x='290' y='206' width='60' height='2' rx='1'/>\n<g><rect class='ink' x='186' y='140' width='3' height='50'/><circle class='glow' opacity='.25' cx='187.5' cy='140' r='15'/><circle class='glow' cx='187.5' cy='140' r='4.5'/></g>\n<g><rect class='ink' x='384' y='138' width='3' height='52'/><circle class='glow' opacity='.25' cx='385.5' cy='138' r='15'/><circle class='glow' cx='385.5' cy='138' r='4.5'/></g>\n<g><rect class='acc' x='218' y='142' width='82' height='48' rx='5'/><rect class='acc2' x='218' y='164' width='82' height='4'/>\n<g class='glow' opacity='.85'><rect x='224' y='148' width='12' height='10' rx='1'/><rect x='240' y='148' width='12' height='10' rx='1'/><rect x='256' y='148' width='12' height='10' rx='1'/><rect x='272' y='148' width='12' height='10' rx='1'/><rect x='224' y='172' width='12' height='10' rx='1'/><rect x='240' y='172' width='12' height='10' rx='1'/><rect x='256' y='172' width='12' height='10' rx='1'/></g>\n<rect class='ink' x='286' y='170' width='10' height='20' rx='1'/>\n<circle class='ink' cx='234' cy='192' r='7'/><circle class='ink' cx='284' cy='192' r='7'/>\n<path class='glow' opacity='.25' d='M300 180 L340 172 L340 196 Z'/><circle class='glow' cx='299' cy='184' r='3'/></g>\n<g class='ink'><circle cx='334' cy='170' r='3.6'/><path d='M330 175 H338 L339 190 H329 Z'/><rect x='330' y='190' width='3' height='9'/><rect x='335' y='190' width='3' height='9'/><path d='M337 177 L347 168 L348.6 169.4 L339 179 Z'/></g>\n<circle class='glow' opacity='.22' cx='348' cy='166' r='14'/><circle class='acc2' cx='348' cy='166' r='4.5'/><circle class='glow' cx='348' cy='166' r='2.6'/>\n<g class='ink' opacity='.7'><circle cx='120' cy='176' r='2.8'/><path d='M117 179.5 H123 L124 194 H116 Z'/><circle cx='142' cy='178' r='2.5'/><path d='M139.4 181 H144.6 L145.4 194 H138.6 Z'/></g>\n<rect class='smoke' opacity='.14' y='150' width='400' height='90'/>\n</svg>",
+ "heroAlt": "Illustration: a double-decker bus creeping through thick yellow-grey fog, a conductor walking ahead with a flare, coal smoke rising from a row of terraced houses and from the chimneys of a power station, the smoke flattening against a layer of air overhead.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "5 days",
+     "l": "December 5 to 9, 1952"
+    },
+    {
+     "v": "4,000",
+     "l": "deaths counted at the time"
+    },
+    {
+     "v": "12,000",
+     "l": "excess deaths in a 2001 re-estimate"
+    },
+    {
+     "v": "100,000+",
+     "l": "people made ill"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A city that ran on coal",
+   "paras": [
+    "In 1952 almost every home in London was heated the same way. Every morning someone knelt at the grate, raked out yesterday's ash and lit a coal fire. Nearly all of the city's 8 million people depended on coal fires for heat. Above the rooftops stood the chimneys of power stations along the Thames at Battersea, Bankside, Lots Road, Fulham, Greenwich, West Ham and Kingston. Steam trains burned coal too, and London had just replaced its electric trams with diesel buses.",
+    "The coal itself was worse than it used to be. Britain came out of the Second World War deep in debt, and its best hard coal was sold abroad to earn money. What stayed at home was cheap, soft and high in sulphur. One grade was called **nutty slack**. It smoked heavily, and it took a lot of it to warm a house. Londoners had lived with thick yellow fogs called \"pea-soupers\" for more than a century, and most people thought of them as part of winter."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-18/battersea-power-station-1934.jpg",
+   "caption": "Battersea Power Station on the Thames in about 1934, with only its first two chimneys built. Coal arrived by barge and rail; a steam locomotive is working in the sidings at the bottom. In 1952 it was one of several coal-fired power stations inside London.",
+   "credit": "Unknown photographer, from Our Generation (1938), scanned by Andy Dingley, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station,_1934_with_only_two_chimneys_(Our_Generation,_1938).jpg"
+  },
+  {
+   "type": "text",
+   "h": "A lid over the city",
+   "paras": [
+    "November and early December 1952 were bitterly cold, so people burned more coal than usual. Then a large area of high pressure, an **anticyclone**, settled over southern England and stayed put. Air inside an anticyclone sinks slowly, and sinking air warms as it is squeezed. The result was a layer of warmer air sitting on top of colder air near the ground. Meteorologists call this a **temperature inversion**.",
+    "On a normal day, warm smoke from a chimney rises because it's lighter than the colder air around it, and it keeps rising and spreading out. Under an inversion, the smoke rises only until it meets the warmer layer, then stops and spreads sideways. Early on Friday, December 5, the sky over London was clear, the wind was almost calm and the air near the ground was damp. Overnight the ground lost heat, the damp air cooled, and fog formed under the lid. The Met Office puts the fog at 100 to 200 metres deep. Every chimney in London poured into it, and a light easterly breeze carried in more smoke from industrial areas across the North Sea."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Diagram: why the smoke couldn't escape",
+   "svg": "<svg viewBox='0 0 360 300' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='smog52-sky2' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='360' height='300' class='paper'/>\n<rect x='0' y='26' width='172' height='274' fill='url(#smog52-sky2)'/>\n<rect x='188' y='26' width='172' height='274' fill='url(#smog52-sky2)'/>\n<text class='lbl' x='86' y='18' text-anchor='middle'>Normal winter day</text>\n<text class='lbl' x='274' y='18' text-anchor='middle'>December 5 to 9, 1952</text>\n<g class='smoke2'><circle cx='64' cy='206' r='6'/><circle cx='68' cy='188' r='8'/><circle cx='74' cy='168' r='10'/><circle cx='82' cy='146' r='12'/><circle cx='92' cy='122' r='14'/><circle cx='104' cy='96' r='16'/><circle cx='118' cy='68' r='18'/><circle cx='134' cy='42' r='18'/></g>\n<text class='lbl' x='12' y='60'>cold</text><text class='lbl' x='12' y='72'>air above</text>\n<text class='lbl' x='98' y='200'>warmer air</text><text class='lbl' x='98' y='212'>below</text>\n<path class='route2' d='M160 240 V90'/><path class='ink' d='M160 82 L155 94 H165 Z'/>\n<rect class='acc' opacity='.45' x='188' y='92' width='172' height='36'/>\n<text class='lbl' x='274' y='114' text-anchor='middle'>warm layer: the lid</text>\n<text class='lbl' x='196' y='60'>cooler air above</text>\n<rect class='smoke' opacity='.75' x='188' y='128' width='172' height='118'/>\n<g class='smoke2'><circle cx='252' cy='206' r='6'/><circle cx='256' cy='190' r='8'/><circle cx='260' cy='172' r='10'/><circle cx='262' cy='152' r='12'/><circle cx='246' cy='138' r='10'/><circle cx='278' cy='138' r='10'/><circle cx='226' cy='136' r='9'/><circle cx='300' cy='136' r='9'/><circle cx='206' cy='138' r='8'/><circle cx='322' cy='138' r='8'/><circle cx='344' cy='140' r='8'/></g>\n<rect class='paper' opacity='.85' x='266' y='184' width='86' height='14' rx='3'/><text class='lbl' x='309' y='194.5' text-anchor='middle'>cold, damp air</text>\n<path class='fg' d='M0 246 H172 V300 H0 Z M188 246 H360 V300 H188 Z'/>\n<g class='house'><rect x='30' y='222' width='60' height='24'/><rect x='218' y='222' width='60' height='24'/><rect x='300' y='228' width='44' height='18'/></g>\n<g class='house2'><rect x='60' y='208' width='8' height='16'/><rect x='248' y='208' width='8' height='16'/></g>\n<g class='pin'><circle cx='212' cy='196' r='8'/><text x='212' y='199.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='204' cy='110' r='8'/><text x='204' y='113.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='322' cy='160' r='8'/><text x='322' y='163.5' text-anchor='middle'>3</text></g>\n</svg>",
+   "caption": "Not to scale. On a normal day the air gets colder with height, so warm smoke keeps rising. During the smog a warm layer sat on top of cold air and acted like a lid.",
+   "legend": [
+    "Cold, damp air near the ground, where the fog formed",
+    "The warm layer (the inversion) that trapped everything beneath it",
+    "Chimney smoke hits the lid and spreads sideways instead of rising"
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "What went into the fog each day",
+   "unit": "tonnes per day",
+   "items": [
+    {
+     "label": "Smoke particles",
+     "value": 1000
+    },
+    {
+     "label": "Sulphuric acid (formed in the fog)",
+     "value": 800
+    },
+    {
+     "label": "Sulphur dioxide",
+     "value": 370
+    },
+    {
+     "label": "Hydrochloric acid",
+     "value": 140
+    },
+    {
+     "label": "Fluorine compounds",
+     "value": 14
+    }
+   ],
+   "note": "Rough daily estimates from the Met Office. The sulphuric acid formed from sulphur dioxide reacting in the fog, and the two numbers don't balance exactly, so treat them as orders of magnitude."
+  },
+  {
+   "type": "text",
+   "h": "Blind in the street",
+   "paras": [
+    "By the weekend, people in some districts couldn't see their own feet. Visibility fell below a metre in places. The fog turned yellow and then a dirty brown-black, and it smelled of rotten eggs. Soot blackened collars and faces. Drivers abandoned their cars in the road. Bus conductors walked in front of their buses holding flares or torches, and police directed traffic with flares. Railway crews warned drivers with small explosive charges clipped to the rails, which went off with a bang under the wheels. Flights were cancelled and boats stopped on the Thames. The Underground was the only part of the transport system that kept running normally, and thousands of people queued to get on it.",
+    "Ambulances took five or six times longer than usual to reach hospital, so many sick people walked or were carried. **Donald Acheson**, then a young hospital doctor, remembered creeping along the walls of buildings to find the street names. Stan Cribb, a mortician's assistant, drove a hearse that week while his elderly uncle walked in front holding a lantern. The lantern was useless. \"It's like you were blind,\" Cribb told NPR fifty years later.",
+    "The fog came indoors too, under doors and through window frames. At Sadler's Wells theatre, a performance of the opera *La Traviata* was abandoned after the first act as the smog filled the building."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a Londoner, Saturday morning",
+   "prompt": "It's December 6. You can barely see across your own street, the air tastes of soot, and your house is freezing. You were planning to go into town. What do you do?",
+   "options": [
+    {
+     "label": "Build up the coal fire and stay in",
+     "result": "That's what most families did. It kept you warm, but every fire in London sent more smoke into the same trapped air, and the fog seeped indoors anyway."
+    },
+    {
+     "label": "Take the Underground into town",
+     "result": "The Tube was the one service still running normally, so thousands did this. Expect long queues at the stations."
+    },
+    {
+     "label": "Walk, feeling your way along the walls",
+     "result": "Plenty of people got around this way. It was slow, and bag snatchers used the fog as cover."
+    }
+   ],
+   "reveal": "None of these choices kept you out of the air. Many people had trouble breathing and sore, irritated skin. The people who died were mainly the elderly, babies and young children, and anyone who already had bronchitis, asthma or heart disease. Later research found that babies exposed in their first year were about 20 percent more likely to develop asthma as children. A later map of the worst-hit boroughs, reproduced by Historic England, includes Southwark, Lambeth, Hackney and Newham, many of them crowded working-class districts."
+  },
+  {
+   "type": "text",
+   "h": "Counting the dead",
+   "paras": [
+    "At first nobody sounded an alarm. Fog was normal, and there was no system to track who it was killing in real time. The first signs came from people who handled the dead. Undertakers ran short of coffins and florists ran out of flowers. Hospitals filled with people fighting for breath. About 500 Londoners died on Saturday, December 6. On Tuesday, December 9, the day a wind finally arrived and blew the smog away, about 900 died.",
+    "Newspapers gave a lot of space to a story about animals. At the **Smithfield Show**, a livestock exhibition at Earl's Court, prize cattle began struggling to breathe. About 160 needed a vet and 12 were slaughtered. Thousands of human deaths were harder to see, because they happened one at a time, in homes and hospital wards scattered across the whole city."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-18/nelsons-column-smog-1952.jpg",
+   "caption": "Nelson's Column in Trafalgar Square during the Great Smog, December 1952. The column is about 52 metres tall, and the fog has already swallowed the buildings behind it.",
+   "credit": "N T Stobbs, via Geograph and Wikimedia Commons, CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg"
+  },
+  {
+   "type": "figure",
+   "h": "Map: London's smog, December 1952",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<circle class='zone' cx='200' cy='200' r='172'/>\n<path class='mwater coast' d='M84.1 298.1 L73.5 281.0 L73.5 262.6 L82.1 233.9 L102.1 216.9 L119.4 207.3 L131.8 203.4 L136.5 212.8 L137.7 229.3 L156.5 221.3 L179.0 211.5 L204.9 207.1 L209.9 192.1 L220.8 183.5 L236.4 186.6 L255.0 189.5 L265.5 194.5 L273.6 208.7 L288.2 210.9 L295.4 195.3 L297.0 185.4 L311.0 191.5 L337.3 197.6 L361.4 187.3 L358.6 180.7 L336.7 190.4 L313.0 184.5 L295.0 178.6 L288.6 192.7 L283.8 205.1 L278.4 203.3 L270.5 189.5 L257.0 182.5 L237.6 179.4 L219.2 176.5 L204.1 187.9 L201.1 200.9 L177.0 204.5 L153.5 214.7 L140.3 222.7 L143.5 211.2 L134.2 196.6 L116.6 200.7 L97.9 211.1 L75.9 230.1 L66.5 261.4 L66.5 283.0 L77.9 301.9 Z'/>\n<text class='lbl-p' x='170' y='120' text-anchor='middle'>HAMPSTEAD</text>\n<text class='lbl-p' x='254' y='166' text-anchor='middle'>CITY</text>\n<text class='lbl-p' x='148' y='172' text-anchor='middle'>WEST END</text>\n<text class='lbl-p' x='300' y='240' text-anchor='middle'>GREENWICH</text>\n<text class='lbl-p' x='92' y='316' text-anchor='middle'>KINGSTON</text>\n<text class='lbl-p' x='300' y='136' text-anchor='middle'>EAST END</text>\n<text class='lbl-w' x='96' y='252' text-anchor='middle'>River Thames</text>\n<text class='lbl' x='200' y='396' text-anchor='middle'>Smog covered roughly this whole area</text>\n<g class='compass'><path d='M336 22 L342 40 L336 36 L330 40 Z'/><text class='lbl' x='336' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='16' y='424' width='50' height='3'/><text class='lbl' x='16' y='418'>5 km (approx.)</text>\n<g class='pin'><circle cx='200' cy='180' r='8'/><text x='200' y='183.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='188' cy='212' r='8'/><text x='188' y='215.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='222' cy='171' r='8'/><text x='222' y='174.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='160' cy='220' r='8'/><text x='160' y='223.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='146' cy='194' r='8'/><text x='146' y='197.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='215' cy='150' r='8'/><text x='215' y='153.5' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='292' cy='158' r='8'/><text x='292' y='161.5' text-anchor='middle'>7</text></g>\n<g class='pin'><circle cx='286' cy='218' r='8'/><text x='286' y='221.5' text-anchor='middle'>8</text></g>\n<g class='pin'><circle cx='92' cy='292' r='8'/><text x='92' y='295.5' text-anchor='middle'>9</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The smog stretched about 50 km across, so the shaded circle covers more or less everything shown.",
+   "legend": [
+    "Trafalgar Square and Nelson's Column (photo above)",
+    "Battersea power station",
+    "Bankside power station",
+    "Lots Road and Fulham power stations",
+    "Earl's Court, where cattle at the Smithfield Show fell ill",
+    "Sadler's Wells theatre, where La Traviata was stopped",
+    "West Ham power station",
+    "Greenwich power station",
+    "Kingston power station"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "How many died?",
+   "paras": [
+    "The General Register Office later counted about **4,000** extra deaths in the weeks around the smog, and that became the number everyone quoted. But deaths in London stayed unusually high through January and February 1953. A preliminary government report blamed most of those later deaths on an influenza outbreak. Some MPs didn't accept that. In January 1953 Labour MP Marcus Lipton told the House of Commons that 6,000 people had died in Greater London.",
+    "In 2001 two environmental health researchers, **Michelle Bell** and **Devra Davis**, went back through the records: death registrations, hospital admissions, pneumonia cases, insurance claims, influenza reports and pollution readings. Deaths from December 1952 to February 1953 had run 50 to 300 percent above the year before, and influenza couldn't explain the gap. Their estimate was about **12,000** excess deaths. Today most sources give a range of 4,000 to 12,000, often described as roughly 4,000 in the first weeks and 8,000 more over the following months."
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: one day of smoke in a closed box",
+   "intro": "Why did the air get so dirty so fast? Treat the air under the inversion as a sealed box and pour one day of London's smoke into it.",
+   "lines": [
+    "Assumptions: smoke emitted m ≈ 1,000 t per day (Met Office); smog area ≈ a circle 50 km across, so r = 25 km; lid height h ≈ 150 m (middle of the Met Office's 100 to 200 m); no wind and no smoke settling out",
+    "Area: A = π r² = π × (2.5 × 10⁴ m)² ≈ 1.96 × 10⁹ m²",
+    "Volume: V = A × h = 1.96 × 10⁹ m² × 150 m ≈ 2.9 × 10¹¹ m³",
+    "Mass: m = 1,000 t = 10⁹ g = 10¹⁵ µg",
+    "Concentration added per day: C = m ÷ V ≈ 10¹⁵ µg ÷ 2.9 × 10¹¹ m³ ≈ 3,400 µg/m³",
+    "Measured: smoke was 490 µg/m³ on December 4 and peaked at 4,460 µg/m³ on December 7 and 8",
+    "Sulphur dioxide in ppm: ppm = C × V_m ÷ (M × 1,000), with V_m = 22.4 L/mol at 0 °C and M(SO₂) = 64.07 g/mol",
+    "For a daily average of 3,800 µg/m³: 3,800 × 22.4 ÷ (64.07 × 1,000) ≈ 1.3 ppm"
+   ],
+   "note": "One still day of emissions is enough to reach the measured peak, so the lid explains most of the disaster. The real box leaked: some air escaped sideways and particles settled, which is why three days of smoke didn't triple the number. Sources disagree on the depth of the fog (one gives about 60 m), and a thinner lid would make the estimate higher. For scale, the WHO's 2021 guideline for fine particles is an annual average of 5 µg/m³, and London's sulphur dioxide today averages about 1 µg/m³."
+  },
+  {
+   "type": "text",
+   "h": "A government that looked away",
+   "paras": [
+    "The minister responsible was **Harold Macmillan**, Minister of Housing and Local Government and a future Prime Minister. His priority was the government's promise to build 300,000 houses a year, and his ministry had a single civil servant working on air pollution. When MPs pressed him in January 1953 for an inquiry, he answered that the weather conditions that cause fog were \"generally well understood.\" Asked about setting up a committee, he joked: \"Whether the Committee dissipate or generate fog is another problem.\"",
+    "The obstacles were real. About 12 million home grates in Britain couldn't burn smokeless fuel, and around 20,000 steam locomotives ran on coal. Changing that would cost money the country didn't have. In late 1953 the Ministry of Health let doctors prescribe smog masks to patients with heart and lung disease. The Minister of Health, Iain Macleod, admitted in Parliament that gauze masks and scarves were \"of little or no value\" against the toxic gases.",
+    "Doctors, local councils, campaigners in the National Smoke Abatement Society and the newspapers kept pushing. In May 1953 Macmillan gave way and set up a Committee on Air Pollution, chaired by **Sir Hugh Beaver**, a civil engineer who ran the Guinness brewing company. Its final report, published in November 1954, called for a national clean air policy."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're the Minister of Housing, January 1953",
+   "prompt": "MPs say 6,000 people died in the fog. Your department is racing to build hundreds of thousands of homes, coal heats almost all of them, and the Treasury has no spare money. What do you do?",
+   "options": [
+    {
+     "label": "Order a public inquiry right away",
+     "result": "This is what MPs such as Norman Dodds asked for. It would have put the deaths on the record within months."
+    },
+    {
+     "label": "Say fog is weather and wait for the fuss to die down",
+     "result": "This is close to what Macmillan did at first. It bought time, and it made him look cold."
+    },
+    {
+     "label": "Ban coal fires in London immediately",
+     "result": "Bold, but there was no way to enforce it that winter. Millions of grates could only burn coal, and nobody had a cleaner fuel ready to sell them."
+    }
+   ],
+   "reveal": "Macmillan resisted an inquiry until May 1953, then set up the Beaver Committee. Even after its 1954 report the government moved slowly, so a backbench MP forced the issue. **Gerald Nabarro**, the Conservative MP for Kidderminster, brought in his own Clean Air Bill in February 1955 and said he would withdraw it only if the government promised a full law of its own. It did. The **Clean Air Act** became law on July 5, 1956, three and a half years after the smog."
+  },
+  {
+   "type": "myth",
+   "claim": "Winston Churchill saw the human cost of the smog up close and rushed to act, as The Crown shows.",
+   "verdict": "Dramatized",
+   "text": "Season 1 of Netflix's The Crown builds its smog episode around Churchill and his secretary Venetia Scott, who is killed by a bus in the fog. Venetia Scott never existed; the show's writer invented her. National Geographic notes that Churchill never commented on the smog in public, and critics of the episode say it made the smog a bigger political crisis than it was at the time. The real response was much slower, and the push for a law came mostly from Parliament's back benches."
+  },
+  {
+   "type": "text",
+   "h": "What the law changed",
+   "paras": [
+    "The Clean Air Act let local councils declare **smoke control areas**, where only smokeless fuels could be burned. It banned dark smoke from chimneys and set rules for new furnaces and for chimney heights. Households could get grants to convert their grates or switch to other heating. The City of London had already banned smoke in the Square Mile in 1954. Over the following decades coal gave way to gas and electricity, and the big power stations moved out of central London.",
+    "Change was slow. In December 1962 another fog killed around 750 Londoners, and a second Clean Air Act followed in 1968. Still, the air did get cleaner. Between 1956 and 1966, smoke emissions across Britain fell 38 percent and coal smoke in London's air fell 76 percent. London hasn't had a true pea-souper since the 1960s. The United States passed its own Clean Air Act in 1970."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Solving the chemistry, 64 years later",
+   "paras": [
+    "One puzzle stayed open for decades. Coal smoke contains sulphur dioxide, and in 1952 the fog turned it into sulphuric acid faster than chemists could explain. The answer came from China, where cities were suffering a similar haze. In 2016 a team including **Renyi Zhang** of Texas A&M University and Nobel Prize-winning chemist **Mario Molina** showed that nitrogen dioxide, another gas from burning coal, reacts with sulphur dioxide inside fog droplets to make sulphate. When the fog later evaporated, it left tiny droplets of concentrated acid that people breathed deep into their lungs.",
+    "The same reaction runs in Chinese haze today, with one difference: ammonia in the air neutralizes much of the acid, so the particles there are less acidic, though still harmful. In London the main problem now comes from traffic, as nitrogen dioxide and fine particles. In the first ten months of the central London Ultra Low Emission Zone, which charges older, dirtier vehicles, roadside nitrogen dioxide fell 44 percent."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "1905",
+     "title": "A new word",
+     "text": "Dr Henry Des Voeux is thought to have coined \"smog\" from smoke and fog."
+    },
+    {
+     "when": "Late 1940s",
+     "title": "Good coal goes abroad",
+     "text": "Britain exports its best coal to pay war debts. Homes burn cheap, sulphur-rich nutty slack."
+    },
+    {
+     "when": "Dec 4, 1952",
+     "title": "Before the fog",
+     "text": "After a cold November, smoke readings in London are about 490 µg/m³, already high."
+    },
+    {
+     "when": "Fri, Dec 5",
+     "title": "Fog forms",
+     "text": "Clear skies and calm air let fog form under the inversion. Coal smoke fills it."
+    },
+    {
+     "when": "Sat, Dec 6",
+     "title": "Blind streets",
+     "text": "Visibility drops below a metre in places. About 500 people die that day."
+    },
+    {
+     "when": "Dec 7 and 8",
+     "title": "Peak pollution",
+     "text": "Smoke reaches 4,460 µg/m³. Cattle fall ill at the Smithfield Show at Earl's Court."
+    },
+    {
+     "when": "Tue, Dec 9",
+     "title": "The wind returns",
+     "text": "A breeze clears the smog. About 900 people die that day."
+    },
+    {
+     "when": "Jan 27, 1953",
+     "title": "Questions in Parliament",
+     "text": "MPs cite 6,000 deaths. Macmillan declines to promise an inquiry."
+    },
+    {
+     "when": "May 1953",
+     "title": "The Beaver Committee",
+     "text": "The government sets up a Committee on Air Pollution under Sir Hugh Beaver."
+    },
+    {
+     "when": "Nov 25, 1954",
+     "title": "Report published",
+     "text": "The committee calls for a national clean air policy."
+    },
+    {
+     "when": "Feb 4, 1955",
+     "title": "Nabarro's bill",
+     "text": "Gerald Nabarro presses his own Clean Air Bill until the government promises legislation."
+    },
+    {
+     "when": "Jul 5, 1956",
+     "title": "Clean Air Act",
+     "text": "Smoke control areas and a ban on dark smoke from chimneys become law."
+    },
+    {
+     "when": "Dec 1962",
+     "title": "Another killer fog",
+     "text": "Around 750 Londoners die. A second Clean Air Act follows in 1968."
+    },
+    {
+     "when": "2016",
+     "title": "Chemistry solved",
+     "text": "Researchers studying Chinese haze explain how the 1952 fog made acid so fast."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Film",
+     "title": "Smog (1956)",
+     "source": "BFI Replay",
+     "url": "https://replay.bfi.org.uk/video/e1a321b2-f883-5fe2-8fad-1b71db1f9d1d",
+     "note": "A 10-minute government film: Civil Defence volunteers measure pollution during a London smog. Free through UK public libraries."
+    },
+    {
+     "kind": "Audio",
+     "title": "The Killer Fog of '52",
+     "source": "NPR, 2002",
+     "url": "https://www.npr.org/2002/12/11/873954/the-killer-fog-of-52",
+     "note": "Survivors, including mortician Stan Cribb, remember the week."
+    },
+    {
+     "kind": "Photos",
+     "title": "The Story of the Great Smog of London",
+     "source": "Historic England",
+     "url": "https://heritagecalling.com/2022/12/01/the-great-smog-of-london-1952",
+     "note": "Photos of buses, police flares and a map of the worst-hit boroughs."
+    },
+    {
+     "kind": "Objects",
+     "title": "The Great Smog of 1952",
+     "source": "London Museum",
+     "url": "https://www.londonmuseum.org.uk/collections/london-stories/the-great-smog-of-1952/",
+     "note": "Includes 1950s smog photographs and a Victorian policeman's fog stick."
+    },
+    {
+     "kind": "Photos",
+     "title": "The Great Smog of 1952: files from the archive",
+     "source": "The National Archives (UK)",
+     "url": "https://blog.nationalarchives.gov.uk/the-great-smog-of-1952/"
+    },
+    {
+     "kind": "Interactive",
+     "title": "The Great Smog of 1952 case study",
+     "source": "Met Office",
+     "url": "https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What weather condition trapped London's smoke in December 1952?",
+   "options": [
+    "A hurricane",
+    "A temperature inversion under an anticyclone",
+    "A heat wave",
+    "Heavy rain"
+   ],
+   "a": 1,
+   "why": "Sinking air in the anticyclone created a warm layer above cold ground air. Smoke rose only as far as that lid and then spread sideways."
+  },
+  {
+   "q": "Why was the coal burned in London homes in 1952 especially dirty?",
+   "options": [
+    "It was imported from Germany",
+    "The best coal was exported to pay war debts, leaving cheap high-sulphur coal at home",
+    "Power stations used up all the clean coal",
+    "Coal mines were closed by strikes"
+   ],
+   "a": 1,
+   "why": "Britain sold its best hard coal abroad after the war. Homes burned soft, sulphur-rich grades such as nutty slack."
+  },
+  {
+   "q": "Which part of London's transport kept running normally during the smog?",
+   "options": [
+    "Buses",
+    "Thames boats",
+    "The Underground",
+    "Flights"
+   ],
+   "a": 2,
+   "why": "Buses crawled behind conductors with flares, boats and flights stopped, and the Tube kept going."
+  },
+  {
+   "q": "In 2001, Bell and Davis estimated the smog caused about how many excess deaths?",
+   "options": [
+    "400",
+    "4,000",
+    "12,000",
+    "40,000"
+   ],
+   "a": 2,
+   "why": "They estimated about 12,000 deaths from December 1952 to February 1953 and rejected the idea that influenza explained the later ones."
+  },
+  {
+   "q": "Who forced the government's hand with his own Clean Air Bill in 1955?",
+   "options": [
+    "Harold Macmillan",
+    "Gerald Nabarro",
+    "Winston Churchill",
+    "Iain Macleod"
+   ],
+   "a": 1,
+   "why": "Nabarro, the MP for Kidderminster, said he would withdraw his bill only if the government promised a law. The Clean Air Act followed in July 1956."
+  },
+  {
+   "q": "According to the 2016 study, what helped turn sulphur dioxide into acid so quickly inside the fog?",
+   "options": [
+    "Ozone from sunlight",
+    "Nitrogen dioxide reacting in fog droplets",
+    "Salt from the sea",
+    "Lightning"
+   ],
+   "a": 1,
+   "why": "Nitrogen dioxide, also from burning coal, oxidized sulphur dioxide to sulphate in the droplets. Evaporating fog left concentrated acid."
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Great Smog of 1952",
+   "publisher": "Met Office",
+   "url": "https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog"
+  },
+  {
+   "title": "A retrospective assessment of mortality from the London smog episode of 1952: the role of influenza and pollution",
+   "publisher": "Michelle L. Bell and Devra Lee Davis, Environmental Health Perspectives, 2001 (via PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1240556"
+  },
+  {
+   "title": "The Great Smog of 1952",
+   "publisher": "The National Archives (UK) blog",
+   "url": "https://blog.nationalarchives.gov.uk/the-great-smog-of-1952/"
+  },
+  {
+   "title": "Five days of pollution which killed 12,000",
+   "publisher": "London Museum",
+   "url": "https://www.londonmuseum.org.uk/collections/london-stories/the-great-smog-of-1952/"
+  },
+  {
+   "title": "The Story of the Great Smog of London",
+   "publisher": "Historic England, 2022",
+   "url": "https://heritagecalling.com/2022/12/01/the-great-smog-of-london-1952"
+  },
+  {
+   "title": "The Big Smoke: Fifty Years after the 1952 London Smog (witness seminar)",
+   "publisher": "Centre for Contemporary British History, King's College London",
+   "url": "https://www.kcl.ac.uk/sspp/assets/icbh-witness/bigsmoke.pdf"
+  },
+  {
+   "title": "Atmospheric Pollution, HC Deb 27 January 1953",
+   "publisher": "Hansard, UK Parliament",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1953/jan/27/atmospheric-pollution"
+  },
+  {
+   "title": "Fog Masks, HC Deb 29 October 1953",
+   "publisher": "Hansard, UK Parliament",
+   "url": "https://api.parliament.uk/historic-hansard/written_answers/1953/oct/29/fog-masks"
+  },
+  {
+   "title": "Air Pollution Committee (Report), HC Deb 24 November 1954",
+   "publisher": "Hansard, UK Parliament",
+   "url": "https://api.parliament.uk/historic-hansard/written_answers/1954/nov/24/air-pollution-committee-report"
+  },
+  {
+   "title": "Clean Air Bill, HC Deb 4 February 1955",
+   "publisher": "Hansard, UK Parliament",
+   "url": "https://api.parliament.uk/historic-hansard/commons/1955/feb/04/clean-air-bill"
+  },
+  {
+   "title": "Persistent sulfate formation from London Fog to Chinese haze",
+   "publisher": "Wang et al., PNAS, 2016 (via PubMed Central)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5137769"
+  },
+  {
+   "title": "70 years on from the Great London Smog",
+   "publisher": "Greater London Authority, 2022",
+   "url": "https://www.london.gov.uk/sites/default/files/2022-12/70th%20anniversary%20of%20the%20Great%20London%20Smog.pdf"
+  },
+  {
+   "title": "How an extreme combination of fog and air pollution brought London to a standstill",
+   "publisher": "Smithsonian Magazine, 2024",
+   "url": "https://www.smithsonianmag.com/smart-news/how-an-extreme-combination-of-fog-and-air-pollution-brought-london-to-a-standstill-and-resulted-in-thousands-of-fatalities-180985515/"
+  },
+  {
+   "title": "The Killer Fog of '52",
+   "publisher": "NPR, 2002",
+   "url": "https://www.npr.org/2002/12/11/873954/the-killer-fog-of-52"
+  },
+  {
+   "title": "The Great Smog of London, 1952",
+   "publisher": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/great-smog-of-london-1952-coal-air-pollution-environmental-disaster"
+  },
+  {
+   "title": "Benchmarks: December 5, 1952: The Great Smog smothers London",
+   "publisher": "EARTH Magazine",
+   "url": "https://www.earthmagazine.org/article/benchmarks-december-5-1952-great-smog-smothers-london/"
+  },
+  {
+   "title": "65 years since the Great Smog",
+   "publisher": "Royal Meteorological Society",
+   "url": "https://rmets.org/metmatters/65-years-great-smog"
+  },
+  {
+   "title": "Sir Hugh Beaver KBE: IChemE President 1957 to 1959",
+   "publisher": "Institution of Chemical Engineers",
+   "url": "https://www.icheme.org/about-us/people/presidents/sir-hugh-beaver/"
+  },
+  {
+   "title": "Fear of political embarrassment led to government cover up of link between air pollution and lung cancer",
+   "publisher": "London School of Hygiene and Tropical Medicine, 2002",
+   "url": "https://www.lshtm.ac.uk/newsevents/news/2002/smogpollution.html"
+  },
+  {
+   "title": "Did Winston Churchill's secretary Venetia Scott in The Crown really exist?",
+   "publisher": "International Business Times UK",
+   "url": "https://www.ibtimes.co.uk/did-winston-churchills-secretary-venetia-scott-crown-really-exist-1596064"
+  },
+  {
+   "title": "Smog (1956)",
+   "publisher": "BFI Replay",
+   "url": "https://replay.bfi.org.uk/video/e1a321b2-f883-5fe2-8fad-1b71db1f9d1d"
+  },
+  {
+   "title": "Great Smog of London and Clean Air Act 1956 (used for the power station list, the influenza report and The Crown reception)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+  },
+  {
+   "title": "Nelson's Column during the Great Smog of 1952 (file page)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg"
+  },
+  {
+   "title": "Battersea Power Station, 1934 with only two chimneys (file page)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station,_1934_with_only_two_chimneys_(Our_Generation,_1938).jpg"
+  }
+ ]
+}

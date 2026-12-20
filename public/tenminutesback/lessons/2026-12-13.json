@@ -1,0 +1,556 @@
+{
+ "id": "2026-12-13",
+ "date": "2026-12-13",
+ "title": "Seventeen Dogs to the South Pole",
+ "dek": "On December 14, 1911, five Norwegians on skis stopped on a blank white plain and planted a flag at the bottom of the world. They got there with skills learned from the Inuit, a ruthless plan for their dogs, and a secret they kept from almost everyone.",
+ "yearLabel": "1911 to 1912",
+ "year": 1911,
+ "region": "Polar and seafaring",
+ "place": "South Pole and the Ross Ice Shelf, Antarctica",
+ "themes": [
+  "Influential people",
+  "Science & engineering",
+  "Turning points"
+ ],
+ "minutes": 11,
+ "accent": "#8c2232",
+ "accent2": "#24466e",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='sp-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='160' fill='url(#sp-sky)'/>\n<circle class='glow' cx='330' cy='128' r='30' opacity='.25'/>\n<circle class='glow' cx='330' cy='128' r='15'/>\n<path class='far' d='M0 150 C50 144 100 148 150 145 C210 141 260 147 310 143 C350 140 380 145 400 144 V162 H0 Z'/>\n<path class='water-hi' d='M0 156 C80 152 160 155 240 152 C300 150 360 153 400 152 V240 H0 Z'/>\n<g class='mland' opacity='.8'><rect x='20' y='170' width='70' height='2' rx='1'/><rect x='120' y='186' width='90' height='2' rx='1'/><rect x='250' y='176' width='60' height='2' rx='1'/><rect x='300' y='210' width='80' height='2' rx='1'/><rect x='40' y='220' width='110' height='2' rx='1'/></g>\n<path class='ink' opacity='.12' d='M150 196 L40 206 L40 210 L182 198 Z'/>\n<path class='paper' d='M168 196 L196 128 L230 196 Z'/>\n<path class='house2' d='M196 128 L230 196 L205 196 Z'/>\n<path class='ink' opacity='.5' d='M190 196 L196 170 L202 196 Z'/>\n<rect class='ink' x='195' y='92' width='2.4' height='40'/>\n<rect class='acc' x='197.4' y='92' width='34' height='22'/>\n<rect class='paper' x='206' y='92' width='7' height='22'/><rect class='paper' x='197.4' y='99.5' width='34' height='7'/>\n<rect class='acc2' x='208' y='92' width='3' height='22'/><rect class='acc2' x='197.4' y='101.5' width='34' height='3'/>\n<g class='ink'>\n<circle cx='268' cy='166' r='3.4'/><rect x='264.6' y='169.5' width='7' height='15' rx='2.5'/><rect x='265.5' y='184' width='2.2' height='10'/><rect x='269' y='184' width='2.2' height='10'/>\n<circle cx='288' cy='167' r='3.2'/><rect x='284.8' y='170.4' width='6.6' height='14' rx='2.5'/><rect x='285.6' y='184' width='2.1' height='10'/><rect x='289' y='184' width='2.1' height='10'/>\n<circle cx='308' cy='165' r='3.5'/><rect x='304.5' y='168.6' width='7.2' height='15.4' rx='2.5'/><rect x='305.4' y='183.8' width='2.2' height='10.2'/><rect x='309' y='183.8' width='2.2' height='10.2'/>\n<circle cx='327' cy='166.5' r='3.3'/><rect x='323.7' y='170' width='6.8' height='14.4' rx='2.5'/><rect x='324.6' y='184' width='2.1' height='10'/><rect x='328' y='184' width='2.1' height='10'/>\n</g>\n<g class='wood'><rect x='256' y='194' width='22' height='1.6'/><rect x='277' y='194' width='22' height='1.6'/><rect x='297' y='194' width='22' height='1.6'/><rect x='316' y='194' width='22' height='1.6'/></g>\n<g class='ink'><rect x='261' y='170' width='1.2' height='26' transform='rotate(-12 261 170)'/><rect x='334' y='170' width='1.2' height='26' transform='rotate(12 334 170)'/></g>\n<path class='ink' opacity='.12' d='M262 196 L190 206 L190 209 L336 197 Z'/>\n<rect class='wood' x='70' y='188' width='64' height='6' rx='1'/>\n<rect class='house' x='78' y='176' width='46' height='12' rx='2'/>\n<rect class='ink' x='66' y='194' width='72' height='2' rx='1'/>\n<g class='ink'>\n<ellipse cx='54' cy='186' rx='9' ry='4.2'/><circle cx='44' cy='183' r='3.2'/><rect x='48' y='189' width='1.8' height='7'/><rect x='58' y='189' width='1.8' height='7'/>\n<ellipse cx='30' cy='187' rx='9' ry='4.2'/><circle cx='20' cy='184' r='3.2'/><rect x='24' y='190' width='1.8' height='6'/><rect x='34' y='190' width='1.8' height='6'/>\n<ellipse cx='52' cy='202' rx='9' ry='4.2'/><circle cx='42' cy='199' r='3.2'/><rect x='46' y='205' width='1.8' height='7'/><rect x='56' y='205' width='1.8' height='7'/>\n<ellipse cx='28' cy='203' rx='9' ry='4.2'/><circle cx='18' cy='200' r='3.2'/><rect x='22' y='206' width='1.8' height='6'/><rect x='32' y='206' width='1.8' height='6'/>\n</g>\n<path class='ink' opacity='.6' fill='none' d='M62 190 L70 191 M62 204 L70 193'/>\n</svg>",
+ "heroAlt": "Illustration: a small tent with a Norwegian flag on a flat snowfield under a low sun, four skiers standing beside it and a dog team resting by a sledge.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "Dec 14, 1911",
+     "l": "five Norwegians reach the South Pole"
+    },
+    {
+     "v": "99 days",
+     "l": "round trip from base camp and back"
+    },
+    {
+     "v": "52 → 11",
+     "l": "dogs at the start, and dogs that came home"
+    },
+    {
+     "v": "34 days",
+     "l": "Amundsen's lead over Scott's party"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Three o'clock on the plateau",
+   "paras": [
+    "On the afternoon of December 14, 1911, five men on skis stopped in the middle of a flat, wind-scoured plain of snow. There was nothing to see in any direction. Their sledge meters and their last sun sightings said they had arrived anyway. **Roald Amundsen** called a halt, and he and his four companions, Olav Bjaaland, Helmer Hanssen, Sverre Hassel and Oscar Wisting, planted the Norwegian flag at the bottom of the world. Around them stood the seventeen dogs still alive out of the 52 that had left base camp eight weeks earlier.",
+    "Hundreds of kilometres behind them, a British party led by **Robert Falcon Scott** was hauling its own sledges up a glacier. Both men wanted to be first. Only one of the two teams would come home, and the difference came down to preparation, animals, and knowledge Amundsen had picked up from Inuit teachers."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A secret change of plan",
+   "paras": [
+    "Amundsen was 38 and already famous: between 1903 and 1906 his small ship *Gjøa* had made the first full voyage through the Northwest Passage. His next goal was the North Pole, in *Fram*, the ship built for Fridtjof Nansen's Arctic drift of the 1890s.",
+    "Then, in September 1909, first Frederick Cook and then Robert Peary announced that they had already reached the North Pole. (Both claims are doubted today.) Amundsen's sponsors were paying for a first, and the north was suddenly second best. He quietly decided to go south instead. He told almost nobody, apparently only his brother Leon, hoping secrecy would keep his rivals from reacting.",
+    "*Fram* left Norway in August 1910. At the island of Madeira, on September 9, Amundsen gathered the crew on deck and told them the ship was going to Antarctica. The crew stayed, and *Fram* sailed south. A telegram went to Scott, who received it in Australia in October. It is usually quoted as *\"Beg leave to inform you Fram proceeding Antarctic. Amundsen.\"* Historians disagree slightly on the exact wording, but the meaning was clear."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-13/magito-netsilik.jpg",
+   "caption": "Magito, a young Netsilik woman, photographed during the Gjøa expedition at Gjoa Haven between 1903 and 1905. The Netsilik families there taught Amundsen's crew the cold-weather skills he later took south.",
+   "credit": "Photographer unknown, National Library of Norway, via Wikimedia Commons, no known copyright restrictions (public domain)",
+   "link": "https://commons.wikimedia.org/wiki/File:Portrett_av_Magito,_en_ung_Netsilik-inuit_(7602228570).jpg"
+  },
+  {
+   "type": "text",
+   "h": "Lessons from Gjoa Haven",
+   "paras": [
+    "The most useful part of Amundsen's training happened years before, at a harbour on King William Island in the Canadian Arctic. *Gjøa* spent almost two winters there, from 1903 to 1905, while Amundsen took magnetic readings. The place is now the Inuit community of Gjoa Haven, and its people were the **Netsilik** Inuit.",
+    "The Netsilik taught the Norwegians to build igloos, which were warmer, drier and more windproof than canvas tents. They showed them how to drive dogs. A man named Teraiu taught them to coat sledge runners with a thin film of water so that ice formed on them and they slid easily in extreme cold. Above all, Amundsen switched to loose, layered fur clothing made by Inuit women. It let sweat escape instead of trapping it, and his own outfit weighed about 2 kg, against about 5 kg for some of his crew's European gear.",
+    "The crew also traded metal goods for clothing and tools, a collection now held in Oslo and shared with the Nattilik Heritage Centre in Gjoa Haven."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A hut on the floating ice",
+   "paras": [
+    "*Fram* reached the Bay of Whales, an inlet in the Ross Ice Shelf, on January 14, 1911. Living on an ice shelf carried a risk, because shelves break off into the sea, but the site put him about one degree of latitude, roughly 100 km, closer to the pole than Scott's hut at Cape Evans.",
+    "The base was called **Framheim**. It was a prefabricated wooden hut, 8 metres by 4, designed by the carpenter Jørgen Stubberud. The men dug workshops and storerooms into the snow around it, linked by tunnels, in the style of an Inuit settlement. The cook, Adolf Lindstrøm, also ran the weather station.",
+    "Before winter, sledge teams laid food depots across the ice shelf at 80°, 81° and 82° South. The sun set on April 21 and did not return until August 24. Through the dark months the men tested and lightened every piece of gear."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-13/framheim-moonlight.jpg",
+   "caption": "Framheim buried in snow by moonlight, April 1911. This hand-coloured glass lantern slide was one of the images Amundsen showed on his lecture tours. Only the chimney and vents stick out of the drifts.",
+   "credit": "Photographer unknown, National Library of Norway, via Wikimedia Commons, no known copyright restrictions (public domain)",
+   "link": "https://commons.wikimedia.org/wiki/File:Nedsn%C3%B8dd_Framheim_i_m%C3%A5neskinn,_april_1911_(7642134430).jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're Roald Amundsen",
+   "prompt": "It's late August 1911. The sun is back. You know Scott has motor sledges and could start early. Your men are restless. The temperature outside is still often below −50 °C. When do you leave for the pole?",
+   "options": [
+    {
+     "label": "Go now, in early September",
+     "result": "That's what Amundsen did, and it nearly ended the expedition. Eight men left on September 8. In temperatures around −56 °C dogs froze to death, and within days the party turned back to Framheim in scattered groups. Several men had frostbitten feet that took weeks to heal."
+    },
+    {
+     "label": "Wait for spring in mid-October",
+     "result": "This is where Amundsen ended up after the failed start. The second attempt left on October 19 in milder weather, with a smaller, faster team."
+    },
+    {
+     "label": "Wait to see what Scott does",
+     "result": "There was no way to know. The two bases were hundreds of kilometres apart, with no radio between them. Each leader had to plan blind."
+    }
+   ],
+   "reveal": "The false start caused the expedition's worst quarrel. **Hjalmar Johansen**, a veteran of Nansen's Arctic journey, openly accused Amundsen of leaving men behind in the rush back to the hut. Amundsen dropped him from the polar team and sent him east with Kristian Prestrud and Stubberud to explore King Edward VII Land instead."
+  },
+  {
+   "type": "text",
+   "h": "Up the glacier",
+   "paras": [
+    "The polar party left on October 19, 1911. (Amundsen's own book gives the 19th, and some later sources give the 20th.) There were five men, four sledges, and thirteen dogs pulling each sledge. They raced across the ice shelf, picking up food at their depots, and built snow cairns along the way so they could find their route home.",
+    "On November 11 they reached the mountains at the edge of the shelf. Nobody had ever crossed them here. They found a steep, broken glacier, which Amundsen named after one of his sponsors, Axel Heiberg, and they climbed it from November 17 to November 21, dragging loads up to the high polar plateau.",
+    "At the top came the part of the plan the men dreaded. Of the 42 dogs that had made the climb, 24 were shot. Each man killed his own dogs. The meat fed the surviving dogs and the men, and some was left in a depot for the journey back. The men named the camp the **Butcher's Shop**. Amundsen had planned this from the start: the dogs were both engines and food, and the loads got lighter as the dogs grew fewer.",
+    "Beyond lay hidden crevasses on the Devil's Glacier and a hollow, echoing crust they called the Devil's Ballroom. By December 8 they had passed the farthest point south that Ernest Shackleton's party had reached in 1909, and they were within about 95 miles of the pole."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "How many dogs were left?",
+   "unit": "dogs",
+   "items": [
+    {
+     "label": "Leaving Framheim, Oct 19",
+     "value": 52
+    },
+    {
+     "label": "Top of the glacier, before the Butcher's Shop",
+     "value": 42
+    },
+    {
+     "label": "Going on after the Butcher's Shop",
+     "value": 18
+    },
+    {
+     "label": "Arriving at the pole, Dec 14",
+     "value": 17
+    },
+    {
+     "label": "Back at Framheim, Jan 25",
+     "value": 11
+    }
+   ],
+   "note": "Counts from Amundsen's book, *The South Pole* (1912). One dog, Major, wandered off at 88° 25′ S. Another, Helge, was killed for food at the pole itself. The 11 survivors came home pulling two sledges."
+  },
+  {
+   "type": "decision",
+   "h": "You're one of the five, at the Butcher's Shop",
+   "prompt": "You're at the top of the glacier with 42 dogs. The plan says 24 of them must die here. You raised these dogs from puppies on the voyage south. What do you do?",
+   "options": [
+    {
+     "label": "Keep every dog and push on",
+     "result": "More dogs means more pulling power, but every dog eats. Without the meat from the dogs that were killed, the food for the last stage and the return would run out."
+    },
+    {
+     "label": "Send the extra dogs back down",
+     "result": "Dogs can't travel alone across hundreds of kilometres of ice, and sending a man with them would split a team of only five."
+    },
+    {
+     "label": "Follow the plan",
+     "result": "That's what happened. Amundsen called the dogs *\"our brave companions and faithful helpers,\"* and each man shot his own. The surviving dogs ate the meat, and so did the men."
+    }
+   ],
+   "reveal": "Scott's expedition also killed animals for food: its ponies were shot near the foot of the Beardmore Glacier. The difference was that Amundsen built his whole journey around the dogs, as engines on the way out and as food along the way."
+  },
+  {
+   "type": "text",
+   "h": "Finding a point on a blank plain",
+   "paras": [
+    "The South Pole looks like nowhere else in particular. There is no landmark and no marker, only snow. So on December 14 Amundsen's first reading, about 89° 56′ South, told him he was very close but not quite there. The team did what navigators at sea would do. They took sun sightings with a sextant and an artificial horizon every hour for a full day. Three men skied out about 20 km in different directions, planting markers, so that the real pole was almost certainly somewhere inside the circle they drew around their camp.",
+    "On December 16 and 17 they moved a few kilometres closer, and Hanssen and Bjaaland skied out again to get as near the exact spot as their instruments allowed. There they pitched a small tent and named it **Polheim**. Inside, Amundsen left spare equipment, a letter to King Haakon VII, and a few lines for Scott, who Amundsen expected would be the next to arrive. Then they turned for home.",
+    "One oddity: because the expedition had not adjusted its calendar for the date line, some Norwegian records give December 15. Amundsen used December 14 in his telegram and his book, and that date stuck."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-13/pole-observations.jpg",
+   "caption": "Amundsen and Hanssen taking observations at the pole, December 14 to 17, 1911. One man reads the sun's height with a sextant while the other tends the artificial horizon, a box holding a level reflecting surface that stands in for the sea's horizon.",
+   "credit": "Photographer unknown, National Library of Norway, via Wikimedia Commons, no known copyright restrictions (public domain)",
+   "link": "https://commons.wikimedia.org/wiki/File:Roald_Amundsen_og_Helmer_Hanssen_gj%C3%B8r_observasjoner_p%C3%A5_Sydpolen,_1911_(6890566753).jpg"
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: how do you prove you're at the pole?",
+   "intro": "At sea, latitude comes from the sun's height. At the pole there's a neat trick: the sun doesn't rise or set in December, it just circles the sky. Here's the geometry Amundsen's team was exploiting.",
+   "lines": [
+    "One minute of arc of latitude = 1 nautical mile = 1.852 km (this is how the nautical mile was defined).",
+    "First reading on Dec 14: 89° 56′ S. Distance to the pole = 90° − 89° 56′ = 4′ = 4 × 1.852 ≈ 7.4 km.",
+    "Sun's declination on Dec 14 ≈ −23.3° (from δ ≈ −23.44° × cos[360°/365 × (N + 10)] with N = 348, so cos(353.1°) ≈ 0.993).",
+    "Exactly at the pole, the sun's altitude h = |δ| ≈ 23.3° all day long: it circles at a constant height.",
+    "At a distance d from the pole, the sun is higher when it is on your side of the pole and lower 12 hours later: h swings between |δ| − d and |δ| + d. With d = 4′, h swings by ±4′ ≈ ±0.07° over 24 hours.",
+    "So hourly readings for a full day turn into a measurement of d: half the day's swing in sun height (in arcminutes) equals your distance from the pole in nautical miles.",
+    "Skiing out r ≈ 20 km in several directions marks a circle of area πr² = π × 20² ≈ 1,257 km², far larger than the ≈ 7.4 km uncertainty."
+   ],
+   "note": "Assumptions: a spherical Earth; atmospheric refraction (about 2′ at this altitude) is treated as constant through the day, so it cancels out of the swing; and the declination changes by well under 0.1′ per hour near the solstice, so it's ignored. A good sextant reading in 1911 was accurate to roughly 1′, about 2 km on the ground."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-13/four-men-at-pole.jpg",
+   "caption": "Wisting, Bjaaland, Hassel and Amundsen at the pole with the Norwegian flag. Helmer Hanssen took the picture. The National Library of Norway dates it December 15, and the Commons file says December 14, which matches the date-line confusion described above.",
+   "credit": "Helmer Hanssen, National Library of Norway, via Wikimedia Commons, no known copyright restrictions (public domain)",
+   "link": "https://commons.wikimedia.org/wiki/File:Oscar_Wisting,_Olav_Bjaaland,_Sverre_Hassel_og_Roald_Amundsen_p%C3%A5_Sydpolen_14.12.1911_(7635391194).jpg"
+  },
+  {
+   "type": "figure",
+   "h": "Map: two routes to the pole, 1911 to 1912",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='mland coast' d='M0 50 C30 58 60 62 84 58 C96 56 104 64 100 76 L118 72 C160 78 220 86 270 92 C300 94 330 84 360 72 V440 H0 Z'/>\n<path class='zone' opacity='.5' d='M100 76 L118 72 C160 78 220 86 270 92 C300 94 330 84 360 72 V286 C330 294 290 300 250 298 C215 296 190 290 165 268 C140 240 120 190 104 140 C98 115 96 95 100 76 Z'/>\n<path class='coast' fill='none' d='M100 76 L118 72 C160 78 220 86 270 92 C300 94 330 84 360 72'/>\n<path class='coast' fill='none' opacity='.7' d='M60 70 C80 110 96 160 120 210 C140 250 160 276 200 294 C240 306 300 300 360 288'/>\n<g class='far' opacity='.6'><path d='M70 96 L78 84 L86 98 Z'/><path d='M92 150 L100 137 L108 152 Z'/><path d='M118 214 L126 201 L134 216 Z'/><path d='M150 262 L158 249 L166 264 Z'/><path d='M228 305 L236 292 L244 307 Z'/><path d='M300 302 L308 289 L316 304 Z'/></g>\n<path class='route2' fill='none' d='M95.9 62.5 L122.0 111.6 L151.5 230.2 L144.1 276.0 L180 410'/>\n<path class='route' fill='none' d='M273.0 93.9 L180 410'/>\n<text class='lbl-w' x='190' y='40' text-anchor='middle'>ROSS SEA</text>\n<text class='lbl' x='230' y='190' text-anchor='middle'>ROSS ICE SHELF</text>\n<text class='lbl' x='96' y='330' text-anchor='middle'>POLAR PLATEAU</text>\n<text class='lbl' transform='rotate(58 112 196)' x='112' y='196' text-anchor='middle'>Transantarctic Mts</text>\n<text class='lbl' x='296' y='322' text-anchor='middle'>Queen Maud Mts</text>\n<text class='lbl-p' x='180' y='436' text-anchor='middle'>SOUTH POLE</text>\n<text class='lbl' x='296' y='112' text-anchor='middle'>Bay of Whales</text>\n<text class='lbl' x='58' y='48' text-anchor='middle'>Ross Island</text>\n<g class='compass'><path d='M336 22 L342 40 L336 36 L330 40 Z'/><text class='lbl' x='336' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='14' y='392' width='130' height='3'/><text class='lbl' x='14' y='386'>500 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='273.0' cy='93.9' r='8'/><text x='273.0' y='97.4' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='95.9' cy='62.5' r='8'/><text x='95.9' y='66.0' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='216.1' cy='288.1' r='8'/><text x='216.1' y='291.6' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='151.5' cy='230.2' r='8'/><text x='151.5' y='233.7' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='125.1' cy='116.6' r='8'/><text x='125.1' y='120.1' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='293.9' cy='146.9' r='8'/><text x='293.9' y='150.4' text-anchor='middle'>6</text></g>\n<g class='pin pin-acc'><circle cx='180' cy='410' r='6'/></g>\n</svg>",
+   "caption": "Simplified map of the Ross Ice Shelf region, roughly to scale, with the pole at the bottom. Amundsen's route runs straight from pin 1. Scott's route starts at pin 2 and climbs the Beardmore Glacier. \"N\" points away from the pole, toward the Ross Sea.",
+   "legend": [
+    "Framheim, Amundsen's base on the Bay of Whales",
+    "Cape Evans, Scott's base on Ross Island",
+    "The Butcher's Shop, top of the Axel Heiberg Glacier (about 85° 36′ S)",
+    "Foot of the Beardmore Glacier, where Scott's dog teams turned back on December 11",
+    "Scott's last camp, about 11 miles short of One Ton Depot",
+    "Farthest south of Shirase's Dash Patrol, 80° 05′ S, January 28, 1912"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The other team",
+   "paras": [
+    "Scott's expedition was larger and far more scientific, with geologists and biologists at its base at Cape Evans. For the pole he used a mix of transport: motor sledges, Manchurian ponies, dog teams and, at the end, men pulling the sledges themselves.",
+    "The polar journey left on November 1, 1911. The motor sledges broke down early. The ponies struggled in soft snow and were shot near the foot of the Beardmore Glacier, partly to feed the men and dogs. The dog teams, driven by Cecil Meares and a young Russian dog driver named **Dimitri Gerof**, turned back on December 11, as planned. From there the British hauled their sledges up the glacier and across the plateau on foot.",
+    "The final party was Scott, Edward Wilson, Henry Bowers, Lawrence Oates and Edgar Evans. On January 16, 1912, Bowers spotted a black flag tied to a sledge bearer. Next to it were ski tracks and the paw prints of many dogs. They reached the pole the next day and found Polheim nearby. Scott wrote in his journal: *\"Great God! this is an awful place.\"*",
+    "The way back was a disaster. Evans collapsed and died on February 17. In mid-March, Oates, whose feet were badly frostbitten, walked out of the tent into a blizzard and was never seen again. Scott, Wilson and Bowers died in their tent around the end of March, about 11 miles from a depot full of food and fuel. Scott's last diary entry is dated March 29. A search party found the tent on November 12, 1912."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-13/scott-party-at-pole.jpg",
+   "caption": "Members of Scott's party beside Amundsen's tent, Polheim, in January 1912. The Norwegian flag still flies above it. None of the five men in Scott's polar party survived the return journey.",
+   "credit": "Photograph by a member of Scott's polar party (usually credited to Henry Bowers), Library of Congress, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Terra_Nova_expedition_at_the_South_Pole_-_LOC_3a12745u.jpg"
+  },
+  {
+   "type": "myth",
+   "claim": "Scott lost because he refused to use dogs.",
+   "verdict": "False, though dogs were part of the difference",
+   "text": "Scott did take dogs, along with ponies and motor sledges, and his dog teams went as far as the foot of the Beardmore Glacier before turning back on December 11 as planned. The real gap was in how the animals were used and how well the men could handle them. Amundsen's men were expert skiers and dog drivers who had learned from Inuit methods, and their whole plan, including the Butcher's Shop, was built around dogs to the pole and back. Scott's plan relied on men pulling sledges for the hardest part of the journey, which is exhausting, slow work at high altitude in extreme cold."
+  },
+  {
+   "type": "text",
+   "h": "A third expedition",
+   "paras": [
+    "There was a third team in the Antarctic that summer, and it is often left out of the story. **Nobu Shirase**, a Japanese army lieutenant, led an expedition on a small ship called *Kainan Maru*, with 27 men and 30 dogs. It reached Antarctica in March 1911, too late to land, and spent about seven months camped in Sydney, where some locals suspected the crew of spying. The geologist Edgeworth David defended them, and Shirase thanked him with a 1640s sword now in the Australian Museum.",
+    "*Kainan Maru* sailed south again in November 1911. On January 17, 1912, while Amundsen's party was still on its way back from the pole, the Japanese ship sailed into the Bay of Whales, where *Fram* was waiting. The Norwegian crew went aboard for a visit before a gale pushed both ships out to sea. Later that month Shirase's \"Dash Patrol\" sledged south across the ice shelf and reached 80° 05′ South on January 28. They named the area the Yamato Snowfield and claimed it for Japan. Part of the coast they explored is now called the Shirase Coast."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The news, and what came after",
+   "paras": [
+    "Amundsen's party reached Framheim at 4 a.m. on January 25, 1912, with two sledges and eleven dogs. *\"Ninety-nine days the trip had taken,\"* Amundsen wrote. *Fram* carried them north to Hobart, Tasmania, arriving on March 7. Amundsen kept his crew silent until he had sent telegrams to King Haakon, Nansen and his brother. The next day a long cable went to the London *Daily Chronicle*, which had bought the story.",
+    "Norway had become fully independent from its union with Sweden only in 1905, and the pole made Amundsen a national hero. King George V and Theodore Roosevelt sent congratulations. In Britain the reaction was cooler. Some figures in the Royal Geographical Society called his secret change of plan unsporting. When news of Scott's death arrived in February 1913, the British public turned Scott into a symbol of courage, and for decades the Norwegian victory sat in the shadow of the British tragedy.",
+    "Amundsen flew over the North Pole in an airship in 1926 and disappeared in 1928 on a flight out of Tromsø, searching for the crashed airship *Italia*. Framheim is gone too: its patch of ice shelf broke away around 1960."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "1903 to 1905",
+     "title": "Winters at Gjoa Haven",
+     "text": "Amundsen's Gjøa crew live beside the Netsilik Inuit and learn to dress, travel and camp the Inuit way."
+    },
+    {
+     "when": "Sept 1909",
+     "title": "The north is taken",
+     "text": "Cook and Peary each claim the North Pole. Amundsen secretly turns his plans south."
+    },
+    {
+     "when": "Sept 9, 1910",
+     "title": "Announcement at Madeira",
+     "text": "Amundsen tells his crew that Fram is heading for Antarctica, then cables Scott."
+    },
+    {
+     "when": "Jan 14, 1911",
+     "title": "Bay of Whales",
+     "text": "Fram arrives at the Ross Ice Shelf. The men build Framheim on the ice."
+    },
+    {
+     "when": "Feb to Mar 1911",
+     "title": "Depots laid",
+     "text": "Food depots are set out at 80°, 81° and 82° South."
+    },
+    {
+     "when": "Sept 8, 1911",
+     "title": "False start",
+     "text": "Eight men set out too early, meet temperatures near −56 °C and turn back. Johansen is later dropped from the polar team."
+    },
+    {
+     "when": "Oct 19, 1911",
+     "title": "The real start",
+     "text": "Five men, four sledges and 52 dogs leave Framheim."
+    },
+    {
+     "when": "Nov 17 to 21",
+     "title": "Axel Heiberg Glacier",
+     "text": "The team climbs a glacier nobody had seen before. At the top, 24 dogs are killed at the Butcher's Shop."
+    },
+    {
+     "when": "Dec 14, 1911",
+     "title": "The pole",
+     "text": "Around 3 p.m. the Norwegians reach the pole. They stay until December 17 to confirm their position and leave the tent Polheim."
+    },
+    {
+     "when": "Jan 17, 1912",
+     "title": "Scott arrives, Shirase at the Bay of Whales",
+     "text": "Scott's party reaches the pole and finds Polheim. The same day the Japanese ship Kainan Maru meets Fram in the Bay of Whales."
+    },
+    {
+     "when": "Jan 25, 1912",
+     "title": "Home to Framheim",
+     "text": "Amundsen's party returns after 99 days with eleven dogs."
+    },
+    {
+     "when": "Mar 7, 1912",
+     "title": "News from Hobart",
+     "text": "Fram reaches Tasmania and Amundsen cables the news to Norway."
+    },
+    {
+     "when": "Late Mar 1912",
+     "title": "Scott's last camp",
+     "text": "Scott, Wilson and Bowers die in their tent about 11 miles from a depot. Evans and Oates have already died."
+    },
+    {
+     "when": "Nov 12, 1912",
+     "title": "The tent is found",
+     "text": "A search party finds Scott's tent, his journals and the bodies of the three men."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-13/bjaaland-dog-team.jpg",
+   "caption": "Olav Bjaaland with his dog team at the pole, December 14, 1911. During the winter the team had cut the weight of each sledge to about 48 pounds (22 kg), against about 165 pounds (75 kg) for Scott's.",
+   "credit": "Photographer unknown, National Library of Norway, via Wikimedia Commons, no known copyright restrictions (public domain)",
+   "link": "https://commons.wikimedia.org/wiki/File:Olav_Bjaaland_med_hundespannet_sitt_p%C3%A5_Sydpolen,_14._desember_1911_(7635391426).jpg"
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Film",
+     "title": "The South Pole film (1910 to 1912) and other polar expedition footage",
+     "source": "National Library of Norway, via European Film Gateway",
+     "url": "https://europeanfilmgateway.eu/content/nasjonalbiblioteket-polar-expeditions",
+     "note": "Amundsen's own expedition footage, which he showed on lecture tours. It is on UNESCO's Memory of the World register."
+    },
+    {
+     "kind": "Photos",
+     "title": "Glass plates from the South Pole",
+     "source": "National Library of Norway on Flickr",
+     "url": "https://www.flickr.com/photos/national_library_of_norway/6890566753",
+     "note": "Browse the library's full set of Amundsen expedition photographs from here."
+    },
+    {
+     "kind": "Objects",
+     "title": "The Gjoa Haven collection",
+     "source": "Museum of Cultural History, University of Oslo",
+     "url": "https://khm.uio.no/english/collections/gjoahaven/about",
+     "note": "Netsilik objects collected by Amundsen's crew, shared online with the Nattilik Heritage Centre."
+    },
+    {
+     "kind": "Interactive",
+     "title": "Framheim: the hut on the ice",
+     "source": "Roald Amundsen's House",
+     "url": "https://amundsen.mia.no/en/resource/1910-1912-fram-expedition-framheim/",
+     "note": "Photos of the hut, its builders and its weather logs."
+    },
+    {
+     "kind": "Objects",
+     "title": "Shirase's sword",
+     "source": "Australian Museum",
+     "url": "https://australian.museum/learn/collections/museum-archives-library/historic-expeditions/shirase-sword/",
+     "note": "The 1640s blade Shirase gave to Edgeworth David in Sydney."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Amundsen switch from the North Pole to the South Pole?",
+   "options": [
+    "His ship couldn't handle Arctic ice",
+    "Cook and Peary claimed to have reached the North Pole first",
+    "Norway's king ordered him to",
+    "Scott invited him to race"
+   ],
+   "a": 1,
+   "why": "In September 1909 Frederick Cook and Robert Peary both announced they had reached the North Pole. A North Pole trip would no longer be a first, so Amundsen secretly turned south."
+  },
+  {
+   "q": "Which people taught Amundsen the skills with fur clothing, igloos and dog driving that he took to Antarctica?",
+   "options": [
+    "The Sámi of northern Norway",
+    "The Netsilik Inuit at Gjoa Haven",
+    "The Chukchi of Siberia",
+    "Greenlandic Inuit at Thule"
+   ],
+   "a": 1,
+   "why": "During the Gjøa expedition, from 1903 to 1905, Amundsen's crew lived beside the Netsilik Inuit on King William Island and learned their methods."
+  },
+  {
+   "q": "What was the \"Butcher's Shop\"?",
+   "options": [
+    "The cook's storeroom at Framheim",
+    "A depot of seal meat on the ice shelf",
+    "The camp at the top of the glacier where 24 dogs were killed for food",
+    "Scott's name for the Beardmore Glacier"
+   ],
+   "a": 2,
+   "why": "At the top of the Axel Heiberg Glacier, 24 of the 42 dogs were shot as planned. Their meat fed the men and the remaining 18 dogs."
+  },
+  {
+   "q": "At the exact South Pole in December, how does the sun move?",
+   "options": [
+    "It rises in the east and sets in the west",
+    "It circles the sky at nearly constant height",
+    "It stays below the horizon",
+    "It sits directly overhead at noon"
+   ],
+   "a": 1,
+   "why": "At the pole the sun circles at a height equal to its declination, about 23° in mid-December. Any daily up-and-down swing in its height tells you how far you are from the pole."
+  },
+  {
+   "q": "How did Scott's dog teams fit into his plan?",
+   "options": [
+    "He brought no dogs at all",
+    "Dogs went all the way to the pole",
+    "Dogs went as far as the foot of the Beardmore Glacier and then turned back",
+    "Dogs were used only at the base"
+   ],
+   "a": 2,
+   "why": "Cecil Meares and Dimitri Gerof drove the dog teams to the foot of the Beardmore Glacier and turned back on December 11, as planned. Men hauled the sledges from there."
+  },
+  {
+   "q": "What happened when the Japanese ship Kainan Maru reached the Bay of Whales in January 1912?",
+   "options": [
+    "It rescued Scott's men",
+    "It met Fram, whose crew went aboard for a visit",
+    "It found Framheim abandoned",
+    "It carried the news of Amundsen's win to Japan"
+   ],
+   "a": 1,
+   "why": "Kainan Maru arrived on January 17, 1912, while Amundsen was still returning from the pole. Fram's crew visited the Japanese ship before a gale drove both ships out to sea."
+  }
+ ],
+ "sources": [
+  {
+   "title": "The South Pole: An Account of the Norwegian Antarctic Expedition in the Fram, 1910 to 1912 (Roald Amundsen, 1912)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/3415/pg3415.html"
+  },
+  {
+   "title": "Race to the South Pole: Scott and Amundsen",
+   "publisher": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/stories/topics/race-south-pole-scott-amundsen"
+  },
+  {
+   "title": "Amundsen Reaches the South Pole",
+   "publisher": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/amundsen-reaches-south-pole"
+  },
+  {
+   "title": "Fram-ekspedisjonen 1910 to 1912",
+   "publisher": "Store norske leksikon",
+   "url": "https://snl.no/Fram-ekspedisjonen_-_1910%E2%80%931912"
+  },
+  {
+   "title": "South Pole 1911 gallery",
+   "publisher": "Norwegian Polar Institute (Nansen and Amundsen archive)",
+   "url": "https://nettarkiv.npolar.no/www.nansenamundsen.no/en/galleries/amundsen/south-pole-1911/index.html"
+  },
+  {
+   "title": "Amundsen",
+   "publisher": "National Geographic",
+   "url": "https://www.nationalgeographic.com/magazine/article/amundsen"
+  },
+  {
+   "title": "How Roald Amundsen learned from the Inuit",
+   "publisher": "Canadian Geographic",
+   "url": "https://canadiangeographic.ca/?p=6615"
+  },
+  {
+   "title": "The Gjoa Haven collection: about the project",
+   "publisher": "Museum of Cultural History, University of Oslo",
+   "url": "https://khm.uio.no/english/collections/gjoahaven/about"
+  },
+  {
+   "title": "Lessons from the Arctic: how Roald Amundsen won the race to the South Pole",
+   "publisher": "Australian National Maritime Museum",
+   "url": "https://sea.museum/2017/03/21/lessons-from-the-arctic-how-roald-amundsen-won-the-race-to-the-south-pole"
+  },
+  {
+   "title": "1910 to 1912 Fram expedition: Framheim",
+   "publisher": "Roald Amundsen's House (Follo Museum, Mia)",
+   "url": "https://amundsen.mia.no/en/resource/1910-1912-fram-expedition-framheim/"
+  },
+  {
+   "title": "Roald Amundsen in Hobart",
+   "publisher": "Tasmanian Government, Department of State Growth",
+   "url": "https://www.stategrowth.tas.gov.au/__data/assets/pdf_file/0011/77897/Roald_Amundsen_in_Hobart.pdf"
+  },
+  {
+   "title": "Scott's Last Expedition, Volume I (journals of R. F. Scott, 1913)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/11579/pg11579.html"
+  },
+  {
+   "title": "The Worst Journey in the World, chapter 10 (Apsley Cherry-Garrard, 1922)",
+   "publisher": "Standard Ebooks",
+   "url": "https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world/text/chapter-10"
+  },
+  {
+   "title": "When a search party discovered the frozen body of a British explorer who raced to the South Pole and lost",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/when-a-search-party-discovered-the-frozen-body-of-a-british-explorer-who-raced-to-the-south-poleand-lost-180985164/"
+  },
+  {
+   "title": "British Antarctic Expedition 1910 to 1913",
+   "publisher": "Scott Polar Research Institute Picture Library, University of Cambridge",
+   "url": "https://www.spri.cam.ac.uk/picturelibrary/expeditions/terranova/14.html"
+  },
+  {
+   "title": "Shirase's sword: about the expedition",
+   "publisher": "Australian Museum",
+   "url": "https://australian.museum/learn/collections/museum-archives-library/historic-expeditions/shirase-sword/"
+  },
+  {
+   "title": "Shirase Antarctic Expedition exhibit panel (in Japanese)",
+   "publisher": "National Institute of Polar Research, Japan",
+   "url": "https://www.nipr.ac.jp/science-museum/archive/special/ouchi/kikaku2020SPR/pdf/02.pdf"
+  },
+  {
+   "title": "Nasjonalbiblioteket: polar expeditions film collection",
+   "publisher": "European Film Gateway",
+   "url": "https://europeanfilmgateway.eu/content/nasjonalbiblioteket-polar-expeditions"
+  },
+  {
+   "title": "Amundsen expedition glass plates (photo records and rights)",
+   "publisher": "National Library of Norway on Flickr",
+   "url": "https://www.flickr.com/photos/national_library_of_norway/7635391194"
+  },
+  {
+   "title": "Photographs used in this lesson",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Terra_Nova_expedition_at_the_South_Pole_-_LOC_3a12745u.jpg"
+  }
+ ]
+}

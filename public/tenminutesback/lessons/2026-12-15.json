@@ -1,0 +1,538 @@
+{
+ "id": "2026-12-15",
+ "date": "2026-12-15",
+ "title": "Two Trumpets in Golden Bay",
+ "dek": "On the night of December 18, 1642, two Dutch ships and two Māori canoes blew trumpets at each other across dark water. Neither side understood the other, and before the next day was over four sailors were dead.",
+ "yearLabel": "1642",
+ "year": 1642,
+ "region": "Oceania and the Pacific",
+ "place": "Golden Bay (Mohua), New Zealand",
+ "themes": [
+  "Turning points",
+  "Influential people",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#27805c",
+ "accent2": "#7a4a12",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='mohua-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='130' fill='url(#mohua-sky)'/>\n<circle class='glow' opacity='.25' cx='92' cy='86' r='34'/><circle class='glow' cx='92' cy='86' r='17'/>\n<path class='far' d='M0 112 L26 96 L48 104 L80 82 L104 96 L138 88 L170 104 L206 92 L240 106 L276 84 L306 70 L340 88 L372 74 L400 84 V132 H0 Z'/>\n<path class='far' opacity='.6' d='M0 122 C60 112 130 120 190 114 C260 120 330 108 400 114 V134 H0 Z'/>\n<rect class='water' y='128' width='400' height='112'/>\n<g class='glow' opacity='.4'><rect x='78' y='134' width='30' height='2' rx='1'/><rect x='84' y='140' width='20' height='2' rx='1'/><rect x='74' y='147' width='34' height='2' rx='1'/></g>\n<g class='water-hi'><rect x='16' y='156' width='46' height='2' rx='1'/><rect x='200' y='176' width='70' height='2' rx='1'/><rect x='336' y='166' width='48' height='2' rx='1'/><rect x='150' y='146' width='40' height='2' rx='1'/><rect x='300' y='222' width='70' height='2' rx='1'/><rect x='20' y='226' width='60' height='2' rx='1'/></g>\n<g transform='translate(204 134) scale(0.78 0.78)'>\n<path class='ink' d='M-44 0 L-40 -16 L-34 -16 L-32 -7 L26 -7 L30 -13 L40 -14 L36 4 C30 12 -34 12 -40 8 Z'/>\n<rect class='acc2' x='-34' y='-4' width='62' height='3'/>\n<rect class='ink' x='-24' y='-58' width='2.4' height='52'/><rect class='ink' x='0' y='-74' width='2.8' height='68'/><rect class='ink' x='22' y='-56' width='2.4' height='50'/>\n<rect class='ink' x='-35' y='-46' width='24' height='1.8'/><rect class='ink' x='-14' y='-58' width='31' height='2'/><rect class='ink' x='-11' y='-38' width='25' height='2'/><rect class='ink' x='12' y='-44' width='22' height='1.8'/>\n<path class='paper' opacity='.85' d='M-35 -44 q12 5 24 0 v-2 h-24 Z M-14 -56 q15 6 31 0 v-2 h-31 Z M-11 -36 q12 5 25 0 v-2 h-25 Z M12 -42 q11 4 22 0 v-2 h-22 Z'/>\n<path class='ink' d='M38 -12 L58 -24 L58 -22.5 L38 -9 Z'/>\n<path class='acc' d='M1 -74 h14 l-4 3.5 l4 3.5 h-14 Z'/>\n<circle class='glow' opacity='.35' cx='-38' cy='-21' r='7'/><circle class='glow' cx='-38' cy='-21' r='3'/>\n<rect class='glow' x='-30' y='1' width='3' height='3'/><rect class='glow' x='-20' y='1' width='3' height='3'/><rect class='glow' x='-10' y='1' width='3' height='3'/><rect class='glow' x='2' y='1' width='3' height='3'/><rect class='glow' x='14' y='1' width='3' height='3'/>\n</g>\n<g transform='translate(322 142) scale(1.0 1.0)'>\n<path class='ink' d='M-44 0 L-40 -16 L-34 -16 L-32 -7 L26 -7 L30 -13 L40 -14 L36 4 C30 12 -34 12 -40 8 Z'/>\n<rect class='acc2' x='-34' y='-4' width='62' height='3'/>\n<rect class='ink' x='-24' y='-58' width='2.4' height='52'/><rect class='ink' x='0' y='-74' width='2.8' height='68'/><rect class='ink' x='22' y='-56' width='2.4' height='50'/>\n<rect class='ink' x='-35' y='-46' width='24' height='1.8'/><rect class='ink' x='-14' y='-58' width='31' height='2'/><rect class='ink' x='-11' y='-38' width='25' height='2'/><rect class='ink' x='12' y='-44' width='22' height='1.8'/>\n<path class='paper' opacity='.85' d='M-35 -44 q12 5 24 0 v-2 h-24 Z M-14 -56 q15 6 31 0 v-2 h-31 Z M-11 -36 q12 5 25 0 v-2 h-25 Z M12 -42 q11 4 22 0 v-2 h-22 Z'/>\n<path class='ink' d='M38 -12 L58 -24 L58 -22.5 L38 -9 Z'/>\n<path class='acc' d='M1 -74 h14 l-4 3.5 l4 3.5 h-14 Z'/>\n<circle class='glow' opacity='.35' cx='-38' cy='-21' r='7'/><circle class='glow' cx='-38' cy='-21' r='3'/>\n<rect class='glow' x='-30' y='1' width='3' height='3'/><rect class='glow' x='-20' y='1' width='3' height='3'/><rect class='glow' x='-10' y='1' width='3' height='3'/><rect class='glow' x='2' y='1' width='3' height='3'/><rect class='glow' x='14' y='1' width='3' height='3'/>\n</g>\n<g transform='translate(8 -2)'>\n<path class='ink' opacity='.25' d='M10 222 C60 229 170 229 232 220 L230 224 C170 233 60 233 12 226 Z'/>\n<path class='wood' d='M4 178 C2 186 6 200 22 208 C70 220 176 220 218 206 C230 202 238 192 240 182 L233 184 C228 194 216 199 200 200 C150 206 70 206 34 200 C20 196 14 188 12 178 Z'/>\n<path class='ink' d='M4 178 C-2 162 2 146 12 138 C8 150 12 164 14 178 Z'/><path class='ink' d='M240 182 l8 -6 l-3 9 l-9 5 Z'/>\n<path class='acc' d='M30 206 C76 215 170 215 212 204 L211 207 C170 218 76 218 31 209 Z'/>\n<g class='ink'>\n<circle cx='42' cy='181' r='5'/><path d='M34 201 C34 190 37 187 42 187 C48 187 50 190 50 203 Z'/>\n<circle cx='68' cy='182' r='5'/><path d='M60 204 C60 191 63 188 68 188 C74 188 76 191 76 205 Z'/>\n<circle cx='94' cy='182' r='5'/><path d='M86 206 C86 191 89 188 94 188 C100 188 102 191 102 206 Z'/>\n<circle cx='120' cy='182' r='5'/><path d='M112 206 C112 191 115 188 120 188 C126 188 128 191 128 206 Z'/>\n<circle cx='146' cy='182' r='5'/><path d='M138 206 C138 191 141 188 146 188 C152 188 154 191 154 205 Z'/>\n<path d='M54 186 L59 184 L50 220 L45 226 L44 219 Z'/><path d='M80 187 L85 185 L76 221 L71 228 L70 220 Z'/><path d='M106 187 L111 185 L102 222 L97 229 L96 221 Z'/><path d='M132 187 L137 185 L128 221 L123 228 L122 220 Z'/><path d='M158 186 L163 184 L154 220 L149 227 L148 219 Z'/>\n<circle cx='190' cy='154' r='6'/><path d='M181 203 C180 178 181 163 190 162 C199 163 200 178 199 202 Z'/>\n<path d='M194 165 L207 158 L205 154 L193 160 Z'/>\n</g>\n<path class='paper' d='M204 149 L222 140 C227 143 228 150 224 154 L206 156 Z'/><path class='ink' d='M197 152 L206 149.5 L207 154.5 L197 155.5 Z'/>\n<g class='paper'><path d='M41 177 L38 168 L43 176 Z'/><path d='M67 178 L64 169 L69 177 Z'/><path d='M93 178 L90 169 L95 177 Z'/><path d='M119 178 L116 169 L121 177 Z'/><path d='M145 178 L142 169 L147 177 Z'/><path d='M188 149 L184 138 L191 148 Z'/></g>\n<path class='acc2' d='M181 176 L199 176 L200 199 L181 200 Z'/>\n</g>\n<path class='fg' d='M0 240 V214 C20 216 34 226 60 240 Z'/><path class='fg' d='M400 240 V206 C372 212 350 226 322 240 Z'/>\n</svg>",
+ "heroAlt": "Illustration: at dusk a man standing in a Māori canoe blows a shell trumpet toward two Dutch sailing ships anchored with their lanterns lit, with dark hills behind them.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "110",
+     "l": "men on Tasman's two ships"
+    },
+    {
+     "v": "22",
+     "l": "canoes counted near the shore as the Dutch left"
+    },
+    {
+     "v": "4",
+     "l": "Dutch sailors killed"
+    },
+    {
+     "v": "127 yrs",
+     "l": "until the next recorded European visit"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The people of Mohua",
+   "paras": [
+    "New Zealand was one of the last large places on Earth that people reached. Radiocarbon dates on rat-gnawed seeds put the arrival of Polynesian voyagers, and the rats that came with them, at about 1280 CE. By 1642 their descendants, the Māori, had lived there for some 360 years and had divided the country among many tribes, or *iwi*.",
+    "The north-western corner of the South Island belonged to **Ngāti Tūmatakōkiri**. Their ancestors had come down from the Taupō district in the middle of the North Island and reached the top of the South Island in the 1500s. Golden Bay, which they called **Mohua**, was good country for growing kūmara, the sweet potato their ancestors had carried across the Pacific. They also had rivals who raided them, so they had reason to be wary of strangers. On December 17, sailing up the coast, a Dutch crew saw the smoke of fires on shore."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-15/farewell-spit-from-space.jpg",
+   "caption": "Farewell Spit, about 30 km of sand at the top of the South Island, seen from a NASA satellite. Tasman's ships came along its outer side, then turned in behind it. The clash happened off the headland at the lower right.",
+   "credit": "NASA and U.S./Japan ASTER Science Team, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Farewell_Spit.jpg"
+  },
+  {
+   "type": "text",
+   "h": "A company looking for customers",
+   "paras": [
+    "The ships belonged to the Dutch East India Company, then one of the richest businesses in the world. Its governor-general in Batavia (now Jakarta), Anthony van Diemen, wanted to know what lay in the empty southern part of the map. There might be a continent with gold and new customers, or a fast sea route to Chile. He gave the job to **Abel Tasman**, a skipper of about 40 from a village in Groningen, and to **Frans Visscher**, the pilot who did the navigating.",
+    "They left Batavia on August 14, 1642, with 60 men on the *Heemskerck* and 50 on the *Zeehaen*. They sailed west first, all the way to Mauritius, to pick up the strong westerly winds of the far south. Then they ran east for weeks through cold, empty ocean. On November 24 they sighted Tasmania, which Tasman named Van Diemen's Land after his boss. On December 13 a new coast rose ahead, \"a large, high-lying land.\" It was probably the Southern Alps."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: ten months around Australia",
+   "svg": "<svg viewBox='0 0 360 171' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='171'/>\n<path class='mland coast' d='M67.9 140.6 L67.3 141.6 L63.9 141.7 L64.3 139.2 Z M7.2 80.1 L9.7 75.7 L8.8 69.8 L9.9 67.1 L14.0 66.2 L17.1 63.5 L20.4 57.9 L23.3 64.9 L22.7 66.7 L21.5 66.0 L21.7 68.6 L15.8 86.5 L12.0 88.0 L9.0 86.6 Z M156.8 46.4 L157.2 45.5 L161.4 46.5 L162.2 48.0 L168.2 49.7 L165.7 50.6 L145.3 46.3 L146.8 44.2 Z M134.8 26.4 L141.9 30.9 L141.0 32.7 L146.9 37.9 L146.3 44.1 L143.8 44.2 L139.1 40.5 L130.2 27.1 L122.9 18.9 L127.7 19.5 Z M154.8 26.7 L158.1 27.0 L158.6 25.1 L162.2 24.2 L170.5 15.7 L176.0 19.1 L171.8 23.9 L175.5 29.1 L172.9 29.4 L172.3 32.9 L170.1 34.4 L169.2 40.0 L156.1 37.6 L153.2 30.2 Z M89.2 9.3 L92.9 14.4 L92.5 16.7 L89.7 17.8 L88.2 12.9 Z M153.8 0.0 L153.8 5.2 L144.8 12.0 L144.6 9.1 L141.1 7.5 L139.1 4.0 L135.2 3.1 L135.5 1.3 L133.5 1.3 L131.6 10.6 L133.1 10.6 L134.4 14.6 L140.8 20.3 L141.1 24.9 L142.8 27.5 L141.2 28.4 L136.4 25.0 L133.5 16.7 L130.0 12.5 L129.6 13.8 L130.6 5.7 L128.9 0.0 Z M89.4 0.4 L88.6 8.1 L83.4 13.4 L81.3 11.3 L76.9 0.0 Z M17.6 0.0 L7.7 3.0 L6.9 0.0 Z M3.9 0.2 L7.4 3.6 L6.0 5.0 L9.1 7.9 L23.9 4.4 L24.5 7.5 L17.2 21.7 L7.0 30.5 L0.0 38.7 L0.0 0.0 Z M0.0 53.6 L1.7 63.8 L0.0 67.1 Z M290.1 126.7 L295.1 121.1 L296.1 123.0 L297.7 122.1 L298.3 123.0 L294.9 127.5 L295.7 128.6 L292.1 129.4 L290.3 133.1 L287.4 134.8 L281.5 133.8 L282.3 131.4 Z M239.8 127.1 L235.7 127.9 L232.8 121.6 L240.6 121.9 Z M297.4 118.1 L299.1 117.3 L299.3 114.2 L294.7 107.8 L298.5 109.5 L302.1 114.6 L307.8 114.9 L306.6 118.1 L304.9 118.1 L300.5 123.8 L299.2 122.9 L300.5 121.0 Z M246.4 83.2 L250.8 87.3 L252.4 93.6 L250.9 101.4 L246.7 107.4 L244.4 114.3 L236.3 117.9 L233.1 116.5 L233.4 115.3 L230.2 117.4 L223.6 115.6 L221.3 111.4 L218.0 110.3 L218.2 107.5 L215.2 109.5 L217.4 104.2 L213.3 108.6 L209.5 103.6 L203.0 101.1 L191.4 102.7 L187.2 104.4 L185.9 106.4 L177.5 106.6 L173.4 109.0 L170.3 108.9 L166.7 107.1 L168.3 105.0 L168.2 101.4 L163.0 89.1 L163.9 90.1 L163.2 88.0 L165.0 89.6 L163.1 85.3 L164.8 79.5 L164.9 81.1 L170.5 77.1 L179.7 74.9 L184.5 67.6 L185.4 69.5 L186.4 69.0 L185.6 68.0 L190.4 62.7 L193.5 61.8 L196.4 64.2 L199.2 64.4 L198.7 63.2 L201.4 59.0 L205.7 58.0 L204.1 56.2 L211.8 58.3 L214.4 57.5 L215.4 58.6 L213.2 60.7 L212.2 64.4 L220.6 69.7 L224.2 69.7 L227.8 54.8 L230.9 63.4 L232.4 62.6 L234.2 64.4 L236.4 73.2 L241.9 76.4 L243.7 80.8 L246.1 80.9 Z M189.1 50.3 L194.1 49.8 L185.5 53.9 Z M179.4 49.4 L184.2 49.1 L183.9 50.3 L177.6 50.7 Z M238.2 47.5 L246.0 54.6 L239.8 53.6 L235.7 49.0 L232.8 48.1 L229.5 49.4 L229.8 51.1 L228.1 51.8 L220.3 49.1 L216.9 49.8 L219.3 47.4 L217.6 43.1 L208.1 39.0 L206.6 40.2 L204.4 37.4 L208.2 36.0 L205.0 36.0 L201.2 33.2 L205.3 31.9 L208.9 32.8 L209.8 37.3 L212.1 38.6 L214.0 36.2 L218.5 34.9 L232.4 39.7 L235.5 43.3 L239.2 44.6 L239.8 45.8 L237.7 46.0 Z M249.6 41.9 L243.8 45.1 L240.7 43.9 L244.8 42.2 L246.2 43.2 L247.9 40.4 L249.2 40.3 Z M195.9 37.4 L201.0 38.0 L201.9 39.7 L195.3 38.7 Z M181.6 41.9 L179.8 39.1 L179.9 37.0 L178.5 37.6 L178.7 43.4 L176.4 43.1 L176.7 38.9 L175.0 37.3 L177.9 29.9 L179.7 28.2 L186.8 29.1 L189.0 27.5 L187.6 30.2 L178.2 30.6 L177.9 32.3 L179.9 34.2 L185.2 32.5 L181.1 35.3 L184.8 43.0 L183.6 43.6 L182.7 42.9 L183.8 41.0 Z M196.9 27.7 L197.0 30.5 L195.8 30.3 L195.8 33.1 L194.2 28.9 L195.4 26.3 Z M189.8 9.4 L191.6 10.5 L192.3 15.1 L191.5 17.2 L190.7 14.9 L189.7 16.0 L189.8 18.7 L187.2 17.4 L187.2 14.8 L185.8 13.7 L182.4 15.8 L182.9 13.3 L189.9 11.1 Z M177.1 7.7 L174.5 10.4 L171.5 12.5 L176.7 5.8 Z M186.8 6.2 L184.4 11.1 L183.1 9.5 L184.3 6.9 L185.5 6.8 L185.2 8.3 Z M188.6 4.9 L187.3 3.2 L189.4 3.3 L190.6 6.6 L188.9 6.0 L189.5 8.1 L188.4 8.6 L187.3 5.6 Z M186.6 0.5 L186.8 3.3 L184.3 1.0 L179.2 0.3 Z'/>\n<path class='route' d='M144.4 46.7 L111.1 60.0 L71.1 71.1 L41.1 76.0 L48.9 97.8 L77.8 122.2 L106.7 135.6 L126.7 140.0 L151.1 133.3 L188.9 130.0 L226.7 128.9 L235.6 129.3 L244.4 127.1 L266.7 126.2 L287.8 124.7 L294.0 120.9 L298.4 120.7 L296.7 115.6 L293.3 107.3 L304.4 97.8 L321.3 78.4 L313.3 68.9 L297.8 55.6 L275.6 43.3 L248.9 36.0 L233.3 36.7 L213.3 33.3 L200.0 30.0 L186.7 42.2 L166.7 44.0 L150.0 43.6'/>\n<text class='lbl-p' x='207' y='90' text-anchor='middle'>AUSTRALIA</text>\n<text class='lbl-w' x='112' y='98' text-anchor='middle'>Indian Ocean</text>\n<text class='lbl-w' x='288' y='100' text-anchor='middle'>Pacific Ocean</text>\n<text class='lbl' x='150' y='32' text-anchor='end'>Batavia</text>\n<text class='lbl' x='28' y='62' text-anchor='middle'>Mauritius</text>\n<text class='lbl' x='236' y='141' text-anchor='middle'>Tasmania</text>\n<text class='lbl' x='300' y='147' text-anchor='middle'>New Zealand</text>\n<text class='lbl' x='338' y='64' text-anchor='middle'>Tonga</text>\n<rect class='ink' x='12' y='157' width='40.0' height='3'/>\n<text class='lbl' x='12' y='150' text-anchor='start'>2,000 km (approx.)</text>\n<g class='compass'><path d='M342 18 L347 33 L342 29.5 L337 33 Z'/><text class='lbl' x='342' y='13' text-anchor='middle'>N</text></g>\n<g class='pin'><circle cx='150.4' cy='44.7' r='7'/><text x='150.4' y='48.2' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='39.1' cy='76.2' r='7'/><text x='39.1' y='79.7' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='126.7' cy='140.0' r='7'/><text x='126.7' y='143.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='236.7' cy='127.1' r='7'/><text x='236.7' y='130.6' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='294.4' cy='122.2' r='7'/><text x='294.4' y='125.7' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='321.8' cy='78.0' r='7'/><text x='321.8' y='81.5' text-anchor='middle'>6</text></g>\n</svg>",
+   "caption": "Simplified map, with the route approximate. Tasman sailed all the way around Australia without seeing its mainland, which showed that it wasn't joined to a southern continent.",
+   "legend": [
+    "Batavia: departure August 14, 1642, and return June 15, 1643",
+    "Mauritius: a month of repairs and supplies",
+    "The far south, where cold pushed the ships back to about 45° S",
+    "Tasmania, sighted November 24",
+    "New Zealand, sighted December 13",
+    "Tonga, reached January 21, 1643"
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-15/tasman-family-portrait-1637.jpg",
+   "caption": "A painting from 1637 said to show Tasman with his wife and daughter, attributed to Jacob Gerritsz Cuyp. He points to a globe, as a navigator would.",
+   "credit": "Attributed to Jacob Gerritsz Cuyp, National Library of Australia, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Portrait_of_Abel_Tasman,_his_wife_and_daughter.jpg"
+  },
+  {
+   "type": "text",
+   "h": "Trumpets in the dark",
+   "paras": [
+    "The Dutch rounded Farewell Spit and anchored at sunset on December 18. About an hour later they saw lights on the shore and two canoes coming toward them. The men in the canoes called out in loud, rough voices and blew an instrument \"of which the sound was like that of a Moorish trumpet.\" It was probably a shell trumpet (*pūtātara*) or a long wooden one (*pūkāea*).",
+    "Tasman had sailors who could play, so he had them answer with tunes of their own. This went back and forth several times until the canoes paddled off into the dark. To the Dutch it may have felt like a friendly exchange. New Zealand's official history site reads the Māori side very differently: the calls were a ritual challenge, possibly meant to scare off dangerous spirits. By that reading, the Dutch had been challenged and had blown their own horns in reply.",
+    "What happened next is disputed. One English translation of Tasman's journal says the crew \"fired off and reloaded the guns on the upper deck\" as a precaution. Another says only that they cleaned the guns and put them back. If a cannon did go off, it was probably the first the people on shore had ever heard."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're on watch at Mohua",
+   "prompt": "It's the evening of December 18. Two wooden vessels bigger than any canoe have stopped in your bay, with lights burning on them. Nobody knows what they are. Your gardens are planted and won't be ready to harvest until autumn. What do you do?",
+   "options": [
+    {
+     "label": "Paddle out and challenge them",
+     "result": "This is what Ngāti Tūmatakōkiri did, at night, with voices and trumpets. A challenge forces strangers to show their intentions."
+    },
+    {
+     "label": "Stay hidden and wait for them to leave",
+     "result": "Safe for one night. But the strangers had already sent boats toward the shore that afternoon, looking for a place to land."
+    },
+    {
+     "label": "Send for help from your neighbours",
+     "result": "This may have happened too. By the next day there were 22 canoes near the shore, and historians still wonder how so many men gathered so fast."
+    }
+   ],
+   "reveal": "Nobody wrote down the Māori side of the story. The iwi was broken up by war in the early 1800s, so historians work from the Dutch journal, archaeology and knowledge of Māori custom. John Ward-Holmes, a Māori elder, compared it in 2017 to a spaceship landing in your backyard."
+  },
+  {
+   "type": "figure",
+   "h": "Map: Tasman's three weeks in New Zealand",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='mland coast' d='M75.9 420.3 L67.5 423.5 L64.3 421.9 L60.9 424.2 L63.5 424.0 L62.2 425.7 L58.5 425.5 L61.2 422.5 L61.1 419.7 L63.9 418.5 L63.7 416.3 L65.4 415.3 L64.2 411.8 L65.4 408.3 L69.1 408.5 L74.3 413.9 L70.0 414.5 L69.0 416.8 L70.9 415.6 L72.8 417.5 L75.2 416.8 L75.6 418.8 L74.4 419.2 Z M38.8 379.2 L37.7 376.6 L35.1 378.7 L36.5 376.0 L39.8 375.4 L40.8 378.3 Z M44.5 364.8 L45.8 361.1 L47.3 365.7 Z M180.3 312.6 L182.2 313.7 L178.7 314.8 L183.3 315.8 L183.7 314.1 L184.5 316.3 L187.7 315.1 L188.3 321.4 L186.1 322.5 L184.9 318.3 L185.3 323.0 L181.6 322.1 L180.7 319.5 L172.7 321.5 L178.0 319.2 L172.6 317.8 L171.6 321.7 L147.7 334.4 L143.6 342.6 L144.1 354.2 L137.9 363.8 L136.5 371.2 L130.9 378.1 L134.0 380.3 L129.3 383.9 L134.4 380.4 L134.5 383.3 L124.1 386.5 L121.4 392.4 L114.0 397.6 L112.8 401.4 L108.4 402.2 L110.6 402.4 L107.9 404.8 L98.2 407.3 L97.3 405.9 L93.9 408.0 L90.5 407.2 L89.4 404.2 L84.2 403.8 L84.8 405.5 L83.6 405.9 L79.5 405.5 L83.0 405.0 L78.3 403.6 L78.6 406.0 L76.0 403.2 L78.8 402.4 L78.4 399.8 L76.9 401.8 L73.8 397.4 L66.1 399.1 L63.8 396.9 L64.9 396.1 L63.1 393.1 L60.3 392.0 L57.1 391.7 L56.0 394.8 L53.4 395.5 L41.0 393.8 L39.0 391.6 L45.5 385.4 L41.9 386.9 L40.8 389.2 L40.3 388.1 L37.6 389.8 L39.0 386.6 L42.1 385.0 L39.3 385.3 L40.6 382.8 L37.9 386.0 L34.3 387.0 L34.6 381.2 L43.9 380.3 L47.0 377.8 L41.3 378.5 L44.0 376.4 L41.3 376.6 L41.4 374.7 L46.4 374.1 L45.5 373.2 L47.8 371.5 L39.9 374.1 L41.1 369.0 L45.5 369.9 L42.1 367.4 L42.4 366.2 L44.0 365.2 L45.6 366.5 L45.0 367.3 L47.6 367.5 L46.8 369.6 L48.8 368.2 L51.3 371.1 L47.6 366.5 L50.7 365.2 L52.2 366.5 L53.7 366.1 L52.0 365.5 L52.3 364.2 L47.6 364.8 L46.8 360.6 L50.7 361.9 L47.8 359.6 L49.3 357.7 L51.0 360.6 L52.9 359.4 L50.1 356.7 L54.3 357.6 L51.2 354.9 L55.5 351.7 L57.0 353.1 L57.3 356.2 L58.5 356.3 L57.2 350.0 L59.4 349.9 L59.8 352.9 L60.4 350.8 L59.3 348.4 L62.4 349.3 L60.4 347.2 L64.1 344.3 L68.2 347.2 L66.0 341.4 L70.5 335.7 L72.8 335.6 L72.2 333.8 L77.0 330.4 L78.5 327.1 L84.8 324.8 L88.5 325.8 L102.8 315.2 L110.1 312.6 L118.8 303.2 L121.9 302.5 L123.4 300.3 L121.0 301.9 L123.1 298.6 L136.3 290.5 L144.9 278.5 L151.0 259.5 L150.5 257.5 L154.5 257.3 L159.5 254.4 L164.5 246.7 L164.9 243.5 L166.2 243.0 L165.3 230.6 L174.7 221.5 L176.8 221.8 L177.1 220.4 L175.9 220.8 L176.7 219.6 L182.4 218.8 L186.1 219.5 L180.2 219.4 L178.2 223.3 L179.1 226.4 L182.8 229.3 L186.5 227.9 L186.4 230.0 L187.7 230.6 L186.1 234.6 L188.5 243.5 L191.1 243.3 L200.2 235.6 L201.8 237.3 L203.5 235.2 L202.0 235.2 L202.6 233.9 L206.0 231.8 L206.5 233.4 L209.1 231.0 L210.2 232.1 L204.3 234.4 L204.3 237.4 L205.4 235.9 L207.0 235.6 L208.4 235.9 L205.4 238.4 L206.5 240.1 L204.2 242.8 L212.6 239.5 L207.0 240.0 L208.2 236.5 L208.9 238.6 L210.5 236.9 L210.2 234.6 L209.4 235.7 L208.2 234.4 L209.4 233.2 L211.6 234.7 L213.7 233.3 L214.2 236.3 L217.0 234.4 L215.4 238.0 L213.3 237.6 L214.4 239.9 L207.9 242.7 L214.3 242.1 L217.0 240.7 L215.1 244.0 L212.5 243.9 L210.6 247.5 L210.7 249.9 L212.1 251.2 L212.2 249.6 L216.1 257.2 L209.5 265.7 L206.9 272.1 L202.5 276.3 L202.9 278.1 L201.4 277.5 L199.2 279.7 L192.8 293.9 L181.7 300.5 L180.2 303.4 Z M218.3 240.1 L214.0 241.1 L218.7 237.4 Z M205.4 230.2 L205.5 226.7 L206.8 228.1 L208.6 225.2 L207.6 230.0 L204.3 231.7 L204.4 229.2 Z M282.0 193.3 L275.4 208.9 L271.8 211.9 L270.2 218.3 L268.6 218.4 L265.8 222.0 L257.6 238.4 L250.8 245.5 L238.2 253.0 L236.9 246.9 L233.5 245.8 L231.0 247.7 L229.6 246.9 L230.1 241.0 L227.5 242.1 L228.8 243.2 L228.2 244.3 L223.6 243.0 L223.6 241.4 L229.6 237.3 L229.0 235.4 L235.9 224.1 L238.2 212.5 L236.7 206.8 L230.3 199.9 L222.6 198.2 L216.8 191.7 L209.1 189.5 L205.1 186.1 L203.8 182.1 L206.0 177.0 L214.3 172.1 L219.1 171.8 L223.2 167.3 L225.8 145.9 L229.2 147.0 L231.3 145.3 L227.8 144.9 L230.1 141.9 L229.2 140.7 L227.7 141.9 L227.8 138.4 L232.2 136.3 L232.2 134.6 L229.2 135.1 L226.4 125.7 L226.3 123.6 L228.8 120.6 L225.9 122.3 L222.4 113.6 L225.0 113.8 L226.6 119.2 L226.6 117.2 L228.2 116.8 L226.1 116.4 L229.3 114.1 L231.5 114.8 L227.7 111.9 L228.8 109.9 L225.0 110.0 L223.6 112.2 L221.0 112.7 L218.9 104.4 L213.7 94.9 L215.4 94.8 L218.5 99.0 L217.8 100.4 L219.4 101.4 L220.9 98.8 L219.9 96.8 L220.3 92.5 L217.1 93.1 L215.8 91.4 L221.6 88.5 L217.6 90.1 L216.5 89.7 L217.8 89.7 L219.9 86.1 L218.6 84.9 L218.3 86.9 L217.2 88.1 L216.0 84.7 L213.7 85.5 L216.8 88.5 L215.5 89.3 L211.1 86.3 L207.1 79.8 L208.2 78.6 L207.3 77.1 L206.6 79.8 L214.2 91.7 L211.3 93.3 L210.0 89.3 L195.5 67.4 L197.1 63.5 L198.7 64.3 L201.5 60.1 L200.0 59.5 L199.9 60.8 L199.3 58.9 L199.3 61.5 L195.6 62.5 L194.7 66.3 L192.5 62.5 L193.6 59.7 L192.0 61.8 L190.9 60.4 L192.1 59.1 L190.3 59.4 L188.3 56.8 L190.8 53.8 L189.8 48.8 L181.5 36.8 L178.6 34.6 L179.2 32.5 L182.1 33.6 L188.0 32.5 L187.0 35.9 L185.4 34.2 L184.0 36.4 L186.1 37.1 L186.4 39.8 L187.0 36.8 L187.9 41.3 L190.5 45.4 L188.9 43.6 L189.0 44.7 L193.1 47.7 L192.4 50.7 L194.7 49.5 L194.5 46.5 L196.5 44.2 L197.8 46.5 L195.6 47.6 L196.8 49.9 L199.8 51.0 L199.8 48.3 L204.4 50.7 L203.0 52.5 L203.9 53.4 L204.9 51.0 L206.9 50.5 L209.2 54.1 L212.4 54.7 L213.0 56.1 L210.7 55.1 L209.8 57.1 L211.9 57.7 L212.9 61.8 L215.3 60.7 L215.2 60.1 L213.2 59.4 L213.0 58.9 L215.8 58.7 L217.6 56.6 L217.3 60.0 L219.3 61.9 L217.2 60.6 L222.7 68.7 L222.5 70.4 L220.5 70.2 L223.5 76.3 L220.9 74.0 L218.3 74.6 L217.8 72.3 L217.6 76.2 L221.1 75.9 L220.9 80.7 L223.9 82.4 L224.0 84.4 L228.7 89.7 L228.2 91.3 L229.9 91.8 L226.9 91.9 L227.6 96.0 L226.1 93.7 L226.2 99.3 L229.3 99.8 L226.2 100.4 L228.5 106.3 L225.8 104.3 L223.9 105.5 L225.3 105.7 L225.2 108.8 L226.9 106.9 L229.8 107.1 L230.0 110.4 L231.0 106.7 L231.8 109.7 L234.5 108.2 L234.9 110.8 L238.0 109.8 L240.1 111.7 L241.2 118.0 L245.7 117.2 L246.2 119.0 L247.3 119.1 L245.0 110.5 L242.8 107.5 L244.4 107.4 L243.3 106.7 L245.2 105.2 L244.2 100.4 L241.0 97.3 L241.1 95.7 L245.1 96.6 L247.3 104.4 L252.5 103.0 L249.3 107.9 L250.5 106.3 L252.4 106.8 L252.9 113.3 L254.1 113.4 L253.4 119.1 L254.6 120.4 L255.4 126.1 L259.9 130.8 L254.6 127.6 L255.9 131.0 L260.1 132.1 L260.7 133.7 L261.7 133.5 L261.0 130.6 L272.6 138.5 L281.5 141.2 L282.3 141.7 L280.8 141.8 L282.3 142.9 L283.1 141.6 L285.8 142.8 L290.0 141.2 L293.2 138.7 L296.4 132.4 L302.3 129.8 L302.3 128.3 L309.0 128.8 L315.7 133.1 L310.6 142.7 L311.3 144.7 L309.9 150.4 L310.9 152.0 L309.5 158.5 L304.0 164.2 L300.9 163.8 L301.6 165.9 L299.8 175.5 L302.5 176.9 L300.4 180.7 L299.4 181.8 L298.8 179.9 L299.4 175.9 L297.0 175.4 L288.8 174.7 L280.8 179.0 L277.0 186.1 L278.3 192.0 Z M236.6 106.3 L234.0 106.1 L232.9 104.8 L237.1 103.5 Z M245.4 91.6 L240.5 88.0 L241.4 83.1 L245.1 86.5 Z'/>\n<path class='route' d='M4.7 295.3 L69.8 283.1 L114.0 270.8 L130.3 264.7 L141.9 254.0 L157.1 234.1 L169.9 220.3 L180.3 215.1 L189.6 216.3 L188.5 221.9 L185.7 226.1'/>\n<path class='route2' d='M185.7 226.1 L194.3 222.5 L214.1 217.3 L230.4 217.3 L217.6 218.8 L209.4 221.9 L210.6 212.7 L200.1 191.2 L190.8 172.9 L207.1 148.4 L214.1 130.1 L200.1 93.3 L176.8 56.6 L168.7 35.2 L162.9 27.5 L176.8 16.8 L221.1 1.5'/>\n<text class='lbl-w' x='62' y='150' text-anchor='middle'>Tasman Sea</text>\n<text class='lbl-w' x='292' y='330' text-anchor='middle'>Pacific Ocean</text>\n<text class='lbl-p' x='150' y='345' text-anchor='middle' transform='rotate(-42 150 345)'>SOUTH ISLAND</text>\n<text class='lbl-p' x='300' y='112' text-anchor='middle'>NORTH ISLAND</text>\n<text class='lbl' x='232' y='262' text-anchor='start'>Cook Strait</text>\n<text class='lbl' x='34' y='276' text-anchor='middle'>Route in</text>\n<text class='lbl' x='150' y='110' text-anchor='end'>Route out</text>\n<g class='compass'><path d='M336 22 L342 40 L336 36 L330 40 Z'/><text class='lbl' x='336' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='250' y='418' width='55.0' height='3'/>\n<text class='lbl' x='250' y='411' text-anchor='start'>200 km (approx.)</text>\n<g class='pin'><circle cx='114.0' cy='270.8' r='8'/><text x='114.0' y='274.3' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='185.7' cy='229.1' r='8'/><text x='185.7' y='232.6' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='214.7' cy='215.8' r='8'/><text x='214.7' y='219.3' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='216.0' cy='139.2' r='8'/><text x='216.0' y='142.7' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='165.2' cy='26.0' r='8'/><text x='165.2' y='29.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='302.5' cy='162.5' r='8'/><text x='302.5' y='166.0' text-anchor='middle'>6</text></g>\n</svg>",
+   "caption": "Coastline to scale, with Tasman's track approximate. The green line is his way in and the other line is his way out.",
+   "legend": [
+    "December 13: the first sighting of the high west coast",
+    "December 18 and 19: the anchorage in Golden Bay (Mohua)",
+    "Christmas in shelter near Stephens and D'Urville Islands, at the mouth of the strait he suspected was there",
+    "The west coast of the North Island, where they sighted Mount Karioi",
+    "January 5, 1643: men on a hilltop throw stones, and the Dutch give up on landing at the Three Kings Islands",
+    "Where James Cook landed in October 1769"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The morning of December 19",
+   "paras": [
+    "Early the next day a canoe with 13 men came within a stone's throw. The Dutch held up white linen and knives and waved them closer. They had a list of Pacific words supplied by the company, and the language they heard matched none of it. The canoe went back to shore.",
+    "Both ships' officers then met on the *Heemskerck* and decided to move closer in, because \"these people apparently sought our friendship.\" Then seven more canoes put out from the beach. The skipper of the *Zeehaen* was away from his ship, so he sent his quartermaster, **Cornelis Joppen**, across in a small boat with six rowers to warn the crew against letting too many people aboard.",
+    "The boat was on its way between the two ships when a canoe drove straight into it. A man in the bow struck Joppen in the neck with a long blunt pike and knocked him overboard. Others attacked with short clubs and paddles. Three sailors were killed and a fourth was fatally hurt. Joppen and two others swam for the *Heemskerck* and lived. The attackers took one body with them, and it was over before the ships' guns could hit anyone."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-15/gilsemans-murderers-bay-1642.jpg",
+   "caption": "Isaac Gilsemans, a merchant on the Zeehaen, drew several moments in one picture. The attack on the small boat is in the middle, between the two ships, and the ships sail away at lower left. It is one of the first European images of Māori.",
+   "credit": "Isaac Gilsemans, Nationaal Archief (Netherlands), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Gilsemans_1642.jpg",
+   "wide": true
+  },
+  {
+   "type": "decision",
+   "h": "You're Tasman",
+   "prompt": "Four of your men are dead or dying. You still need fresh water, and your orders are to find people who'll trade. There are 22 canoes near the beach and 11 of them, full of people, are heading for you. What do you do?",
+   "options": [
+    {
+     "label": "Land with muskets and take the water you need",
+     "result": "It would have meant a fight on ground you don't know, against an unknown number of people."
+    },
+    {
+     "label": "Hold your fire and try the white cloth again",
+     "result": "A man in the largest canoe was holding a small white flag himself. The journal doesn't say what the Dutch thought he meant by it."
+    },
+    {
+     "label": "Raise the anchors and go, firing if they follow",
+     "result": "This is what Tasman did."
+    }
+   ],
+   "reveal": "As the canoes came into range, both ships opened fire. A shot from the *Zeehaen* hit the man with the white flag, and he fell. The journal doesn't say whether he lived, and it records no other Māori casualties. Tasman named the place **Moordenaersbaij**, Murderers' Bay. His council decided that the people here had to be treated as enemies, and no one on the expedition ever set foot in New Zealand."
+  },
+  {
+   "type": "text",
+   "h": "Why did they attack?",
+   "paras": [
+    "Tasman wrote down no provocation and found no explanation. Archaeologist Ian Barber of the University of Otago thinks one was growing on the hillside. The Dutch had anchored beside what he calls \"the food basket of Golden Bay,\" in the middle of the October to April growing season. He found evidence of long-term gardens and large storage pits there. Gardens like these were probably *tapu*, under sacred restriction, and the food in them was tied to the standing of chiefs. Strangers sending boats toward them would have been a serious threat.",
+    "Other ideas fit alongside that one. The Dutch may have been taken for *patupaiarehe*, pale supernatural beings said to steal people. They had stopped near the cave of a *taniwha*, a powerful water creature. A funeral or other gathering might explain the number of warriors, which historians put at around 200. These are all careful guesses, since the people who knew the answer left no written record."
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Abel Tasman gave New Zealand its name.",
+   "verdict": "He called it something else",
+   "text": "Tasman named it Staten Landt, in honour of the Dutch parliament. He thought it might join up with another Staten Landt near the tip of South America. In 1643 another Dutch captain, Hendrik Brouwer, showed that the South American one was just a small island, so the name no longer made sense. According to Te Ara, New Zealand's national encyclopedia, it was the company's mapmaker, Joan Blaeu, who put Nieuw Zeeland on the map, after the Dutch province of Zeeland."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: how lost was Tasman?",
+   "intro": "Latitude was easy in 1642: measure the height of the noon Sun. Longitude needs an accurate clock, and nobody had one that worked at sea. Visscher had to add up speed and heading, day after day. We can check his answer, because the journal gives a position for the anchorage: 40° 50' S, 191° 30' E, counted from the Peak of Tenerife.",
+   "lines": [
+    "Convert to Greenwich. The journal's editor puts the Peak at 16° 46' W, so longitude = 191° 30' − 16° 46' = 174° 44' ≈ 174.73° E",
+    "True position of the anchorage (approximate, off Wharewharangi Bay): 40.78° S, 172.95° E",
+    "Latitude error = 40.83° − 40.78° = 0.05°, and 0.05 × 111 km ≈ 6 km",
+    "Longitude error = 174.73° − 172.95° = 1.78°",
+    "One degree of longitude here = 111.3 km × cos(40.8°) = 111.3 × 0.757 ≈ 84.3 km, so the error ≈ 1.78 × 84.3 ≈ 150 km",
+    "As a clock error: Earth turns 360° in 24 h = 0.25° per minute, so 1.78° ÷ 0.25 ≈ 7.1 minutes ≈ 427 s",
+    "From leaving Mauritius (October 8) to the anchorage is 71 days. A clock doing equally well could drift 427 s ÷ 71 ≈ 6 s per day",
+    "As a fraction: 6 s ÷ 86,400 s ≈ 7 × 10⁻⁵ ≈ 70 ppm",
+    "Watches of the time lost about 15 min per day: 900 ÷ 86,400 ≈ 10,400 ppm. One day's drift = 15 min × 0.25°/min = 3.75° ≈ 316 km"
+   ],
+   "note": "Assumptions: a spherical Earth, a clock error that builds up evenly, and an anchorage position that is itself only known to a few kilometres. There was luck in it too. The journal's longitude for Mauritius works out to 78° 47' − 16° 46' ≈ 62.0° E, when the true figure is about 57.5° E. Visscher started roughly 4.5° too far east and then undercounted the crossing by about 2.7°, so the two mistakes partly cancelled. For comparison, a cheap 32.768 kHz quartz crystal is typically good to about 20 ppm, or 1.7 s per day."
+  },
+  {
+   "type": "text",
+   "h": "Turned away, then welcomed",
+   "paras": [
+    "The ships sheltered through a storm near D'Urville Island and spent Christmas there. A strong current made Tasman and Visscher suspect a passage to the east. They were right, since it was the strait now named after Cook, but the wind kept them from checking. They followed the west coast north. At the Three Kings Islands on January 5 they tried again for water, and about 30 people on the hills threw stones. The surf was bad as well, so they left New Zealand for good.",
+    "Two weeks later they reached Tonga, and everything went differently. Tongans swam out to the ships with coconuts and yams. Over three days the Dutch swapped nails, beads, knives and linen for pigs, chickens and fruit, and the local chief came aboard. Dutch sailors had been in these waters once before, in 1616, and Tasman recognized the big double-hulled canoes from their reports."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-15/tongatapu-drawing-1643.jpg",
+   "caption": "Gilsemans's drawing of the visit to Tongatapu, January 1643. People swim out to the Dutch ships with food (E), and a double-hulled sailing canoe (C) fills the foreground.",
+   "credit": "Isaac Gilsemans, from Tasman's journal, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Tasman-dagboek-a.jpg"
+  },
+  {
+   "type": "bars",
+   "h": "How long each stretch lasted",
+   "unit": "years",
+   "items": [
+    {
+     "label": "First Polynesians (about 1280) to Tasman",
+     "value": 362
+    },
+    {
+     "label": "Tasman to Cook (1769)",
+     "value": 127
+    },
+    {
+     "label": "Cook to today (2026)",
+     "value": 257
+    }
+   ],
+   "note": "1642 − 1280 = 362, 1769 − 1642 = 127, and 2026 − 1769 = 257. The arrival date comes from radiocarbon dating and is approximate."
+  },
+  {
+   "type": "text",
+   "h": "What came of it",
+   "paras": [
+    "The company paid its men a modest reward and concluded that Tasman should have looked harder. He had found no gold and no customers. Managers in the Netherlands turned down a return trip, and for more than a century New Zealand was one ragged line on European maps. He went on to chart northern Australia in 1644. He was later suspended for trying to hang two sailors who had disobeyed an order, got his post back, and died in Batavia in 1659.",
+    "James Cook sailed for that ragged line in 1769. He had a great advantage in Tupaia, a Tahitian priest and navigator whose language was close enough to Māori for real conversation. It wasn't enough to stop the killing. A leader named Te Maro was shot on the first day ashore, apparently during another ceremonial challenge. After Cook, Europeans kept coming.",
+    "Ngāti Tūmatakōkiri lost their land to neighbouring iwi in a series of wars that ended around 1810, and the survivors were scattered or enslaved. They have living descendants, though. In December 2017, 375 years after the two trumpets, some of them met a Dutch delegation in Golden Bay for a formal Māori welcome. The visitors answered by singing their national anthem."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-15/waka-golden-bay-1992.jpg",
+   "caption": "A large Māori canoe (waka) in Golden Bay in March 1992, with a sailing ship behind it, during Queen Beatrix of the Netherlands' visit for the 350th anniversary.",
+   "credit": "Archives New Zealand, via Wikimedia Commons, CC BY 2.0 (resized)",
+   "link": "https://commons.wikimedia.org/wiki/File:Waka_at_Golden_Bay,_1992_(30641865016).jpg"
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "About 1280",
+     "title": "Polynesians arrive",
+     "text": "Voyagers from the tropical Pacific settle New Zealand and bring kūmara, dogs and rats."
+    },
+    {
+     "when": "1500s",
+     "title": "Ngāti Tūmatakōkiri move south",
+     "text": "They cross from the North Island and become the main iwi in the north-west of the South Island."
+    },
+    {
+     "when": "Aug 14, 1642",
+     "title": "Two ships leave Batavia",
+     "text": "The Heemskerck and Zeehaen sail with 110 men to look for the southern continent."
+    },
+    {
+     "when": "Nov 24, 1642",
+     "title": "Tasmania",
+     "text": "Tasman names it Van Diemen's Land. His crew sees smoke and signs of people but meets no one."
+    },
+    {
+     "when": "Dec 13, 1642",
+     "title": "Land ahead",
+     "text": "The Dutch sight high mountains on the west coast of the South Island."
+    },
+    {
+     "when": "Dec 18, evening",
+     "title": "The trumpets",
+     "text": "Two canoes challenge the anchored ships. Dutch trumpeters answer."
+    },
+    {
+     "when": "Dec 19, morning",
+     "title": "The attack",
+     "text": "A canoe rams a small boat moving between the ships. Four sailors die, and a Māori man is shot as the Dutch leave."
+    },
+    {
+     "when": "Jan 5, 1643",
+     "title": "Stones at the Three Kings",
+     "text": "A last attempt to get water ends with surf, rocks and stone throwing."
+    },
+    {
+     "when": "Jan 21, 1643",
+     "title": "Tonga",
+     "text": "Three days of peaceful trading for food, with water harder to find."
+    },
+    {
+     "when": "June 15, 1643",
+     "title": "Back in Batavia",
+     "text": "The ships return after ten months, having gone all the way around Australia."
+    },
+    {
+     "when": "Oct 8, 1769",
+     "title": "Cook lands",
+     "text": "James Cook goes ashore near today's Gisborne. Te Maro is killed on the first day."
+    },
+    {
+     "when": "About 1810",
+     "title": "A defeated iwi",
+     "text": "Ngāti Tūmatakōkiri lose their last battles in the Paparoa Range."
+    },
+    {
+     "when": "December 2017",
+     "title": "First formal meeting",
+     "text": "Descendants and Dutch officials meet in Golden Bay, 375 years later."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Video",
+     "title": "Short films on the first meetings of 1769, with Tupaia",
+     "source": "NZHistory, Ministry for Culture and Heritage",
+     "url": "https://nzhistory.govt.nz/node/57941/",
+     "note": "Covers Cook's landing and compares it with Tasman's visit."
+    },
+    {
+     "kind": "Audio",
+     "title": "Tracing Abel Tasman's first contact with Māori",
+     "source": "RNZ, Afternoons, 2012",
+     "url": "https://www.rnz.co.nz/national/programmes/afternoons/audio/2514155/tracing-abel-tasman's-first-contact-with-maori",
+     "note": "Two Dutch designers ask local people what they see in Gilsemans's drawing."
+    },
+    {
+     "kind": "Photos",
+     "title": "The Tasman Map, drawn on Japanese paper in the 1640s",
+     "source": "State Library of New South Wales",
+     "url": "https://www.sl.nsw.gov.au/node/22886"
+    },
+    {
+     "kind": "Objects",
+     "title": "The same map as a marble floor, 5.7 m wide",
+     "source": "State Library of New South Wales",
+     "url": "https://www.sl.nsw.gov.au/stories/tasman-map/tasman-map-mitchell-vestibule"
+    },
+    {
+     "kind": "Photos",
+     "title": "Abel Tasman Monument above Golden Bay",
+     "source": "Department of Conservation",
+     "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/abel-tasman-monument/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the Dutch East India Company hope Tasman would find?",
+   "options": [
+    "A missing Dutch fleet",
+    "Land worth trading with, or a sea route to Chile",
+    "A place to send convicts",
+    "The source of the kūmara"
+   ],
+   "a": 1,
+   "why": "It was a business trip. The company wanted exploitable southern lands or a passage across the Pacific to South America."
+  },
+  {
+   "q": "How do historians read the Māori trumpet calls on the night of December 18?",
+   "options": [
+    "As an invitation to trade",
+    "As a signal that the harbour was shallow",
+    "As a ritual challenge to the strangers",
+    "As a welcome to honoured guests"
+   ],
+   "a": 2,
+   "why": "NZHistory describes incantations and trumpet blasts used to challenge the visitors, possibly to drive off dangerous spirits."
+  },
+  {
+   "q": "What is archaeologist Ian Barber's explanation for the attack?",
+   "options": [
+    "The Dutch had anchored beside important food gardens during the growing season",
+    "The Dutch had stolen a canoe",
+    "The Māori wanted the ships' iron",
+    "A Dutch sailor had insulted a chief"
+   ],
+   "a": 0,
+   "why": "Barber points to gardens and storage pits near the anchorage. The encounter fell inside the October to April kūmara season."
+  },
+  {
+   "q": "Why was longitude so much harder to find than latitude in 1642?",
+   "options": [
+    "Compasses didn't work in the southern hemisphere",
+    "The Dutch had no star charts",
+    "It was forbidden to share maps",
+    "It requires accurate time, and no clock kept good time at sea"
+   ],
+   "a": 3,
+   "why": "Earth turns 15° per hour, so every minute of clock error is a quarter of a degree. Watches of the day lost about 15 minutes daily."
+  },
+  {
+   "q": "What did Tasman call New Zealand?",
+   "options": [
+    "Nieuw Zeeland",
+    "Staten Landt",
+    "Van Diemen's Land",
+    "Aotearoa"
+   ],
+   "a": 1,
+   "why": "He named it Staten Landt. Van Diemen's Land was Tasmania, and Nieuw Zeeland came later from Dutch mapmakers."
+  },
+  {
+   "q": "How did the visit to Tonga in January 1643 go?",
+   "options": [
+    "The islanders drove the ships off with stones",
+    "The islands were empty",
+    "It was peaceful, with three days of trading for food",
+    "The Dutch were attacked at night"
+   ],
+   "a": 2,
+   "why": "Tongans swam out with coconuts and yams, and the Dutch traded nails, beads and cloth for food. The stones were at the Three Kings Islands."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Abel Janszoon Tasman's Journal (English translation, with editor's notes)",
+   "publisher": "Project Gutenberg Australia",
+   "url": "https://gutenberg.net.au/ebooks06/0600571h.html"
+  },
+  {
+   "title": "The Voyage of Tasman in 1642-43 (a second translation)",
+   "publisher": "The New Zealand Reader, NZETC, Victoria University of Wellington",
+   "url": "https://nzetc.victoria.ac.nz/tm/scholarly/tei-ReeNewZ-t1-body-d1.html"
+  },
+  {
+   "title": "First contact between Māori and Europeans",
+   "publisher": "NZHistory, Ministry for Culture and Heritage",
+   "url": "https://nzhistory.govt.nz/page/first-contact-between-maori-and-europeans"
+  },
+  {
+   "title": "Early meetings between Māori and Europeans",
+   "publisher": "NZHistory, Ministry for Culture and Heritage",
+   "url": "https://nzhistory.govt.nz/culture/encounters/early-meetings"
+  },
+  {
+   "title": "European discovery of New Zealand",
+   "publisher": "Te Ara, the Encyclopedia of New Zealand",
+   "url": "https://teara.govt.nz/en/european-discovery-of-new-zealand/print"
+  },
+  {
+   "title": "Tasman, Abel Janszoon",
+   "publisher": "Dictionary of New Zealand Biography, Te Ara",
+   "url": "https://teara.govt.nz/mi/biographies/1t17/tasman-abel-janszoon"
+  },
+  {
+   "title": "The first meeting: Abel Tasman and Māori in Golden Bay",
+   "publisher": "The Prow, Nelson and Tasman history",
+   "url": "https://www.theprow.org.nz/events/the-first-meeting-abel-tasman-and-maori-in-golden-bay"
+  },
+  {
+   "title": "Ngāti Tūmatakōkiri",
+   "publisher": "The Prow, Nelson and Tasman history",
+   "url": "https://theprow.org.nz/ngati-tumatakokiri"
+  },
+  {
+   "title": "Ngā iwi o Te Tau Ihu (tribes of the northern South Island)",
+   "publisher": "Te Ara, the Encyclopedia of New Zealand",
+   "url": "https://teara.govt.nz/mi/nga-iwi-o-te-tau-ihu/print"
+  },
+  {
+   "title": "Food fears sparked attack on Tasman crew: researchers",
+   "publisher": "Otago Daily Times",
+   "url": "https://odt.co.nz/node/127616"
+  },
+  {
+   "title": "First contact violence linked to food",
+   "publisher": "New Zealand Herald",
+   "url": "https://www.nzherald.co.nz/kahu/first-contact-violence-linked-to-food/ESNLJ6VD2QRTNX4BSGJV4XMY2Q"
+  },
+  {
+   "title": "First contact: fatal encounter remembered (2017)",
+   "publisher": "RNZ",
+   "url": "https://www.rnz.co.nz/news/national/346443/first-contact-fatal-encounter-remembered"
+  },
+  {
+   "title": "Dating human arrival in New Zealand",
+   "publisher": "Landcare Research",
+   "url": "https://oldwww.landcareresearch.co.nz/science/plants-animals-fungi/ecosystems/prehistoric-settlement/human-arrival"
+  },
+  {
+   "title": "Abel Tasman (crew, watches and navigation)",
+   "publisher": "New Zealand Geographic",
+   "url": "https://www.nzgeo.com/stories/abel-tasman/"
+  },
+  {
+   "title": "Abel Tasman: maps and voyages",
+   "publisher": "Princeton University Library",
+   "url": "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/pacific/tasman/tasman.html"
+  },
+  {
+   "title": "Drawing of Murderer's Bay (Golden Bay), New Zealand",
+   "publisher": "Atlas of Mutual Heritage, Netherlands",
+   "url": "https://www.atlasofmutualheritage.nl/page/10728/drawing-of-murderer-s-bay-golden-bay-new-zealand"
+  },
+  {
+   "title": "Drawing of the Dutch visit to Tongatapu",
+   "publisher": "Atlas of Mutual Heritage, Netherlands",
+   "url": "https://www.atlasofmutualheritage.nl/page/10734/drawing-of-the-dutch-visit-to-tongatapu"
+  },
+  {
+   "title": "Tongiaki in Tongatapu, Tonga",
+   "publisher": "Te Ara, the Encyclopedia of New Zealand",
+   "url": "https://www.teara.govt.nz/en/artwork/2213/tongiaki-in-tongatapu-tonga"
+  },
+  {
+   "title": "Abel Janszoon Tasman (portrait attribution)",
+   "publisher": "Australian Museum",
+   "url": "https://australian.museum/about/history/exhibitions/trailblazers/abel-janszoon-tasman/"
+  },
+  {
+   "title": "Farewell Spit, New Zealand",
+   "publisher": "NASA Earth Observatory",
+   "url": "https://science.nasa.gov/earth/earth-observatory/farewell-spit-new-zealand-5754/"
+  },
+  {
+   "title": "The Tasman Map",
+   "publisher": "State Library of New South Wales",
+   "url": "https://www.sl.nsw.gov.au/node/22886"
+  },
+  {
+   "title": "Images of Tasman's voyage and Golden Bay",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:European_exploration_of_New_Zealand"
+  }
+ ]
+}

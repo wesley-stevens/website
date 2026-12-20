@@ -1,0 +1,553 @@
+{
+ "id": "2026-12-16",
+ "date": "2026-12-16",
+ "title": "Fifteen Days in Delhi",
+ "dek": "On December 17, 1398, an army from Samarkand beat the elephants of the Sultan of Delhi. The city bought a promise of safety the next day. Eight days later the promise broke.",
+ "yearLabel": "1398 to 1399",
+ "year": 1398,
+ "region": "South and Southeast Asia",
+ "place": "Delhi, India",
+ "themes": [
+  "Turning points",
+  "Disasters",
+  "Influential people",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#9c3a1c",
+ "accent2": "#1f5a66",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='delhi-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='175' fill='url(#delhi-sky)'/>\n<circle class='glow' cx='92' cy='74' r='20' opacity='0.9'/>\n<g class='far'><path d='M120 152 V118 H400 V152 Z'/><path d='M120 118 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 h6 v-5 h6 v5 Z'/>\n<path d='M150 152 L154 100 H176 L180 152 Z'/><path d='M154 100 Q165 84 176 100 Z'/>\n<path d='M212 118 V98 H262 V118 Z M214 98 Q237 64 260 98 Z'/><rect x='235.500' y='72' width='3' height='12'/>\n<path d='M196 118 V104 Q203 94 210 104 V118 Z M264 118 V104 Q271 94 278 104 V118 Z'/>\n<path d='M346 152 L350 44 H362 L366 152 Z'/><rect x='346' y='70' width='20' height='4'/><rect x='347' y='94' width='18' height='4'/><path d='M349 44 Q356 33 363 44 Z'/></g>\n<path class='wood' opacity='0.55' d='M0 160 C80 146 180 154 260 150 C320 147 370 152 400 149 V240 H0 Z'/>\n<path class='wood' d='M0 196 C70 188 190 196 280 192 C330 190 370 194 400 192 V240 H0 Z'/>\n<g class='smoke2' opacity='0.5'><ellipse cx='300' cy='194' rx='70' ry='7'/><ellipse cx='352' cy='190' rx='46' ry='8'/><ellipse cx='222' cy='196' rx='26' ry='4'/></g>\n<g><path class='house2' d='M238 128 C232 112 246 98 262 99 C276 90 330 88 352 100 C370 110 372 134 368 152 L366 194 H348 L346 166 C336 170 320 171 306 168 L306 194 H288 L285 166 C276 160 268 154 262 146 C254 150 247 148 243 144 C241 158 238 172 228 180 C221 185 213 182 212 176 C216 178 221 176 224 171 C230 160 230 142 238 128 Z'/>\n<path class='house' d='M328 166 L330 194 H342 L343 164 Z M268 152 L270 194 H282 L283 162 Z'/>\n<path class='house' d='M262 104 C278 102 286 114 284 130 C282 142 272 148 266 142 C258 134 256 114 262 104 Z'/>\n<path class='paper' d='M243 143 C236 150 226 152 218 148 C226 156 240 156 249 147 Z'/>\n<circle class='glow' cx='248' cy='119' r='2.200'/>\n<path class='house2' d='M368 112 C378 122 378 140 374 152 L371 151 C373 138 373 126 365 118 Z'/>\n<path class='acc' d='M284 98 C300 91 330 90 346 98 L350 140 C330 147 304 147 288 140 Z'/><path class='glow' d='M288 134 C304 141 330 141 350 134 L350 140 C330 147 304 147 288 140 Z'/>\n<path class='wood' d='M294 92 L290 66 H344 L338 92 Z'/><path class='acc2' d='M290 66 H344 V73 H290 Z'/>\n<g class='ink'><circle cx='303' cy='51' r='5'/><path d='M296 66 C296 58 310 58 310 66 Z'/><circle cx='330' cy='51' r='5'/><path d='M323 66 C323 58 337 58 337 66 Z'/><path d='M293 62 L276 38 L278 37 L296 60 Z'/><circle cx='268' cy='88' r='4.500'/><path d='M261 101 C261 92 275 92 275 101 Z'/></g>\n<path class='acc2' d='M338 66 V24 H340 V66 Z M340 24 L362 30 L340 38 Z'/></g>\n<path class='ink' d='M0 214 C40 208 90 212 136 208 L150 222 L164 208 C172 208 180 209 186 210 L186 240 H0 Z'/>\n<path class='house' d='M130 208 L150 230 L170 208 Z'/>\n<g class='ink'><path d='M92 212 L128 168 L131 170 L100 213 Z'/><path d='M76 212 L112 160 L115 162 L84 213 Z'/><path d='M108 212 L140 180 L142 182 L116 212 Z'/><path d='M112 176 L104 168 L106 167 L114 174 Z M122 178 L132 180 L131 182 L120 181 Z M98 186 L90 178 L92 177 L100 184 Z M104 190 L118 190 L118 192 L103 193 Z M126 194 L136 196 L136 198 L124 197 Z'/></g>\n<g class='ink'><path d='M8 214 C6 196 10 186 20 184 L46 184 C52 178 56 170 62 167 L70 173 L68 178 L60 180 C58 190 56 196 52 200 L54 214 H49 L46 202 H24 L20 214 H15 L14 202 L12 214 Z'/><path d='M28 186 C26 172 30 164 37 164 C44 164 46 174 45 186 Z'/><circle cx='37' cy='157' r='5.500'/><path d='M31 156 L37 144 L43 156 Z'/></g>\n<path class='acc' d='M30 184 C29 174 31 167 37 167 C42 167 44 175 43 184 Z'/><path class='ink' d='M50 190 L64 108 L66 108 L53 191 Z'/><path class='acc' d='M66 108 L88 114 L64 122 Z'/>\n<g class='acc'><path d='M184 206 L189 196 L194 206 Z'/><path d='M200 210 L205 200 L210 210 Z'/><path d='M178 218 L183 208 L188 218 Z'/></g>\n</svg>",
+ "heroAlt": "Illustration: an armoured war elephant carrying archers approaches a trench and a barricade of felled trees, where a lone horseman waits with a banner. The domes and towers of Delhi stand behind.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "125",
+     "l": "armoured elephants in the sultan's army, by Timur's account"
+    },
+    {
+     "v": "50,000+",
+     "l": "prisoners killed before the battle (one chronicle says 100,000)"
+    },
+    {
+     "v": "15",
+     "l": "days Timur stayed in Delhi"
+    },
+    {
+     "v": "95",
+     "l": "elephants said to have hauled stone for his mosque in Samarkand"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A capital with two sultans",
+   "paras": [
+    "In the autumn of 1398 Delhi was several cities at once. Over two centuries its sultans had kept building new walled quarters beside the old ones, and people lived in all of them. Old Delhi was in the south, around the great Friday mosque. Siri and Jahanpanah stood next to it, and Firozabad lay farther north on the Yamuna river. A huge stone-lined reservoir, the Hauz-i Khas, stored the summer rains for the dry months.",
+    "The government was in worse shape than the buildings. Sultan Firuz Shah Tughluq had died in 1388 after 37 years in power, and his heirs had been fighting over the throne ever since. One of them held the throne for six weeks. By the 1390s there were two rival sultans a few miles apart: **Mahmud Shah Tughluq** in the old cities and his cousin Nusrat Shah in Firozabad. The man who really commanded the army was a noble named **Mallu Khan**. Governors in the provinces had already started to go their own way."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-16/firozabad-ruins-engraving.jpg",
+   "caption": "What was left of Firuz Shah's palace in Firozabad, drawn in the 1800s from a photograph by the French traveller Louis Rousselet. The pillar on top was carved for the emperor Ashoka in the 3rd century BCE. Firuz Shah had it moved to Delhi.",
+   "credit": "E. Thérond after Louis Rousselet, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Palace_of_Feroze,_Plains_of_Delhi_-_a_wood_engraving_by_E._Therond.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The man from Samarkand",
+   "paras": [
+    "About 1,550 km away in a straight line, someone was paying attention. **Timur**, known in Europe as Tamerlane, was born in 1336 into a Turkic-speaking tribe with Mongol roots. Arrow wounds took some of his fingers and left him lame. He became master of the lands around Samarkand in 1370 and spent the next three decades conquering Iran, Iraq and much of the steppe. By custom only descendants of Genghis Khan could be called khan, so he used the plainer title *amir* and married into the family.",
+    "He gave a religious reason for attacking India, a campaign against unbelievers, even though Delhi's rulers were Muslims like him. His own council argued against the plan, and his soldiers had heard alarming stories about elephants. But Delhi was rich and badly defended, and a grandson, Pir Muhammad, was already fighting on the Indus. Timur left Samarkand in March 1398. Modern writers usually put his army at about 90,000 men."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-16/timur-portrait-1405.jpg",
+   "caption": "The earliest known portrait of Timur, from a family tree painted between 1405 and 1409, just after his death. He is pointing up at his ancestors.",
+   "credit": "Topkapı Palace Museum, Istanbul (H. 2152), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Timur_seated_(earliest_known_portrait),_Timurid_genealogy,_1405-1409,_Samarkand_(TSMK,_H2152).jpg"
+  },
+  {
+   "type": "figure",
+   "h": "Map: the road to Delhi",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M0 428 C24 424 44 428 58 440 H0 Z'/>\n<path class='coast' fill='none' d='M238 156 C214 162 200 186 186 199 C172 212 164 226 160 241 C152 262 150 282 148 298 C140 326 122 348 105 363 C92 386 88 414 80 440'/>\n<path class='coast' fill='none' d='M165 99 C140 112 116 114 93 111 C70 110 50 106 33 102 C20 94 10 82 0 72'/>\n<path class='coast' fill='none' d='M324 306 C322 322 322 336 326 348 C336 368 350 382 360 390'/>\n<path class='coast' fill='none' d='M310 300 C300 320 299 338 302 352 C306 372 314 384 322 394 C336 404 350 412 360 416'/>\n<path class='smoke2' opacity='0.45' d='M96 168 L112 150 L124 160 L140 136 L154 148 L172 120 L188 134 L206 116 L222 130 L240 118 L232 140 L212 150 L196 146 L180 162 L160 160 L146 174 L130 170 L114 180 Z'/>\n<path class='smoke2' opacity='0.45' d='M236 176 L252 170 L266 194 L284 206 L296 234 L316 250 L330 274 L352 288 L360 300 V276 L340 252 L318 226 L300 196 L276 172 L254 152 Z'/>\n<path class='route' d='M57 38 C62 64 62 88 66 108 C74 134 92 160 109 184 C124 202 138 216 150 227 C164 248 178 274 182 298 C198 314 216 322 232 324 C254 334 280 342 300 352'/>\n<path class='route2' d='M300 352 L312 341 L323 314 C304 284 272 258 245 235 C216 222 180 222 154 222 C134 208 122 194 116 182'/>\n<text class='lbl-p' x='218' y='62' text-anchor='middle'>CENTRAL ASIA</text>\n<text class='lbl-p' x='250' y='404' text-anchor='middle'>NORTH INDIA</text>\n<text class='lbl-w' x='14' y='420'>Arabian Sea</text>\n<text class='lbl-w' x='96' y='338' text-anchor='middle' transform='rotate(-50 96 338)'>Indus</text>\n<text class='lbl-w' x='112' y='126' text-anchor='middle'>Amu Darya</text>\n<text class='lbl' x='214' y='108' text-anchor='middle'>Hindu Kush</text>\n<text class='lbl' x='316' y='216' text-anchor='middle' transform='rotate(48 316 216)'>Himalaya</text>\n<text class='lbl' x='72' y='42'>Samarkand</text><text class='lbl' x='96' y='200' text-anchor='end'>Kabul</text><text class='lbl' x='282' y='370' text-anchor='middle'>Delhi</text>\n<g class='compass'><path d='M336 30 L342 48 L336 44 L330 48 Z'/><text class='lbl' x='336' y='24' text-anchor='middle'>N</text></g>\n<rect class='acc' x='14' y='390' width='77' height='3'/><text class='lbl' x='14' y='384'>300 km (approx.)</text>\n<g class='pin'><circle cx='57' cy='38' r='8'/><text x='57' y='41.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='300' cy='352' r='8'/><text x='300' y='355.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='109' cy='184' r='8'/><text x='109' y='187.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='150' cy='227' r='8'/><text x='150' y='230.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='164' cy='307' r='8'/><text x='164' y='310.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='232' cy='324' r='8'/><text x='232' y='327.5' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='323' cy='314' r='8'/><text x='323' y='317.5' text-anchor='middle'>7</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The dashed colored line is the way in and the dark dashed line is the way out. Both routes are approximate.",
+   "legend": [
+    "Samarkand, Timur's capital. He leaves in March 1398",
+    "Delhi, reached in December 1398",
+    "Kabul, the staging point south of the Hindu Kush",
+    "The Indus, crossed in the autumn of 1398",
+    "Multan, taken by his grandson Pir Muhammad's force",
+    "Bhatnir, a desert fortress stormed on the way",
+    "Hardwar on the Ganges, attacked in January 1399 on the way home"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The prisoners",
+   "paras": [
+    "The army moved fast because it could build a bridge, cross, and take it apart again in about two days. Towns that resisted were destroyed, and their people were driven along with the column as slaves. By the time Timur camped outside Delhi in early December, he was dragging along tens of thousands of captives, most of them Hindu villagers and townspeople from Punjab.",
+    "He crossed the Yamuna with 700 armoured riders to look over the ground. Mallu Khan came out with 4,000 cavalry, 5,000 infantry and 27 elephants, and was beaten back. It was a small fight, but Timur's officers said the prisoners had cheered when the Delhi troops appeared. They warned him that so many enemies couldn't be left with the baggage during a battle. Timur ordered every man to kill his own captives. Even a religious scholar in the camp, Nasir al-Din Umar, is recorded killing the fifteen he owned."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "How many prisoners were killed?",
+   "unit": "people",
+   "items": [
+    {
+     "label": "Yahya Sirhindi, Delhi, 1434",
+     "value": 50000
+    },
+    {
+     "label": "Sharaf al-Din Yazdi, Iran, c. 1425",
+     "value": 100000
+    }
+   ],
+   "note": "Both are chroniclers' round numbers, compared by the historian Irfan Habib, and neither can be checked. Yahya wrote in Delhi and Yazdi wrote for Timur's family, so the higher figure comes from the side that did the killing."
+  },
+  {
+   "type": "decision",
+   "h": "You're guarding the camp",
+   "prompt": "Tomorrow you face elephants for the first time. You've heard that arrows bounce off them and that they can uproot trees. Your horse has never smelled one. Your commander asks for ideas tonight. What do you suggest?",
+   "options": [
+    {
+     "label": "Dig in: a ditch, a wall of cut trees, spikes on the ground",
+     "result": "This is close to what Timur ordered. The work took only a few hours, and it gave frightened men something solid to stand behind."
+    },
+    {
+     "label": "Pull back across the river and let them come to you",
+     "result": "Safe for a night, but the sultan's men could then rest behind their walls and wait you out."
+    },
+    {
+     "label": "Ride straight at the elephants before they get moving",
+     "result": "Untrained horses often refuse to go near elephants. A cavalry charge could have fallen apart before it reached them."
+    }
+   ],
+   "reveal": "Timur's men dug a ditch around the camp and piled up a barricade of felled trees. Behind it they placed buffaloes as a living wall, each with its neck strapped to its legs. Iron spikes were scattered where the elephants would walk. The fear was real: when Timur asked the scholars in his camp where they wanted to stand during the battle, some of them said with the ladies."
+  },
+  {
+   "type": "figure",
+   "h": "How to stop an elephant",
+   "svg": "<svg viewBox='0 0 360 230' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='230'/>\n<path class='wood' d='M0 150 H196 L206 190 H232 L242 150 H360 V230 H0 Z'/>\n<g class='ink'><path d='M178 150 L214 108 L217 110 L186 150 Z'/><path d='M160 150 L198 98 L201 100 L168 150 Z'/><path d='M190 150 L224 122 L226 124 L198 150 Z'/><path d='M196 112 L186 104 L188 102 L198 110 Z M206 120 L218 122 L217 125 L204 123 Z M182 124 L172 116 L174 114 L184 122 Z'/></g>\n<g class='house2'><path d='M84 148 V124 C84 112 98 110 112 110 H130 C144 110 150 120 150 132 V148 H144 V136 H132 V148 H126 V136 H104 V148 H98 V136 H91 V148 Z'/><path d='M146 126 C154 124 162 130 160 138 C156 142 150 140 146 138 Z'/></g>\n<path class='paper' d='M150 126 C150 114 160 112 168 116 C160 116 156 120 156 127 Z'/>\n<path class='acc' d='M118 111 L121 111 L138 146 L135 147 Z'/>\n<g class='far'><path d='M8 150 L34 108 L60 150 Z'/></g><path class='acc' d='M33 108 V92 H35 V108 Z M35 92 L50 96 L35 101 Z'/>\n<g class='acc'><path d='M262 150 L267 138 L272 150 Z'/><path d='M260 150 L267 145 L274 150 Z'/><path d='M286 150 L291 138 L296 150 Z'/><path d='M284 150 L291 145 L298 150 Z'/><path d='M310 150 L315 138 L320 150 Z'/><path d='M308 150 L315 145 L322 150 Z'/></g>\n<text class='lbl' x='34' y='76' text-anchor='middle'>camp</text><text class='lbl' x='300' y='76' text-anchor='middle'>open plain</text>\n<path class='route2' d='M346 92 H256'/><g class='compass'><path d='M252 92 L262 87 L262 97 Z'/></g>\n<text class='lbl' x='304' y='108' text-anchor='middle'>elephants</text>\n<g class='pin'><circle cx='219' cy='206' r='8'/><text x='219' y='209.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='186' cy='84' r='8'/><text x='186' y='87.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='114' cy='94' r='8'/><text x='114' y='97.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='291' cy='168' r='8'/><text x='291' y='171.5' text-anchor='middle'>4</text></g>\n</svg>",
+   "caption": "Side view of the camp defences as the chronicles describe them. Drawn for explanation and not to scale.",
+   "legend": [
+    "A deep ditch around the whole camp",
+    "Felled trees with the branches facing out, called an abatis",
+    "Buffaloes tied neck to leg as a living barrier",
+    "Iron caltrops. However they land, one spike points up"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "December 17",
+   "paras": [
+    "The sultan's army came out on Tuesday, December 17. The account written in Timur's name gives it 10,000 cavalry, 40,000 foot soldiers and 125 elephants in armour. The elephants carried platforms full of men with grenades, fireworks and rockets.",
+    "It was over in a day. Timur's archers aimed at the drivers. An elephant without a driver is as dangerous to its own side as to anyone else, and the animals turned and ran through the Delhi infantry. The spikes did their work too. By evening the survivors were being chased to the city gates. That night Sultan Mahmud and Mallu Khan slipped out of Delhi and left the people inside to make their own arrangements."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-16/battle-mughal-painting-1595.jpg",
+   "caption": "The battle as painted around 1595 to 1600 for the library of the Mughal emperor Akbar, who was descended from Timur. Delhi's elephants are running to the left, away from Timur's cavalry.",
+   "credit": "Minneapolis Institute of Art (2014.101), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Timur_defeats_the_sultan_of_Delhi.jpg"
+  },
+  {
+   "type": "myth",
+   "claim": "Timur beat the elephants by setting camels on fire and driving them at the enemy.",
+   "verdict": "Possible, but the evidence is thin",
+   "text": "This is the most repeated story about the battle. It comes from **Ibn Arabshah**, who wrote that 500 camels were loaded with reeds and oil-soaked cotton and set alight. He had been carried off from Damascus by Timur's army as a boy, hated him, and wrote decades later from far away. The accounts written for Timur's own family, which loved to list his clever tricks, describe a ditch, a barricade and buffaloes. The spikes have better support because they turn up in more than one account."
+  },
+  {
+   "type": "text",
+   "h": "A promise with a price",
+   "paras": [
+    "On Wednesday, December 18, a delegation of Delhi's scholars and nobles came out to ask for mercy. Timur agreed to spare the city in return for protection money. His name was read out in the Friday prayers as ruler. The 120 elephants captured in the city were paraded past him, and at a signal from their drivers they all bowed. He put some of them on the road to Samarkand, Tabriz, Shiraz and Herat as gifts and trophies.",
+    "Then his tax men went into the streets to collect. Soldiers followed, some looking for grain and some looking for anything. Ladies of Timur's household rode in to see the famous Palace of a Thousand Columns. By December 26 there were thousands of armed men inside the walls, and fights broke out when residents resisted being robbed."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a stonemason in Delhi",
+   "prompt": "It's December 18. The sultan has run away, and criers say the conqueror will spare the city if everyone pays. You have a family, some savings and a skill. What do you do?",
+   "options": [
+    {
+     "label": "Pay your share and stay home",
+     "result": "Most people did. The bargain sounded normal, since conquered cities often bought their safety this way."
+    },
+    {
+     "label": "Leave tonight with whatever you can carry",
+     "result": "Possible only if you could get past the army outside. Some of Delhi's scholars did end up in Jaunpur, to the east."
+    },
+    {
+     "label": "Move in with relatives in the scholars' quarter",
+     "result": "A good guess. The quarter of the sayyids and religious scholars is the one area Timur's account says was spared."
+    }
+   ],
+   "reveal": "Your skill would have decided your future. Soldiers took so many people that the memoir claims nobody went away with fewer than twenty. Several thousand craftsmen were then picked out and shared among the princes and nobles. Timur kept **all the builders and stonemasons** for himself, because he had a mosque to build in Samarkand, more than 1,500 km away."
+  },
+  {
+   "type": "text",
+   "h": "The sack",
+   "paras": [
+    "For about three days the army looted, burned and enslaved. Siri, Jahanpanah and Old Delhi were emptied one after another. On the last day, Hindus who had gathered in the Friday mosque of Old Delhi to make a stand were killed there. Irfan Habib points out that the chroniclers say \"Hindus\" where the victims probably included many Muslims as well.",
+    "The sources disagree about whose fault it was. The memoir written in Timur's voice says it happened \"by the will of God, and by no wish or direction of mine.\" Yahya Sirhindi, writing in Delhi a generation later, says Timur gave the order himself on the fourth day: enslave the whole city. The memoir has its own problem. It surfaced in the 1600s, and Habib thinks it was probably not Timur's work, so treat its vivid details with some caution, including many of the numbers in this lesson.",
+    "On January 1, 1399, after fifteen days, Timur marched away and left nobody in charge. Disease and famine followed in Delhi and everywhere else the army had passed, and they killed still more people. Yahya says the capital stood deserted for about two months. People from the farmland between the Yamuna and the Ganges gathered around Nusrat Shah, the other sultan, who now tried to restore some order."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the cities of Delhi in 1398",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M232 0 C236 40 222 84 230 120 C238 150 250 180 262 212 C276 250 300 290 322 330 C338 362 344 400 350 440 L360 440 V424 C354 384 350 352 336 322 C316 284 290 244 276 206 C264 172 252 144 246 116 C240 84 252 40 250 0 Z'/>\n<path class='smoke2' opacity='0.45' d='M196 130 C188 170 178 210 160 250 C146 280 130 310 124 350 L112 346 C116 304 132 270 146 240 C162 206 172 166 182 128 Z'/>\n<path class='zone' d='M194 318 L214 312 L222 330 L214 350 L198 348 Z'/>\n<path class='zone' d='M196 350 L216 352 L210 378 L178 388 L170 372 Z'/>\n<path class='zone' d='M142 364 L166 358 L174 378 L160 396 L142 388 Z'/>\n<path class='zone' d='M222 190 L252 196 L258 222 L246 244 L226 238 Z'/>\n<rect class='water' x='163' y='320' width='14' height='15' rx='2'/>\n<text class='lbl-w' transform='rotate(66 322 268)' x='322' y='268' text-anchor='middle'>Yamuna</text>\n<text class='lbl' x='228' y='334'>Siri</text><text class='lbl' x='220' y='374'>Jahanpanah</text><text class='lbl' x='134' y='384' text-anchor='end'>Old Delhi</text><text class='lbl' x='214' y='220' text-anchor='end'>Firozabad</text><text class='lbl' x='148' y='326' text-anchor='end'>Hauz-i Khas</text><text class='lbl' x='178' y='146' text-anchor='end'>Jahan-numa</text><text class='lbl' x='304' y='48'>Loni</text>\n<text class='lbl' x='104' y='262' text-anchor='middle' transform='rotate(-62 118 262)'>The Ridge</text>\n<g class='compass'><path d='M336 110 L342 128 L336 124 L330 128 Z'/><text class='lbl' x='336' y='104' text-anchor='middle'>N</text></g>\n<rect class='acc' x='14' y='422' width='66' height='3'/><text class='lbl' x='14' y='416'>5 km (approx.)</text>\n<g class='pin'><circle cx='290' cy='44' r='8'/><text x='290' y='47.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='191' cy='142' r='8'/><text x='191' y='145.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='238' cy='216' r='8'/><text x='238' y='219.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='208' cy='331' r='8'/><text x='208' y='334.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='194' cy='368' r='8'/><text x='194' y='371.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='157' cy='378' r='8'/><text x='157' y='381.5' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='166' cy='315' r='8'/><text x='166' y='318.5' text-anchor='middle'>7</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. Quarter outlines are approximate, and the river has shifted since 1398. The sources don't fix the exact battlefield, so it isn't marked.",
+   "legend": [
+    "Loni, the fort across the river where Timur stored grain",
+    "Jahan-numa, Firuz Shah's hilltop palace, where Timur scouted the plain",
+    "Firozabad, seat of the rival sultan Nusrat Shah",
+    "Siri, sacked",
+    "Jahanpanah, sacked",
+    "Old Delhi and its Friday mosque, the last to be sacked",
+    "Hauz-i Khas, the reservoir where Timur camped after the battle"
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: can a reservoir water an army?",
+   "intro": "After the battle Timur camped beside the Hauz-i Khas. His memoir says it was filled by the rains and supplied the city all year. Could it handle his horses too? Treat the army as a constant load and the tank as a battery.",
+   "lines": [
+    "Assumptions: 90,000 men, 2 horses per man, 5 L of water per man per day, and 38 L (10 US gallons, the top of the normal range) per horse per day",
+    "Horses: N = 90,000 × 2 = 180,000",
+    "Horse demand: 180,000 × 38 L = 6,840,000 L/day",
+    "Human demand: 90,000 × 5 L = 450,000 L/day",
+    "Total load: Q = 6,840,000 + 450,000 = 7,290,000 L/day = 7,290 m³/day",
+    "As a steady flow: 7,290,000 L ÷ 86,400 s ≈ 84 L/s",
+    "Tank geometry: 600 m × 700 m × 4 m = 1,680,000 m³ if it were a perfect box. Its estimated working storage is about 800,000 m³, so use that",
+    "Runtime: t = V ÷ Q = 800,000 m³ ÷ 7,290 m³/day ≈ 110 days",
+    "Used in 15 days: 15 × 7,290 m³ ≈ 109,000 m³, and 109,350 ÷ 800,000 ≈ 14% of the tank"
+   ],
+   "note": "The army size and the two-horse ratio are guesses, and this ignores evaporation, the city's own use and how full the tank was in December. Horses make up 94% of the load. Even if the army were twice this size, the tank would last about 55 days, so water probably wasn't what made Timur leave."
+  },
+  {
+   "type": "text",
+   "h": "Elephants in Samarkand",
+   "paras": [
+    "In 1399 work began on Timur's great mosque, now called **Bibi-Khanym**. Craftsmen from Iran and India built it, and a chronicler says 95 elephants hauled the materials. When the Spanish envoy Ruy González de Clavijo arrived in 1404, he saw painted elephants with wooden castles on their backs. He also recorded that about 150,000 people had been brought to Samarkand from conquered lands, so many that some were living in caves and in tents in the gardens.",
+    "Delhi's masons had plenty of company there. Clavijo met or heard about silk weavers from Damascus and gunsmiths, stonecutters and rope-makers from Turkey, all moved by order. Inside the citadel Timur kept more than a thousand workmen who were simply prisoners. Much of what visitors admire in Samarkand today was designed and built by people who had no choice about being there.",
+    "The mosque was 167 m long and 109 m wide, and it was built in a hurry. Clavijo reported that Timur disliked the entrance gateway, had it pulled down, and directed the rebuilding himself. The domes were already failing before the century was out. By the late 1800s it was a ruin, and restoration has gone on for decades."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-16/building-samarkand-mosque.jpg",
+   "caption": "Building the Samarkand mosque, painted around 1467. At lower left an elephant pulls a cart of stone while masons cut blocks and an overseer waves a stick.",
+   "credit": "Garrett Zafarnama, Johns Hopkins University, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Building_of_the_Great_Mosque_in_Samarkand_(left).jpg"
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-16/bibi-khanym-ruins.jpg",
+   "caption": "The same mosque in ruins about 500 years later, in an early colour photograph taken between 1905 and 1915. Galleries and carts fill the yard in front of it.",
+   "credit": "Sergei Prokudin-Gorskii, Library of Congress, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Bibi-Khanym_Mosque_(1905-1915).jpg"
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "1370",
+     "title": "Timur takes Samarkand",
+     "text": "He becomes master of the region between the Amu Darya and Syr Darya rivers."
+    },
+    {
+     "when": "1388",
+     "title": "Firuz Shah dies",
+     "text": "Delhi's throne changes hands again and again over the next few years."
+    },
+    {
+     "when": "1394",
+     "title": "Two sultans",
+     "text": "Mahmud Shah Tughluq takes the throne. His cousin Nusrat Shah soon rules from Firozabad."
+    },
+    {
+     "when": "March 1398",
+     "title": "The army leaves",
+     "text": "Timur sets out from Samarkand and crosses the Hindu Kush by way of Kabul."
+    },
+    {
+     "when": "Autumn 1398",
+     "title": "Across the Indus",
+     "text": "The army crosses into Punjab, joins Pir Muhammad and takes one town after another."
+    },
+    {
+     "when": "Mid-December 1398",
+     "title": "The prisoners are killed",
+     "text": "After a skirmish outside Delhi, Timur orders the captives put to death."
+    },
+    {
+     "when": "Dec 17, 1398",
+     "title": "The battle",
+     "text": "The elephants panic and the Delhi army breaks. Mahmud Shah escapes that night."
+    },
+    {
+     "when": "Dec 18",
+     "title": "Terms agreed",
+     "text": "Delhi is promised safety in return for protection money."
+    },
+    {
+     "when": "Dec 26 to 29",
+     "title": "The sack",
+     "text": "Looting turns into a massacre in three of the city's quarters."
+    },
+    {
+     "when": "Jan 1, 1399",
+     "title": "Timur leaves",
+     "text": "He raids Meerut and Hardwar, then follows the foothills home. He is out of India by March."
+    },
+    {
+     "when": "1402",
+     "title": "Ankara",
+     "text": "Timur captures the Ottoman sultan Bayezid. Indian elephants are in his battle line."
+    },
+    {
+     "when": "1405",
+     "title": "Death on the road",
+     "text": "Timur dies on his way to invade China."
+    },
+    {
+     "when": "1414",
+     "title": "A new dynasty in Delhi",
+     "text": "Khizr Khan, who had held Multan under Timur, takes the capital and rules as deputy to Timur's son."
+    },
+    {
+     "when": "1526",
+     "title": "The family returns",
+     "text": "Babur, Timur's descendant, defeats the last sultan of Delhi and founds the Mughal Empire."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "What grew in the gap",
+   "paras": [
+    "The sultanate never got its old reach back. Gujarat, Malwa and Jaunpur became kingdoms of their own, with Bengal and the Deccan already independent. They supported their own poets, musicians and builders, and gave local languages more room than Delhi had. Jaunpur became a centre of learning partly because so many scholars from the capital ended up there.",
+    "The strangest turn came in 1526. **Babur**, a descendant of Timur who had lost Samarkand, invaded India, won a battle north of Delhi and stayed. His family became the Mughals, and they were proud of the connection. Shah Jahan, who built the Taj Mahal, styled himself the second \"Lord of the Auspicious Conjunction,\" after a title of Timur's. The battle painting earlier in this lesson was made for his grandfather Akbar.",
+    "Uzbekistan celebrates Timur today as a national founder, with statues and a 2004 presidential speech praising his generalship. In Delhi people still walk around the Hauz-i Khas in the evening. The lake is much smaller than the one his horses drank from."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-16/timur-pursues-army-1436.jpg",
+   "caption": "Timur chasing the Delhi army back to its gates, from a copy of the *Zafarnama* (Book of Victories) made in Shiraz in 1436 for his grandson Ibrahim Sultan. The family paid for this version of events.",
+   "credit": "Zafarnama of Ibrahim Sultan, Shiraz, 1436, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Timur_pursues_the_Indians,_led_by_Sultan_Mahmud-Khan_Tughluq,_back_into_Delhi,_17_December_1398._Zafarnama_of_Ibrahim_Sultan,_Timurid_Shiraz,_1436._Folio_290v.jpg"
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Video",
+     "title": "History vs. Tamerlane the Conqueror",
+     "source": "TED-Ed, via World History Encyclopedia",
+     "url": "https://worldhistory.org/video/3006",
+     "note": "An animated trial: state builder or tyrant?"
+    },
+    {
+     "kind": "Video",
+     "title": "Samarkand: Crossroad of Cultures",
+     "source": "UNESCO, with NHK and TBS",
+     "url": "https://whc.unesco.org/en/list/603/video"
+    },
+    {
+     "kind": "Objects",
+     "title": "Timur's entry into Samarkand, a page from the 1436 Zafarnama",
+     "source": "Smithsonian National Museum of Asian Art",
+     "url": "https://asia.si.edu/object/F1948.18/"
+    },
+    {
+     "kind": "Objects",
+     "title": "Siege of Baghdad, another page from the same book",
+     "source": "The Met",
+     "url": "https://www.metmuseum.org/art/collection/search/451956"
+    },
+    {
+     "kind": "Photos",
+     "title": "Hauz Khas: the reservoir, college and tomb",
+     "source": "Frances Pritchett, Columbia University",
+     "url": "https://franpritchett.com/00routesdata/1300_1399/delhisultanate_mid/hauzkhas/hauzkhas.html"
+    },
+    {
+     "kind": "Photos",
+     "title": "Firuz Shah's palace in old paintings and photographs",
+     "source": "Frances Pritchett, Columbia University",
+     "url": "https://franpritchett.com/00routesdata/1300_1399/delhisultanate_mid/firozkotlaearly/firozkotlaearly.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why was Delhi so weak in 1398?",
+   "options": [
+    "A flood had destroyed its walls",
+    "Rival heirs had been fighting over the throne for a decade",
+    "Its army was away fighting in China",
+    "The city had just been hit by an earthquake"
+   ],
+   "a": 1,
+   "why": "After Firuz Shah died in 1388 the throne kept changing hands. By 1398 two cousins both claimed to be sultan, a few miles apart."
+  },
+  {
+   "q": "What did Timur's men build to face the elephants?",
+   "options": [
+    "A stone fort",
+    "A fleet of boats on the Yamuna",
+    "A ditch and a barricade of felled trees, with buffaloes tied behind it",
+    "Tall wooden towers for archers"
+   ],
+   "a": 2,
+   "why": "The accounts written for Timur's side describe the ditch, the tree barricade and the buffaloes. Iron spikes were scattered on the ground as well."
+  },
+  {
+   "q": "Why should you be careful with the story of the burning camels?",
+   "options": [
+    "Camels didn't live in India",
+    "It comes from one hostile writer working decades later",
+    "Timur banned the use of fire",
+    "The battle was fought in the rain"
+   ],
+   "a": 1,
+   "why": "Ibn Arabshah, who had been taken from Damascus by Timur's army as a boy, is the source. The accounts written for Timur's family describe buffaloes."
+  },
+  {
+   "q": "Who did Timur keep for himself after the sack?",
+   "options": [
+    "The astrologers",
+    "The elephant drivers",
+    "The builders and stonemasons",
+    "The cooks"
+   ],
+   "a": 2,
+   "why": "He planned a great mosque in Samarkand and wanted skilled builders for it. Other craftsmen were shared among his princes and nobles."
+  },
+  {
+   "q": "In the water calculation, what uses almost all of the supply?",
+   "options": [
+    "The soldiers",
+    "The horses",
+    "The elephants",
+    "The city's fountains"
+   ],
+   "a": 1,
+   "why": "180,000 horses at 38 L a day need 6.84 million litres, about 94% of the total. The 90,000 men need only 0.45 million."
+  },
+  {
+   "q": "How did Timur's family end up ruling Delhi?",
+   "options": [
+    "Timur left a son there as sultan in 1399",
+    "His descendant Babur invaded in 1526 and founded the Mughal Empire",
+    "They bought the city from the Lodi dynasty",
+    "They inherited it through Nusrat Shah"
+   ],
+   "a": 1,
+   "why": "Timur left no government behind in 1399. Babur came back 127 years later and stayed."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Timur in the Political Tradition and Historiography of Mughal India",
+   "publisher": "Irfan Habib, Cahiers d'Asie centrale 3/4, 1997",
+   "url": "https://core.ac.uk/download/224131432.pdf"
+  },
+  {
+   "title": "Tamerlane's invasion of India, from the memoirs attributed to him (History of India, vol. 5, ch. 9)",
+   "publisher": "ed. A. V. Williams Jackson, 1907, at ibiblio, University of North Carolina",
+   "url": "https://www.ibiblio.org/britishraj/Jackson5/chapter09.html"
+  },
+  {
+   "title": "Mediaeval India, ch. 7 (History of India, vol. 3)",
+   "publisher": "Stanley Lane-Poole, ed. A. V. Williams Jackson, at ibiblio, University of North Carolina",
+   "url": "https://ibiblio.org/britishraj/Jackson3/chapter07.html"
+  },
+  {
+   "title": "Tamerlane, or Timur the Great Amir",
+   "publisher": "Ahmad Ibn Arabshah, English translation, Internet Archive",
+   "url": "https://archive.org/stream/TamerlaneOrTimurTheGreatAmir-AhmedIbnArabshah/216572337-Tamerlane-or-Timur-the-Great-Amir-Ahmed-Ibn-Arabshah_djvu.txt"
+  },
+  {
+   "title": "Clavijo's Embassy to Tamerlane",
+   "publisher": "Silk Road Seattle, University of Washington",
+   "url": "https://depts.washington.edu/silkroad/texts/clavijo/cltxt1.html"
+  },
+  {
+   "title": "Bibi Khanum Mosque, Samarkand",
+   "publisher": "Silk Road Seattle, University of Washington",
+   "url": "https://depts.washington.edu/silkroad/cities/uz/samarkand/bibi.html"
+  },
+  {
+   "title": "Amir Timur: Paragon of Medieval Statecraft or Central Asian Psychopath?",
+   "publisher": "Sebastian P. Bartos and John P. Dunn, Education About Asia, 2013",
+   "url": "https://www.asianstudies.org/wp-content/uploads/amir-timur-paragon-of-medieval-statecraft-or-central-asian-psychopath.pdf"
+  },
+  {
+   "title": "The Art of the Timurid Period (ca. 1370 to 1507)",
+   "publisher": "The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/essays/the-art-of-the-timurid-period-ca-1370-1507"
+  },
+  {
+   "title": "Timur's entry into Samarkand, page from the Zafarnama",
+   "publisher": "Yuka Kadoi, Smarthistory, 2023",
+   "url": "https://smarthistory.org/?p=73645"
+  },
+  {
+   "title": "The Disintegration of the Sultanate (Muslim Civilization in India, ch. 6)",
+   "publisher": "S. M. Ikram, ed. Ainslie Embree, hosted by Frances Pritchett, Columbia University",
+   "url": "https://franpritchett.com/00islamlinks/ikram/part1_06.html"
+  },
+  {
+   "title": "Hauz Khas Complex",
+   "publisher": "Archnet",
+   "url": "https://archnet.org/sites/1566"
+  },
+  {
+   "title": "Hauz Khas Walk",
+   "publisher": "Government of Delhi (SRDC)",
+   "url": "https://srdc.delhi.gov.in/en/srdc/hauz-khas-walk"
+  },
+  {
+   "title": "A Castilian in Samarkand, 1404",
+   "publisher": "Origins, Ohio State University",
+   "url": "https://origins.osu.edu/milestones/september-2012-castilian-samarkand-1404"
+  },
+  {
+   "title": "How much water do horses require daily?",
+   "publisher": "Michigan State University Extension",
+   "url": "https://www.canr.msu.edu/news/ask-a-spartan-series-how-much-water-do-horses-require-daily-and-why-is-water-important"
+  },
+  {
+   "title": "The Story of Tamerlane's Conquest of Delhi (army size, bridges)",
+   "publisher": "Alexander Roberts, TheCollector",
+   "url": "https://www.thecollector.com/tamerlane-conquest-delhi/"
+  },
+  {
+   "title": "Samarkand: Crossroad of Cultures",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/603"
+  },
+  {
+   "title": "Feature on the Hauz Khas lake and madrasa",
+   "publisher": "ThePrint",
+   "url": "https://theprint.in/feature/around-town/hauz-khas-lake-restored-madrasa/3054071/"
+  },
+  {
+   "title": "Sack of Delhi (1398), used for images",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Sack_of_Delhi_(1398)"
+  }
+ ]
+}

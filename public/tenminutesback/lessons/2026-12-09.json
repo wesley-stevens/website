@@ -1,0 +1,517 @@
+{
+ "id": "2026-12-09",
+ "date": "2026-12-09",
+ "title": "The Halifax Explosion",
+ "dek": "On a December morning in 1917, two ships bumped in a narrow strait. Twenty minutes later, the north end of a Canadian city was gone.",
+ "yearLabel": "1917",
+ "year": 1917,
+ "region": "North America",
+ "place": "Halifax, Nova Scotia, Canada",
+ "themes": [
+  "Disasters",
+  "Influential people",
+  "Turning points",
+  "Science & engineering"
+ ],
+ "minutes": 10,
+ "accent": "#d8452b",
+ "accent2": "#2d6283",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='hx-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='150' fill='url(#hx-sky)'/>\n<path class='far' d='M0 128 C60 112 110 120 160 112 C220 102 280 114 330 106 C360 102 385 110 400 108 V152 H0 Z'/>\n<rect class='water' y='146' width='400' height='94'/>\n<rect class='water-hi' x='30' y='176' width='60' height='2' rx='1'/><rect class='water-hi' x='190' y='196' width='80' height='2' rx='1'/><rect class='water-hi' x='300' y='182' width='50' height='2' rx='1'/><rect class='water-hi' x='320' y='214' width='60' height='2' rx='1'/>\n<g class='smoke2'><circle cx='300' cy='120' r='10'/><circle cx='312' cy='98' r='14'/><circle cx='298' cy='76' r='18'/><circle cx='316' cy='52' r='22'/><circle cx='296' cy='26' r='26'/></g>\n<g class='smoke'><circle cx='288' cy='128' r='9'/><circle cx='296' cy='110' r='12'/><circle cx='284' cy='92' r='15'/><circle cx='300' cy='72' r='18'/><circle cx='282' cy='50' r='21'/><circle cx='302' cy='26' r='24'/><circle cx='278' cy='6' r='26'/></g>\n<path class='acc' d='M260 151 L266 132 L271 145 L277 124 L283 142 L288 130 L292 151 Z'/>\n<path class='glow' d='M268 151 L272 139 L276 151 Z'/>\n<path class='ink' d='M246 150 H334 L325 163 H255 Z'/>\n<rect class='ink' x='300' y='137' width='18' height='13'/><rect class='ink' x='290' y='128' width='6' height='22'/>\n<rect class='ink' x='258' y='112' width='2' height='38'/><rect class='ink' x='322' y='116' width='2' height='34'/>\n<rect class='acc' opacity='.35' x='256' y='166' width='36' height='3' rx='1.5'/>\n<rect class='wood' x='140' y='151' width='108' height='5'/>\n<rect class='wood' x='150' y='156' width='3' height='12'/><rect class='wood' x='180' y='156' width='3' height='12'/><rect class='wood' x='210' y='156' width='3' height='12'/><rect class='wood' x='240' y='156' width='3' height='12'/>\n<g class='ink'><circle cx='168' cy='143' r='2.3'/><rect x='166.2' y='145.4' width='3.6' height='6' rx='1'/><circle cx='176' cy='143.5' r='2.1'/><rect x='174.3' y='145.6' width='3.4' height='5.6' rx='1'/><circle cx='190' cy='143' r='2.3'/><rect x='188.2' y='145.4' width='3.6' height='6' rx='1'/><circle cx='205' cy='144' r='1.9'/><rect x='203.5' y='146' width='3' height='5' rx='1'/><circle cx='214' cy='143' r='2.3'/><rect x='212.2' y='145.4' width='3.6' height='6' rx='1'/></g>\n<path class='fg' d='M0 168 C40 160 90 156 150 154 L172 240 H0 Z'/>\n<g><rect class='house' x='10' y='140' width='30' height='26'/><path class='roof' d='M7 141 L25 126 L43 141 Z'/><rect class='glow' x='15' y='147' width='7' height='8'/><rect class='glow' x='28' y='147' width='7' height='8'/><circle class='ink' cx='31.5' cy='150' r='1.8'/></g>\n<g><rect class='house' x='50' y='136' width='34' height='28'/><path class='roof' d='M47 137 L67 121 L87 137 Z'/><rect class='glow' x='55' y='143' width='8' height='9'/><rect class='glow' x='71' y='143' width='8' height='9'/><circle class='ink' cx='59' cy='146.5' r='1.9'/><circle class='ink' cx='75' cy='146.5' r='1.9'/></g>\n<g><rect class='house' x='94' y='138' width='28' height='22'/><path class='roof' d='M91 139 L108 125 L125 139 Z'/><rect class='glow' x='100' y='144' width='6' height='8'/><rect class='glow' x='111' y='144' width='6' height='8'/></g>\n<g><rect class='house2' x='-4' y='186' width='52' height='54'/><path class='roof' d='M-8 187 L22 164 L52 187 Z'/><rect class='glow' x='6' y='196' width='14' height='16'/><rect class='glow' x='28' y='196' width='14' height='16'/><circle class='ink' cx='13' cy='202' r='3'/><rect class='ink' x='10' y='205' width='6' height='7' rx='2'/></g>\n<g><rect class='house2' x='60' y='180' width='56' height='60'/><path class='roof' d='M56 181 L88 156 L120 181 Z'/><rect class='glow' x='70' y='191' width='15' height='18'/><rect class='glow' x='93' y='191' width='15' height='18'/><circle class='ink' cx='100' cy='197' r='3'/><rect class='ink' x='97' y='200' width='6' height='9' rx='2'/></g>\n<g><rect class='house2' x='126' y='192' width='40' height='48'/><path class='roof' d='M122 193 L146 174 L170 193 Z'/><rect class='glow' x='134' y='201' width='10' height='13'/><rect class='glow' x='150' y='201' width='10' height='13'/></g>\n</svg>",
+ "heroAlt": "Illustration: a burning ship beside a pier crowded with onlookers, smoke rising over the harbour, people watching from lit windows in the houses on the hill.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "1,946",
+     "l": "people killed (revised count, 2004)"
+    },
+    {
+     "v": "9,000",
+     "l": "injured"
+    },
+    {
+     "v": "25,000",
+     "l": "left homeless or without proper shelter"
+    },
+    {
+     "v": "2.9 kt",
+     "l": "estimated blast, in kilotons of TNT"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A harbour at war",
+   "paras": [
+    "In 1917 Halifax was an ocean away from the fighting in Europe, yet the First World War ran straight through it. Its deep, ice-free harbour was the place where merchant convoys assembled before crossing the Atlantic. Tens of thousands of soldiers passed through on their way to the front or on their way home, and the Royal Canadian Navy had its main base there. After decades of hard times, the war had made the city busy and prosperous.",
+    "The harbour is shaped like an hourglass. A wide outer harbour squeezes into a strait called **the Narrows**, then opens into **Bedford Basin**, where ships gathered to form convoys. The Mi'kmaq, whose land this is, call the harbour *K'jipuktuk*, \"great harbour,\" and the strait *Kepe'kek*, \"at the Narrows.\" On the Halifax side of the Narrows sat **Richmond**, a working-class neighbourhood of docks, rail yards and a sugar refinery. Across the water on the Dartmouth shore was the Mi'kmaw village of **Turtle Grove**."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-09/richmond-1900.jpg",
+   "caption": "Richmond around 1900, looking north from a grain elevator toward the Acadia Sugar Refinery. This is the neighbourhood the explosion would flatten.",
+   "credit": "Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Halifax,_Nova_Scotia,_looking_north_from_a_grain_elevator_towards_Acadia_Sugar_Refinery,_ca._1900.jpg"
+  },
+  {
+   "type": "figure",
+   "h": "Map: the Narrows on December 6, 1917",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M0 0 H300 C300 40 290 80 262 100 C248 108 238 112 226 118 C190 132 140 150 100 140 C50 128 0 112 0 80 Z'/>\n<path class='mwater' d='M226 116 C232 160 242 205 253 256 L284 256 C272 205 264 150 260 102 Z'/>\n<path class='mwater coast' d='M253 254 C245 300 222 350 200 440 L360 440 L360 300 C330 292 302 272 284 254 Z'/>\n<path class='mwater coast' d='M40 440 C45 390 60 340 84 300 C89 294 97 295 95 303 C81 340 69 390 67 440 Z'/>\n<path class='coast' fill='none' d='M226 118 C232 160 242 205 253 256 M260 102 C264 150 272 205 284 256'/>\n<circle class='zone' cx='240' cy='215' r='41'/>\n<path class='route' d='M240 215 Q160 196 72 286'/>\n<path class='route2' d='M258 205 Q250 207 243 213'/>\n<text class='lbl-w' x='110' y='58'>Bedford Basin</text>\n<text class='lbl-w' x='300' y='392' text-anchor='middle'>Halifax Harbour</text>\n<text class='lbl-w' transform='rotate(-78 60 380)' x='60' y='380' text-anchor='middle'>Northwest Arm</text>\n<text class='lbl-w' transform='rotate(79 252 160)' x='252' y='160' text-anchor='middle'>The Narrows</text>\n<text class='lbl-p' x='140' y='318' text-anchor='middle'>HALIFAX</text>\n<text class='lbl-p' x='318' y='122' text-anchor='middle'>DARTMOUTH</text>\n<text class='lbl' x='196' y='276' text-anchor='middle'>Richmond (levelled)</text>\n<g class='compass'><path d='M336 22 L342 40 L336 36 L330 40 Z'/><text class='lbl' x='336' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='14' y='246' width='46' height='3'/><text class='lbl' x='14' y='240'>1 km (approx.)</text>\n<g class='pin'><circle cx='258' cy='205' r='8'/><text x='258' y='208.5' text-anchor='middle'>1</text></g>\n<g class='pin pin-acc'><circle cx='240' cy='215' r='8'/><text x='240' y='218.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='224' cy='194' r='8'/><text x='224' y='197.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='274' cy='166' r='8'/><text x='274' y='169.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='184' cy='140' r='8'/><text x='184' y='143.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='277' cy='228' r='8'/><text x='277' y='231.5' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='70' cy='288' r='8'/><text x='70' y='291.5' text-anchor='middle'>7</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The shaded circle shows about 2.5 km², the area of Richmond that was flattened.",
+   "legend": [
+    "Imo and Mont-Blanc collide, about 8:45 a.m.",
+    "Pier 6: the burning Mont-Blanc drifts here and explodes at 9:04:35",
+    "Richmond railway station, where Vince Coleman sent his warning",
+    "Turtle Grove, the Mi'kmaw village hit by the blast and the tsunami",
+    "Africville, a Black community on Bedford Basin",
+    "Where Imo was thrown ashore on the Dartmouth side",
+    "Part of Mont-Blanc's anchor lands across the Northwest Arm, nearly 4 km away"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Two ships, one lane",
+   "paras": [
+    "**Mont-Blanc** was a French cargo ship that had come up from New York. Her holds were packed with explosives for the war in France, and more barrels of benzol fuel were lashed on deck. Ships carrying munitions usually flew a red flag. Mont-Blanc didn't, and only a handful of people in the port knew what she carried. Her harbour pilot, Francis Mackey, asked about special protection for the trip through the harbour. None was arranged, and the port had no special rules for munitions ships.",
+    "**Imo** was a Norwegian ship carrying supplies for the Belgian Relief Commission. On the morning of December 6 she was heading out to sea through the Narrows just as Mont-Blanc was coming in. Mackey was keeping to the Dartmouth side when he saw Imo coming straight at him, in what he believed was his lane. The two ships traded whistle signals that each misread, and both tried to swerve. At about 8:45 a.m., Imo struck Mont-Blanc's starboard bow."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "What Mont-Blanc was carrying",
+   "unit": "tons",
+   "items": [
+    {
+     "label": "Picric acid (wet and dry)",
+     "value": 2300
+    },
+    {
+     "label": "TNT",
+     "value": 200
+    },
+    {
+     "label": "Benzol fuel (on deck)",
+     "value": 35
+    },
+    {
+     "label": "Guncotton",
+     "value": 10
+    }
+   ],
+   "note": "Figures from the Maritime Museum of the Atlantic. Other sources differ slightly. Picric acid was a high explosive used to fill artillery shells."
+  },
+  {
+   "type": "text",
+   "h": "Twenty minutes",
+   "paras": [
+    "The collision itself wasn't hard. It did damage the benzol barrels on deck, though, and sparks from the impact lit the leaking vapour. The fire grew faster than anyone could fight it. Mont-Blanc's crew knew exactly what was under their feet, so they took to the lifeboats and rowed for the Dartmouth shore. Their attempts to warn people in the harbour didn't get through.",
+    "With nobody aboard, the burning ship drifted across the Narrows and came to rest against **Pier 6** in Richmond. To the people on shore it looked like a ship fire, and a spectacular one. A crowd gathered on the waterfront to watch, and all over the north end people went to their windows."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You live in Richmond",
+   "prompt": "It's just before nine on a cold Thursday morning. From your kitchen you can see thick black smoke and flames over a ship at Pier 6. Nobody has told you what's on board. What do you do?",
+   "options": [
+    {
+     "label": "Go to the front window for a better look",
+     "result": "That's what thousands of people did. You'd have had a clear view of the fire."
+    },
+    {
+     "label": "Walk down to the waterfront to watch",
+     "result": "A large crowd did exactly this. It was the closest place in the city to the ship."
+    },
+    {
+     "label": "Ignore it and keep getting ready for work",
+     "result": "Few people managed that. A burning ship was the most exciting thing happening in the city that morning."
+    }
+   ],
+   "reveal": "Nobody on shore knew the ship was a floating bomb, so watching was the natural reaction. When the cargo went off, windows across the city burst inward. In the following days, 12 eye doctors treated 592 people with eye injuries and removed 249 eyes. Sixteen people lost both. It remains the largest mass blinding in Canadian history, and it was a big reason the **Canadian National Institute for the Blind** was founded in 1918."
+  },
+  {
+   "type": "text",
+   "h": "9:04:35 a.m.",
+   "paras": [
+    "At 9:04:35 the cargo detonated. It was the biggest explosion humans had ever caused, a record that stood until the atomic bombings of 1945. The ship came apart in a fraction of a second, and part of her anchor was thrown across the Northwest Arm, nearly 4 km away. The blast pushed a tsunami over both shores of the harbour.",
+    "More than 2.5 km² of Richmond was levelled. Over 1,500 buildings were destroyed and 12,000 more damaged. About 1,600 people died instantly and around 400 more died later; the official count, revised in 2004, is 1,946. Another 9,000 were injured. The next day a blizzard buried the wrecked city.",
+    "Turtle Grove, less than 2 km from the blast, took its full force and then the wave. It was never rebuilt, and its survivors were moved to other reserves. Africville, sheltered by higher ground, was still badly damaged, but the city never surveyed it for losses or included it in compensation."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-09/blast-cloud.jpg",
+   "caption": "The cloud rising over the harbour moments after the blast. It is one of very few photographs of the explosion itself.",
+   "credit": "Library and Archives Canada, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Halifax_Explosion_blast_cloud_restored.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-09/waterfront-panorama.jpg",
+   "wide": true,
+   "caption": "Panorama of the wrecked Halifax waterfront, 1917.",
+   "credit": "W.G. MacLaughlan, Library and Archives Canada, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_damage_to_Halifax_waterfront_after_Halifax_Explosion,_1917.jpg"
+  },
+  {
+   "type": "video",
+   "src": "lessons/media/2026-12-09/richmond-1917.mp4",
+   "poster": "lessons/media/2026-12-09/richmond-1917-poster.jpg",
+   "caption": "Real film shot after the explosion by photographer W.G. MacLaughlan: the levelled Richmond area, then damaged buildings with their windows blown out. This is a 45-second excerpt with no sound.",
+   "credit": "W.G. MacLaughlan, Nova Scotia Archives, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Halifax_Explosion,_W.G._MacLaughlan,_1917-1920,_Scene_01.webm"
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-09/damaged-houses.jpg",
+   "caption": "Houses torn open by the blast.",
+   "credit": "Bain News Service, Library of Congress, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Halifax_Explosion_Aftermath_LOC_1_-_retouched.jpg"
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: how big is 2.9 kilotons?",
+   "intro": "Historians estimate the blast at about 2.9 kilotons of TNT. One kiloton of TNT is defined as 4.184 × 10¹² joules. Converting to units you use in ECE:",
+   "lines": [
+    "E = 2.9 kt × 4.184 × 10¹² J/kt ≈ 1.21 × 10¹³ J ≈ 12 TJ",
+    "1 kWh = 3.6 × 10⁶ J, so E ≈ 1.21 × 10¹³ ÷ 3.6 × 10⁶ ≈ 3.4 × 10⁶ kWh = 3.4 GWh",
+    "A 1 GW power plant at full output makes 1 GWh per hour, so t ≈ 3.4 GWh ÷ 1 GW ≈ 3.4 hours"
+   ],
+   "note": "Assumptions: the 2.9 kt estimate is approximate, and the power plant comparison ignores losses. The point is the rate. A power plant takes hours to release that much energy, and Mont-Blanc released it in a fraction of a second."
+  },
+  {
+   "type": "decision",
+   "h": "You're Vince Coleman",
+   "prompt": "You're a train dispatcher at the Richmond railway station, near the water. A sailor bursts in: the burning ship is full of explosives and about to blow. Your boss is heading out the door. Passenger train No. 10 from Saint John, with about 300 people aboard, is due at 8:55. What do you do?",
+   "options": [
+    {
+     "label": "Run with your boss and get as far away as possible",
+     "result": "Coleman started to do exactly this. It's what almost anyone would do."
+    },
+    {
+     "label": "Go back to the telegraph and warn the train",
+     "result": "This is what Coleman chose, knowing he probably wouldn't get out in time."
+    }
+   ],
+   "reveal": "Coleman started to leave with his boss, chief clerk William Lovett, then turned back. He sat at his telegraph key and tapped out a warning to stations up the line. Newspapers printed slightly different versions; one reads: *\"Hold up the train. Ammunition ship afire in harbor making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys.\"* Coleman and Lovett were both killed. Coleman was 45 and left a wife and four children, all of whom survived."
+  },
+  {
+   "type": "myth",
+   "claim": "Coleman's message stopped train No. 10 and saved hundreds of lives.",
+   "verdict": "Probably not, but the message still mattered",
+   "text": "This is how the 1991 Heritage Minute tells it, but historians doubt it. The Canadian Encyclopedia says No. 10 survived because it was running late and never reached the north end. A conductor's account of his train being \"held fifteen minutes,\" often quoted as proof, was about a different train, No. 9. What nobody disputes is that his warning was heard at every station between Halifax and Truro and was among the first news of the disaster to reach the outside world."
+  },
+  {
+   "type": "text",
+   "h": "Help from Boston",
+   "paras": [
+    "The news reached Boston by telegraph within hours. Massachusetts governor Samuel McCall put Abraham \"Cap\" Ratshesky, a banker and the son of Jewish immigrants, in charge of a relief mission. At ten o'clock that night a train left Boston carrying surgeons, nurses, food and medical supplies. Its staff took over from Halifax doctors and nurses who had been working nonstop since the explosion, and they set up temporary hospitals. Donations came from all over the world, more than $20 million in total, managed by the Halifax Relief Commission until 1976.",
+    "In 1918 Halifax sent Boston a Christmas tree to say thank you. Nova Scotia revived the gift in 1971 and has sent one every year since. If you're on Boston Common in December, the big tree there came from Nova Scotia."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-09/halifax-herald.jpg",
+   "caption": "The Halifax Herald's front page the day after the explosion. The paper's own windows had been blown out, so a small staff boarded them up and kept printing.",
+   "credit": "The Halifax Herald, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Halifax_herald_explosion_front_page.jpg"
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Dec 5, 1917",
+     "title": "Mont-Blanc arrives",
+     "text": "The French ship arrives from New York late in the day and has to wait outside until the anti-submarine nets across the harbour are opened. Her pilot asks for special protection. None is provided."
+    },
+    {
+     "when": "Dec 6, morning",
+     "title": "Two ships in the Narrows",
+     "text": "Outbound Imo and inbound Mont-Blanc meet in the strait. Confused whistle signals follow."
+    },
+    {
+     "when": "About 8:45 a.m.",
+     "title": "Collision",
+     "text": "Imo strikes Mont-Blanc's starboard bow. Benzol on deck catches fire."
+    },
+    {
+     "when": "8:45 to 9:04",
+     "title": "The ship burns",
+     "text": "The crew rows for Dartmouth. Mont-Blanc drifts to Pier 6. Crowds gather to watch."
+    },
+    {
+     "when": "Just before 9:04",
+     "title": "Coleman's warning",
+     "text": "Vince Coleman returns to his telegraph key and warns the stations up the line."
+    },
+    {
+     "when": "9:04:35 a.m.",
+     "title": "Explosion",
+     "text": "The largest human-made explosion before 1945. A tsunami follows."
+    },
+    {
+     "when": "10 p.m., Dec 6",
+     "title": "Boston responds",
+     "text": "A relief train full of doctors, nurses and supplies leaves Boston for Halifax."
+    },
+    {
+     "when": "Dec 7",
+     "title": "Blizzard",
+     "text": "A winter storm hits the homeless and injured city."
+    },
+    {
+     "when": "Feb 4, 1918",
+     "title": "First verdict",
+     "text": "Judge Arthur Drysdale's inquiry blames Mont-Blanc alone."
+    },
+    {
+     "when": "1918",
+     "title": "Thanks and recovery",
+     "text": "The CNIB is founded. Halifax sends Boston its first thank-you Christmas tree."
+    },
+    {
+     "when": "1919",
+     "title": "Verdict reversed",
+     "text": "The Supreme Court of Canada rules both ships equally at fault. The Privy Council in Britain upholds it."
+    },
+    {
+     "when": "1920",
+     "title": "Disaster science begins",
+     "text": "Samuel Henry Prince publishes Catastrophe and Social Change."
+    },
+    {
+     "when": "1971 to today",
+     "title": "The tree tradition",
+     "text": "Nova Scotia sends Boston a Christmas tree every year."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Who was to blame?",
+   "paras": [
+    "In February 1918 a judicial inquiry led by Judge Arthur Drysdale put all the blame on Mont-Blanc. The case went higher. In 1919 the Supreme Court of Canada ruled that both ships were equally at fault, and the Judicial Committee of the Privy Council in London, then Canada's final court of appeal, agreed. Nobody was ever successfully prosecuted."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-09/imo-aground.jpg",
+   "caption": "Imo, thrown aground on the Dartmouth shore by the blast.",
+   "credit": "Nova Scotia Archives, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Halifax_explosion_-_Imo.jpg"
+  },
+  {
+   "type": "text",
+   "h": "What it left behind",
+   "paras": [
+    "Richmond was rebuilt. Part of it became the **Hydrostone**, a planned neighbourhood that was Canada's first public housing project.",
+    "The disaster also started a field of study. A Columbia University graduate student, **Samuel Henry Prince**, made the Halifax explosion the subject of his PhD. His 1920 book, *Catastrophe and Social Change*, looked at how a community breaks down and reorganizes after a catastrophe. Disaster researchers consider it the first systematic social-science study of a disaster. Relief wasn't shared equally, though. The money that rebuilt Richmond didn't reach the Mi'kmaq of Turtle Grove or the residents of Africville."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Film",
+     "title": "Original 1917 footage of the devastation and rebuilding",
+     "source": "Nova Scotia Archives",
+     "url": "https://archives.novascotia.ca/nsfilm/films/?ID=1"
+    },
+    {
+     "kind": "Video",
+     "title": "Heritage Minute: Halifax Explosion (1991)",
+     "source": "Historica Canada",
+     "url": "https://www.historicacanada.ca/productions/minutes/halifax-explosion",
+     "note": "A one-minute drama. It tells the train story as the legend has it."
+    },
+    {
+     "kind": "Photos",
+     "title": "Still Standing: 123 photographs of damaged buildings",
+     "source": "Nova Scotia Archives",
+     "url": "https://archives.novascotia.ca/explosion/stillstanding/"
+    },
+    {
+     "kind": "Photo",
+     "title": "Postcard of Imo after the explosion",
+     "source": "Nova Scotia Archives",
+     "url": "https://archives.novascotia.ca/photocollection/archives/?ID=6235"
+    },
+    {
+     "kind": "Objects",
+     "title": "Coleman's telegraph key and blast-damaged pocket watch",
+     "source": "Maritime Museum of the Atlantic",
+     "url": "https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion"
+    },
+    {
+     "kind": "Interactive",
+     "title": "Halifax Explosion stories",
+     "source": "CBC News",
+     "url": "https://newsinteractives.cbc.ca/halifaxexplosion/stories.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where was Mont-Blanc's cargo of explosives headed?",
+   "options": [
+    "Britain",
+    "France",
+    "Belgium",
+    "Russia"
+   ],
+   "a": 1,
+   "why": "Mont-Blanc was a French ship carrying munitions from New York for the French war effort. Imo was the ship tied to Belgium, carrying relief supplies."
+  },
+  {
+   "q": "Why were there so many eye injuries?",
+   "options": [
+    "Chemical fumes from the cargo",
+    "People were watching the fire through their windows when the glass shattered",
+    "Smoke from the burning city",
+    "Snow blindness during the next day's blizzard"
+   ],
+   "a": 1,
+   "why": "Crowds watched the burning ship from windows and the waterfront. The blast blew window glass inward, and 592 people were treated for eye injuries."
+  },
+  {
+   "q": "According to The Canadian Encyclopedia, why did train No. 10 escape the blast?",
+   "options": [
+    "Coleman's message stopped it in time",
+    "It had been cancelled because of the war",
+    "It was running late and never reached the north end",
+    "It was carrying no passengers that day"
+   ],
+   "a": 2,
+   "why": "The legend credits Coleman, but the encyclopedia says the train was late. His message was still among the first alerts the outside world received."
+  },
+  {
+   "q": "In 1919, who did the Supreme Court of Canada say was at fault?",
+   "options": [
+    "Mont-Blanc only",
+    "Imo only",
+    "The harbour authorities only",
+    "Both ships equally"
+   ],
+   "a": 3,
+   "why": "The 1918 inquiry blamed Mont-Blanc alone. The Supreme Court reversed that in 1919, and the Privy Council upheld its ruling."
+  },
+  {
+   "q": "What does Nova Scotia send Boston every year, and why?",
+   "options": [
+    "A lobster dinner, for the 1917 relief effort",
+    "A Christmas tree, as thanks for Boston's help after the explosion",
+    "A ship's bell, to remember Mont-Blanc",
+    "Maple syrup, for the 1918 flu response"
+   ],
+   "a": 1,
+   "why": "Halifax sent the first tree in 1918. Nova Scotia revived the gift in 1971, and the tree stands on Boston Common every December."
+  },
+  {
+   "q": "Why is Samuel Henry Prince remembered?",
+   "options": [
+    "He piloted Imo",
+    "He organized the Boston relief train",
+    "He wrote the first systematic social-science study of a disaster",
+    "He designed the Hydrostone neighbourhood"
+   ],
+   "a": 2,
+   "why": "His 1920 Columbia PhD study, Catastrophe and Social Change, is seen as the starting point of disaster research."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Halifax Explosion",
+   "publisher": "The Canadian Encyclopedia",
+   "url": "https://thecanadianencyclopedia.ca/en/article/halifax-explosion"
+  },
+  {
+   "title": "Halifax Explosion and the CNIB",
+   "publisher": "The Canadian Encyclopedia",
+   "url": "https://www.thecanadianencyclopedia.ca/en/article/the-halifax-explosion-and-the-cnib"
+  },
+  {
+   "title": "Halifax Explosion info sheet",
+   "publisher": "Maritime Museum of the Atlantic",
+   "url": "https://maritimemuseum.novascotia.ca/what-see-do/halifax-explosion/halifax-explosion-infosheet"
+  },
+  {
+   "title": "Vincent Coleman and the Halifax Explosion",
+   "publisher": "Maritime Museum of the Atlantic",
+   "url": "https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion"
+  },
+  {
+   "title": "Explosion in the Narrows: the 1917 Halifax Harbour Explosion",
+   "publisher": "Maritime Museum of the Atlantic",
+   "url": "https://maritimemuseum.novascotia.ca/stories/explosion-narrows-1917-halifax-harbour-explosion"
+  },
+  {
+   "title": "Halifax Explosion (backgrounder, 2017)",
+   "publisher": "Parks Canada",
+   "url": "https://www.canada.ca/en/parks-canada/news/2017/12/halifax_explosion.html"
+  },
+  {
+   "title": "The Halifax disaster (1917): eye injuries and their care",
+   "publisher": "McAlister et al., British Journal of Ophthalmology, 2007",
+   "url": "https://bjo.bmj.com/content/91/6/832.abstract"
+  },
+  {
+   "title": "Havoc in Halifax",
+   "publisher": "Naval History magazine, U.S. Naval Institute, Feb 2024",
+   "url": "https://usni.org/magazines/naval-history-magazine/2024/february/havoc-halifax"
+  },
+  {
+   "title": "The Halifax Explosion",
+   "publisher": "Vimy Foundation",
+   "url": "https://vimyfoundation.ca/battles/the-halifax-explosion"
+  },
+  {
+   "title": "Turtle Grove and the Halifax Explosion",
+   "publisher": "Halifax Public Libraries",
+   "url": "https://www.halifaxpubliclibraries.ca/blogs/post/turtle-grove-and-the-halifax-explosion-a-brief-and-not-at-all-definitive-history/"
+  },
+  {
+   "title": "Africville",
+   "publisher": "The Canadian Encyclopedia",
+   "url": "https://www.thecanadianencyclopedia.ca/en/article/africville"
+  },
+  {
+   "title": "True Holiday Spirit: The Boston Common Tree and the Sisterhood of Two Cities",
+   "publisher": "Massachusetts Historical Society, 2022",
+   "url": "https://masshist.org/beehiveblog/2022/12/true-holiday-spirit-the-boston-common-tree-and-the-sisterhood-of-two-cities"
+  },
+  {
+   "title": "Tree for Boston: About the Tradition",
+   "publisher": "Province of Nova Scotia",
+   "url": "https://novascotia.ca/treeforboston/history.asp"
+  },
+  {
+   "title": "Cap Ratshesky, the man who helped save Halifax",
+   "publisher": "USS Constitution Museum, 2025",
+   "url": "https://ussconstitutionmuseum.org/2025/12/04/cap-ratshesky-the-man-who-helped-save-halifax-and-old-ironsides/"
+  },
+  {
+   "title": "The Place of the 1917 Explosion in Halifax Harbor in the History of Disaster Research: The Work of Samuel H. Prince",
+   "publisher": "Disaster Research Center, University of Delaware",
+   "url": "https://udspace.udel.edu/items/133d72cf-d2f3-4fc9-ab07-57d346739733"
+  },
+  {
+   "title": "Catastrophe and Social Change (1920), full text",
+   "publisher": "Samuel Henry Prince, via Project Gutenberg",
+   "url": "https://gutenberg.org/ebooks/37580"
+  },
+  {
+   "title": "Halifax Explosion (used for the 2.9 kt energy estimate)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Halifax_Explosion"
+  },
+  {
+   "title": "Halifax Explosion photographs and film (category)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Halifax_Explosion"
+  }
+ ]
+}

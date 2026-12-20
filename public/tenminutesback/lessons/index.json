@@ -1,0 +1,205 @@
+{
+ "title": "Ten Minutes Back",
+ "lessons": [
+  {
+   "id": "2026-12-19",
+   "date": "2026-12-19",
+   "title": "The Envoy Who Became King",
+   "dek": "In 1622 a woman from the inland kingdom of Ndongo walked into Portuguese Luanda to talk peace. She spent the next four decades outmaneuvering an empire, and she died in her own capital on December 17, 1663.",
+   "year": 1622,
+   "yearLabel": "1622 to 1663",
+   "region": "Africa",
+   "place": "Ndongo and Matamba (present-day Angola)",
+   "themes": [
+    "Influential people",
+    "Turning points"
+   ],
+   "minutes": 11,
+   "accent": "#8a3b12",
+   "file": "lessons/2026-12-19.json"
+  },
+  {
+   "id": "2026-12-18",
+   "date": "2026-12-18",
+   "title": "Five Days Under the Lid",
+   "dek": "On December 5, 1952, cold, still air pressed London's coal smoke down into the streets and held it there. By the time a wind cleared it four days later, thousands of people were dying, and the government would take three and a half years to pass a law.",
+   "year": 1952,
+   "yearLabel": "1952",
+   "region": "Europe",
+   "place": "London, England",
+   "themes": [
+    "Disasters",
+    "Science & engineering",
+    "Turning points",
+    "Influential people"
+   ],
+   "minutes": 11,
+   "accent": "#6e5d14",
+   "file": "lessons/2026-12-18.json"
+  },
+  {
+   "id": "2026-12-17",
+   "date": "2026-12-17",
+   "title": "The Liberator's Borrowed Shirt",
+   "dek": "On December 17, 1830, the man who had helped free six future countries from Spain died in a stranger's house. He was 47, he was on his way out of the country, and the shirt they buried him in belonged to someone else.",
+   "year": 1830,
+   "yearLabel": "1830",
+   "region": "Central and South America and the Caribbean",
+   "place": "Santa Marta, Colombia",
+   "themes": [
+    "Influential people",
+    "Turning points",
+    "Science & engineering"
+   ],
+   "minutes": 11,
+   "accent": "#8a6110",
+   "file": "lessons/2026-12-17.json"
+  },
+  {
+   "id": "2026-12-16",
+   "date": "2026-12-16",
+   "title": "Fifteen Days in Delhi",
+   "dek": "On December 17, 1398, an army from Samarkand beat the elephants of the Sultan of Delhi. The city bought a promise of safety the next day. Eight days later the promise broke.",
+   "year": 1398,
+   "yearLabel": "1398 to 1399",
+   "region": "South and Southeast Asia",
+   "place": "Delhi, India",
+   "themes": [
+    "Turning points",
+    "Disasters",
+    "Influential people",
+    "Science & engineering"
+   ],
+   "minutes": 11,
+   "accent": "#9c3a1c",
+   "file": "lessons/2026-12-16.json"
+  },
+  {
+   "id": "2026-12-15",
+   "date": "2026-12-15",
+   "title": "Two Trumpets in Golden Bay",
+   "dek": "On the night of December 18, 1642, two Dutch ships and two Māori canoes blew trumpets at each other across dark water. Neither side understood the other, and before the next day was over four sailors were dead.",
+   "year": 1642,
+   "yearLabel": "1642",
+   "region": "Oceania and the Pacific",
+   "place": "Golden Bay (Mohua), New Zealand",
+   "themes": [
+    "Turning points",
+    "Influential people",
+    "Science & engineering"
+   ],
+   "minutes": 11,
+   "accent": "#27805c",
+   "file": "lessons/2026-12-15.json"
+  },
+  {
+   "id": "2026-12-14",
+   "date": "2026-12-14",
+   "title": "Three Watts From Venus",
+   "dek": "On December 14, 1962, a 203-kilogram American spacecraft with no camera and a 3-watt radio flew past Venus. In 42 minutes it showed that Earth's twin was a furnace.",
+   "year": 1962,
+   "yearLabel": "1962",
+   "region": "North America",
+   "place": "Pasadena and Goldstone, California, and the space near Venus",
+   "themes": [
+    "Science & engineering",
+    "Turning points",
+    "Influential people"
+   ],
+   "minutes": 11,
+   "accent": "#b5531d",
+   "file": "lessons/2026-12-14.json"
+  },
+  {
+   "id": "2026-12-13",
+   "date": "2026-12-13",
+   "title": "Seventeen Dogs to the South Pole",
+   "dek": "On December 14, 1911, five Norwegians on skis stopped on a blank white plain and planted a flag at the bottom of the world. They got there with skills learned from the Inuit, a ruthless plan for their dogs, and a secret they kept from almost everyone.",
+   "year": 1911,
+   "yearLabel": "1911 to 1912",
+   "region": "Polar and seafaring",
+   "place": "South Pole and the Ross Ice Shelf, Antarctica",
+   "themes": [
+    "Influential people",
+    "Science & engineering",
+    "Turning points"
+   ],
+   "minutes": 11,
+   "accent": "#8c2232",
+   "file": "lessons/2026-12-13.json"
+  },
+  {
+   "id": "2026-12-12",
+   "date": "2026-12-12",
+   "title": "The Battle That Broke Two Empires",
+   "dek": "On December 12, 627, a Roman emperor fighting deep inside Persia broke the last army between him and the Persian king. Within three months the king was dead, and within fifteen years both empires had lost to someone else.",
+   "year": 627,
+   "yearLabel": "627 to 628",
+   "region": "Middle East and West Asia",
+   "place": "Nineveh, near Mosul, Iraq",
+   "themes": [
+    "Turning points",
+    "Influential people",
+    "Science & engineering"
+   ],
+   "minutes": 11,
+   "accent": "#6a2c70",
+   "file": "lessons/2026-12-12.json"
+  },
+  {
+   "id": "2026-12-11",
+   "date": "2026-12-11",
+   "title": "The Year Fuji Blew Its Side Out",
+   "dek": "In December 1707, seven weeks after one of Japan's biggest earthquakes, Mount Fuji tore open on its flank. Ash fell like snow on Edo, and the farmland below the mountain took generations to recover.",
+   "year": 1707,
+   "yearLabel": "1707 to 1708",
+   "region": "East Asia",
+   "place": "Mount Fuji and Edo (Tokyo), Japan",
+   "themes": [
+    "Disasters",
+    "Science & engineering",
+    "Influential people"
+   ],
+   "minutes": 11,
+   "accent": "#a8361d",
+   "file": "lessons/2026-12-11.json"
+  },
+  {
+   "id": "2026-12-10",
+   "date": "2026-12-10",
+   "title": "The Last Case of Smallpox",
+   "dek": "In October 1977 a hospital cook in Merca, Somalia, rode for a few minutes with two sick patients. He became the last person on Earth to catch smallpox in the wild, and on December 9, 1979, scientists signed the paper that said so.",
+   "year": 1977,
+   "yearLabel": "1977 to 1979",
+   "region": "Africa",
+   "place": "Merca, Somalia",
+   "themes": [
+    "Science & engineering",
+    "Influential people",
+    "Turning points"
+   ],
+   "minutes": 12,
+   "accent": "#1f5f99",
+   "file": "lessons/2026-12-10.json"
+  },
+  {
+   "id": "2026-12-09",
+   "date": "2026-12-09",
+   "title": "The Halifax Explosion",
+   "dek": "On a December morning in 1917, two ships bumped in a narrow strait. Twenty minutes later, the north end of a Canadian city was gone.",
+   "year": 1917,
+   "yearLabel": "1917",
+   "region": "North America",
+   "place": "Halifax, Nova Scotia, Canada",
+   "themes": [
+    "Disasters",
+    "Influential people",
+    "Turning points",
+    "Science & engineering"
+   ],
+   "minutes": 10,
+   "accent": "#d8452b",
+   "file": "lessons/2026-12-09.json"
+  }
+ ]
+}

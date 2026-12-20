@@ -1,0 +1,512 @@
+{
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "title": "Three Watts From Venus",
+ "dek": "On December 14, 1962, a 203-kilogram American spacecraft with no camera and a 3-watt radio flew past Venus. In 42 minutes it showed that Earth's twin was a furnace.",
+ "yearLabel": "1962",
+ "year": 1962,
+ "region": "North America",
+ "place": "Pasadena and Goldstone, California, and the space near Venus",
+ "themes": [
+  "Science & engineering",
+  "Turning points",
+  "Influential people"
+ ],
+ "minutes": 11,
+ "accent": "#b5531d",
+ "accent2": "#2b4f7a",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='mv-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='186' fill='url(#mv-sky)'/>\n<g class='glow' opacity='.55'><circle cx='40' cy='22' r='1.1'/><circle cx='92' cy='48' r='.9'/><circle cx='210' cy='16' r='1'/><circle cx='360' cy='30' r='1.2'/><circle cx='248' cy='62' r='.8'/><circle cx='120' cy='12' r='.8'/><circle cx='380' cy='70' r='.9'/></g>\n<circle class='glow' opacity='.22' cx='292' cy='30' r='11'/>\n<circle class='glow' opacity='.45' cx='292' cy='30' r='6'/>\n<circle class='glow' cx='292' cy='30' r='3.4'/>\n<polygon class='glow' opacity='.22' points='180,92 186,99 291,31'/>\n<path class='far' d='M0 160 L30 146 L58 152 L96 134 L130 148 L170 140 L214 150 L250 128 L282 142 L318 136 L352 150 L400 140 V186 H0 Z'/>\n<path class='fg' d='M0 178 C80 172 200 176 400 170 V240 H0 Z'/>\n<polygon class='house2' points='140,124 160,124 172,184 128,184'/>\n<rect class='ink' x='120' y='182' width='60' height='6'/>\n<polygon class='ink' points='146,112 154,112 160,128 140,128'/>\n<g transform='rotate(55 150 118)'>\n<path class='house' d='M88 118 C112 152 188 152 212 118 Z'/>\n<ellipse class='far' cx='150' cy='118' rx='62' ry='9'/>\n<polygon class='ink' points='96,117 99,117 151,79 149,78'/>\n<polygon class='ink' points='204,117 201,117 151,79 152,78'/>\n<polygon class='ink' points='149,124 151,124 151,80 149,80'/>\n<rect class='ink' x='145' y='72' width='10' height='9' rx='2'/>\n</g>\n<rect class='house' x='256' y='156' width='78' height='26'/>\n<rect class='roof' x='252' y='152' width='86' height='5'/>\n<rect class='glow' x='264' y='163' width='10' height='8'/><rect class='glow' x='282' y='163' width='10' height='8'/><rect class='glow' x='300' y='163' width='10' height='8'/>\n<circle class='ink' cx='287' cy='166' r='1.8'/><rect class='ink' x='285.4' y='167.6' width='3.2' height='3.4' rx='1'/>\n<rect class='house2' x='318' y='162' width='10' height='20'/>\n<rect class='ink' x='330' y='134' width='2' height='20'/><rect class='ink' x='323' y='134' width='16' height='2'/>\n<g class='ink'>\n<rect x='54' y='170' width='4' height='22'/><polygon points='55,172 44,160 46,158 57,170'/><polygon points='57,176 68,164 70,166 59,178'/>\n<circle cx='44' cy='158' r='4'/><circle cx='69' cy='163' r='4'/><circle cx='56' cy='168' r='3.5'/>\n<rect x='372' y='168' width='3.5' height='18'/><polygon points='373,170 364,160 366,158 375,168'/><circle cx='364' cy='158' r='3.5'/><circle cx='376' cy='164' r='3.2'/>\n</g>\n<path class='fg' opacity='.6' d='M0 212 C120 204 260 214 400 206 V240 H0 Z'/>\n</svg>",
+ "heroAlt": "Illustration: a large radio dish in the desert at dusk, tilted toward Venus shining low in the sky, with a small lit control building and Joshua trees nearby.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "34,800 km",
+     "l": "closest distance to Venus, about 21,600 miles"
+    },
+    {
+     "v": "3 W",
+     "l": "radio transmitter power"
+    },
+    {
+     "v": "42 min",
+     "l": "spent scanning the planet"
+    },
+    {
+     "v": "8.3 bit/s",
+     "l": "data rate back to Earth"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A planet nobody could see",
+   "paras": [
+    "In 1962 Venus was the brightest thing in the night sky after the Moon, and almost nothing was known about it. Telescopes showed a blank, yellow-white cloud deck. Nobody knew how long its day was, what its air was made of, or what lay underneath. Radio telescopes on Earth had picked up microwave emission from the planet that hinted at temperatures around 600 °F. Some scientists thought that heat came from the ground. Others thought it came from a layer of electrically charged gas high in the atmosphere, which would leave the surface a mystery. A young astronomer at Berkeley named **Carl Sagan** argued that a thick atmosphere was trapping heat like a greenhouse.",
+    "The only way to settle it was to go and look. That was a frightening engineering problem. No spacecraft had ever sent back data from another planet. The Soviet Union had tried first: **Venera 1** left Earth orbit in February 1961, then went silent about 7.4 million km out and drifted past Venus without saying anything. In the late summer of 1962 three more Soviet Venus probes failed to leave Earth orbit at all."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-14/mariner-2-hangar-ae.jpg",
+   "caption": "Mariner 2 on a test stand in Hangar AE at Cape Canaveral in 1962, surrounded by the racks of checkout equipment the team used to test it before launch.",
+   "credit": "NASA, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Mariner_2_in_Hangar_AE.jpg"
+  },
+  {
+   "type": "text",
+   "h": "A spacecraft built in under a year",
+   "paras": [
+    "NASA gave the job to the **Jet Propulsion Laboratory** (JPL) in Pasadena, California. JPL's first plan was a 1,250-pound spacecraft riding a new, powerful upper stage called Centaur. In the summer of 1961 Centaur fell badly behind schedule, and the only rocket left was the smaller Atlas-Agena. So the team cut the spacecraft's weight by about two thirds and built it on the frame of **Ranger**, JPL's Moon probe. The result weighed about 203 kg (447 pounds) and carried 46 pounds of science instruments.",
+    "There was a hard deadline. Earth and Venus line up for an efficient trip only about once every 19 months, and the 1962 launch window ran from July 18 to September 12. JPL's official history says the project went \"from the drawing board to the launching pad in less than 11 months.\" Several thousand men and women had a part in it.",
+    "Mariner had no camera. It carried a microwave radiometer and an infrared radiometer, both mounted on a small dish that could sweep across the planet, plus a magnetometer, particle and cosmic-ray detectors, a dust detector and a solar plasma spectrometer. Everything it learned had to squeeze through a 3-watt radio at 8 and 1/3 bits per second.",
+    "Many of the trajectory calculations behind early JPL missions were done by a group of women hired as \"computers.\" Most had degrees in mathematics, and they worked out launch windows and flight paths by hand and later on early electronic machines. One of them sat in the control room during Mariner 2's flight, tracking its position. One of their team leaders, **Helen Ling**, had emigrated from China, and she went on to write software for later missions such as Magellan and TOPEX/Poseidon."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Mariner 1 lasts 293 seconds",
+   "paras": [
+    "Two identical spacecraft were built. **Mariner 1** launched before dawn on July 22, 1962. Within minutes the rocket started to veer. A ground antenna lost its lock on the Atlas, a known glitch that usually fixed itself, but the guidance software reacted to the bad data and sent the rocket further off course. About 293 seconds after liftoff, six seconds before the spacecraft would have separated, the range safety officer destroyed it over the Atlantic. The loss cost about $18.5 million in 1962 money."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-14/mariner-1-assembly.jpg",
+   "caption": "Mariner 1 in JPL's Spacecraft Assembly Facility. Two technicians stand behind its round high-gain antenna, with the solar panels spread out above them. Mariner 2 was its identical twin.",
+   "credit": "NASA/JPL, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Mariner_1_in_JPL%27s_Spacecraft_Assembly_Facility.jpg"
+  },
+  {
+   "type": "myth",
+   "claim": "Mariner 1 was destroyed by a single missing hyphen.",
+   "verdict": "Close, but it wasn't a hyphen",
+   "text": "The famous line comes from Arthur C. Clarke, who called it \"the most expensive hyphen in history\" in a 1968 book. NASA says the error was a missing overbar: a guidance equation needed the symbol R with a bar over it, meaning a smoothed, averaged radius value, and the bar was lost when the equations were coded. Without the smoothing, the computer treated noisy data as real course errors. Even then, NASA's own accounts say the antenna failure helped start the trouble, so the software slip was one of two causes."
+  },
+  {
+   "type": "decision",
+   "h": "You're on the Mariner team in July 1962",
+   "prompt": "Mariner 1 is at the bottom of the Atlantic. You have one spare spacecraft and a launch window that closes on September 12. Nobody is fully sure the software fault is understood. What do you recommend?",
+   "options": [
+    {
+     "label": "Fix what you can and launch the spare within weeks",
+     "result": "That gives you one more chance this year, with less time to test than anyone would like."
+    },
+    {
+     "label": "Wait for the next Venus window, about 19 months away",
+     "result": "Safer for the hardware, but the Soviet Union would get at least one more try first, and the team would sit idle."
+    }
+   ],
+   "reveal": "JPL and NASA launched Mariner 2 on August 27, 1962, just 36 days after losing Mariner 1. The guidance equations were corrected, and the second Atlas-Agena worked."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-14/mariner-2-painting.jpg",
+   "caption": "A NASA painting of Mariner 2 in flight. The two solar wings point at the Sun, the round high-gain dish points at Earth, and the radiometer dish sits under the body.",
+   "credit": "NASA, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Mariner_2.jpg"
+  },
+  {
+   "type": "text",
+   "h": "109 days in the dark",
+   "paras": [
+    "The cruise was rough. On September 4 the team commanded a course correction: a roll, a pitch turn and a 27.8-second burn of the small rocket motor. Four days later the spacecraft lost its attitude control for three minutes, possibly after a collision with a tiny object, and then recovered. On October 31 one of the two solar panels suddenly lost output. It came back, then failed for good on November 15. By then Mariner was close enough to the Sun that one panel could run it.",
+    "The Sun was the next problem. As Mariner moved inward, its temperatures climbed well above what the engineers had predicted, by as much as 75 °F on some sensors. By encounter day seven temperature sensors were pinned at the top of their scales. Some of the electronics were rated to fail above 130 °F.",
+    "The whole time, the instruments were working. The plasma spectrometer, run by JPL physicists **Marcia Neugebauer** and **Conway Snyder**, found charged particles streaming away from the Sun in every measurement it recorded. In 1958 the physicist **Eugene Parker** had predicted a constant supersonic \"solar wind,\" and many colleagues thought he was wrong. Mariner 2 showed it was always there, blowing at roughly 320 to 800 km per second."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Diagram: the road to Venus, 1962",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<circle class='mwater' fill-opacity='.35' cx='180.0' cy='205.0' r='140'/>\n<circle class='coast' fill='none' cx='180.0' cy='205.0' r='140'/>\n<circle class='coast' fill='none' cx='180.0' cy='205.0' r='101.2'/>\n<circle class='glow' opacity='.35' cx='180.0' cy='205.0' r='16'/>\n<circle class='glow' cx='180.0' cy='205.0' r='10'/>\n<text class='lbl-p' x='180.0' y='235.0' text-anchor='middle'>SUN</text>\n<path class='route' d='M305.8 266.4 L307.6 258.7 L309.0 251.1 L309.9 243.4 L310.4 235.8 L310.5 228.3 L310.2 220.9 L309.4 213.5 L308.3 206.3 L306.9 199.3 L305.1 192.4 L302.9 185.7 L300.4 179.2 L297.6 172.9 L294.5 166.8 L291.1 161.0 L287.4 155.4 L283.5 150.0 L279.4 144.9 L275.0 140.1 L270.5 135.6 L265.7 131.3 L260.8 127.4 L255.7 123.7 L250.5 120.4 L245.2 117.3 L239.8 114.5 L234.3 112.0 L228.7 109.9 L223.0 108.0 L217.4 106.4 L211.6 105.1 L205.9 104.1 L200.2 103.4 L194.4 102.9 L188.7 102.8 L183.0 102.9 L177.4 103.2 L171.8 103.8 L166.2 104.6 L160.7 105.6'/>\n<path class='route' opacity='.45' d='M160.7 105.6 L155.4 107.1 L150.3 108.8 L145.2 110.8 L140.3 113.0 L135.5 115.5 L130.9 118.2 L126.4 121.1 L122.0 124.2 L117.9 127.6 L113.8 131.1 L110.0 134.8 L106.3 138.7'/>\n<path class='route2' d='M200.7 66.5 L160.7 105.6'/>\n<circle class='acc2' cx='305.8' cy='266.4' r='5'/>\n<circle class='acc2' cx='200.7' cy='66.5' r='6'/>\n<circle class='acc' cx='160.7' cy='105.6' r='5.5'/>\n<text class='lbl-p' x='212.7' y='58.5'>EARTH</text>\n<text class='lbl' x='212.7' y='71.5'>Dec 14</text>\n<text class='lbl-p' x='148.7' y='95.6' text-anchor='end'>VENUS</text>\n<text class='lbl' x='311.8' y='288.4' text-anchor='middle'>Earth, Aug 27</text>\n<text class='lbl-w' x='180.0' y='367' text-anchor='middle'>Earth's orbit</text>\n<text class='lbl-w' x='124' y='281' text-anchor='middle'>Venus's orbit</text>\n<text class='lbl' x='188.7' y='102.1'>58 million km</text>\n<text class='lbl' x='16' y='26'>Seen from above the Sun's north pole</text>\n<text class='lbl' x='16' y='40'>Planet positions are approximate</text>\n<rect class='ink' x='16' y='412' width='70' height='3'/><text class='lbl' x='16' y='405'>0.5 AU, about 75 million km</text>\n<path class='coast' fill='none' d='M230.4 193.8 A51.8 51.8 0 0 0 213.6 164.4'/>\n<polygon class='ink' points='209.6,163.4 216.6,159.4 216.6,168.4'/>\n<text class='lbl' x='236.4' y='202.2'>orbit direction</text>\n<g class='pin'><circle cx='291.8' cy='260.4' r='8'/><text x='291.8' y='263.9' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='323.9' cy='243.4' r='8'/><text x='323.9' y='246.9' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='264.5' cy='116.4' r='8'/><text x='264.5' y='119.9' text-anchor='middle'>4</text></g>\n<g class='pin pin-acc'><circle cx='160.7' cy='121.6' r='8'/><text x='160.7' y='125.1' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='186.7' cy='60.5' r='8'/><text x='186.7' y='64.0' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='92.3' cy='138.7' r='8'/><text x='92.3' y='142.2' text-anchor='middle'>6</text></g>\n</svg>",
+   "caption": "Simplified view of Mariner 2's path, roughly to scale. Earth and Venus positions are approximate. The dotted line shows the gap the radio signal had to cross on encounter day.",
+   "legend": [
+    "Launch from Cape Canaveral, August 27, 1962",
+    "Venus flyby, December 14, at about 34,800 km",
+    "Course correction burn, September 4",
+    "One solar panel starts to fail, October 31",
+    "Earth on December 14, about 58 million km from the spacecraft",
+    "Last signal heard, January 3, 1963, about 86.7 million km from Earth"
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're at Goldstone on December 14",
+   "prompt": "It's before dawn in the Mojave Desert. Mariner's onboard sequencer, the clock that is supposed to switch on the radiometers and start the scan, has been misbehaving. If it doesn't fire, the spacecraft will fly past Venus with its science instruments idle. A command from your transmitter takes over three minutes to get there. What do you do?",
+   "options": [
+    {
+     "label": "Trust the onboard clock and wait",
+     "result": "If it works, great. If it doesn't, nobody will know until Mariner has already gone past."
+    },
+    {
+     "label": "Send an emergency command from Earth to start the sequence",
+     "result": "This is a risk too. The spacecraft has to hear the command and do the right thing with it, far from home."
+    }
+   ],
+   "reveal": "The team didn't trust the sequencer. At 5:35 a.m. Pacific time, the Echo Station at Goldstone sent the encounter command on its 10-kilowatt transmitter. Mariner, about 58 million km away, received it, turned off its engineering data and started scanning."
+  },
+  {
+   "type": "text",
+   "h": "Forty-two minutes at Venus",
+   "paras": [
+    "Late that morning the radiometer dish began nodding across the planet. It made three slow passes: one over the night side, one across the terminator where day meets night, and one over the sunlit side. The scan lasted about 42 minutes. Closest approach came at 11:59:28 a.m. Pacific time (19:59:28 UT). Published figures for the distance range from 34,762 to 34,854 km, about 21,600 miles.",
+    "The data came home a few bits at a time, through tracking stations at Goldstone in California, at Woomera in Australia and near Johannesburg in South Africa. The three sites were spaced around the globe so one of them could always see the spacecraft. They were the start of what became NASA's Deep Space Network.",
+    "The results were blunt. The microwave readings showed that the heat came from the surface, with no big difference between day and night sides, so Venus was hot all over. The first 1963 reports estimated a surface temperature as high as about 800 °F (about 427 °C). The infrared channel found cold cloud tops, around minus 30 °F (minus 34 °C). The magnetometer found no planetary magnetic field and no radiation belts like Earth's. And there was no sign of a charged upper layer producing the heat, so the hot readings meant a hot surface.",
+    "On the same nights, Caltech astronomers were scanning Venus in infrared through the 200-inch telescope at Palomar, using a detector that had been developed for heat-seeking Sidewinder missiles, which gave scientists a second, independent look at the clouds."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-14/mission-board-printout.jpg",
+   "caption": "Two men unroll a long printout of Mariner 2 data in front of JPL's mission board. The board shows the spacecraft's path, the Venus encounter on December 14 and the end of the mission on the night of January 2, 1963, Pacific time, 53.9 million miles from Earth.",
+   "credit": "NASA/JPL, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Mariner_2_venus_data.jpg"
+  },
+  {
+   "type": "bars",
+   "h": "How far away could anyone still hear a spacecraft?",
+   "unit": "million km",
+   "items": [
+    {
+     "label": "Venera 1, contact lost (1961)",
+     "value": 7.4
+    },
+    {
+     "label": "Pioneer 5 record (1960)",
+     "value": 36.2
+    },
+    {
+     "label": "Mariner 2 at Venus (Dec 14, 1962)",
+     "value": 58
+    },
+    {
+     "label": "Mariner 2, last signal (Jan 3, 1963)",
+     "value": 86.7
+    }
+   ],
+   "note": "Converted from the miles given in NASA sources: 4.6, 22.5, 36 and 53.9 million miles. The Venera 1 figure is where contact was lost, not a record."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: hearing 3 watts from 58 million km",
+   "intro": "On encounter day Mariner was about 36 million miles from Earth, talking with a 3-watt transmitter to an 85-foot (25.9 m) dish at Goldstone. How much power actually reached the dish? Start with the simplest model, a transmitter that spreads its power evenly in every direction.",
+   "lines": [
+    "Distance: d = 36 × 10⁶ mi × 1.609 km/mi ≈ 5.79 × 10⁷ km = 5.79 × 10¹⁰ m",
+    "Light travel time: t = d / c = 5.79 × 10¹⁰ m ÷ 3.00 × 10⁸ m/s ≈ 193 s ≈ 3.2 minutes each way",
+    "Power spreads over a sphere: S = P / (4πd²) = 3 W ÷ (4π × (5.79 × 10¹⁰ m)²) = 3 ÷ 4.21 × 10²² ≈ 7.1 × 10⁻²³ W/m²",
+    "Dish area: A = π(D/2)² = π × (12.95 m)² ≈ 527 m²",
+    "Power caught: P_r = S × A ≈ 7.1 × 10⁻²³ × 527 ≈ 3.8 × 10⁻²⁰ W",
+    "In dBm: 10 log₁₀(3.8 × 10⁻²⁰ W ÷ 10⁻³ W) ≈ −164 dBm",
+    "Science data from the 42-minute scan: 8.33 bit/s × 42 × 60 s ≈ 21,000 bits ≈ 2,600 bytes"
+   ],
+   "note": "Assumptions: a perfect dish that catches all the power falling on it, no losses, and an isotropic transmitter. The real link did better because Mariner aimed its high-gain dish at Earth, which concentrated the 3 watts into a narrow beam, and Goldstone used ultra-low-noise maser amplifiers. The bit count assumes the whole 42 minutes went to science; Mariner did switch off its engineering data in encounter mode. Even so, the whole first close look at another planet is smaller than a typical email."
+  },
+  {
+   "type": "text",
+   "h": "Signing off",
+   "paras": [
+    "Mariner kept talking for three more weeks. The station near Johannesburg heard the last 30 minutes of telemetry on the night of January 2, 1963, Pacific time. After that Woomera and Goldstone searched and found nothing. The spacecraft had been sending for 129 days and had set a distance record for radio contact. It is still out there, circling the Sun.",
+    "Project manager **Jack James** summed up what the team had done: \"There will be other missions to Venus, but there will never be another first mission to Venus.\""
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Feb 12, 1961",
+     "title": "Venera 1 leaves Earth",
+     "text": "The Soviet probe heads for Venus but goes silent about 7.4 million km out. It likely passes Venus in May without returning any data."
+    },
+    {
+     "when": "Summer 1961",
+     "title": "Plan B",
+     "text": "Centaur delays force JPL to shrink its Venus craft by about two thirds and build it on the Ranger Moon probe design."
+    },
+    {
+     "when": "Jul 22, 1962",
+     "title": "Mariner 1 lost",
+     "text": "A guidance antenna glitch and a missing overbar in the software send the rocket off course. It is destroyed after about 293 seconds."
+    },
+    {
+     "when": "Aug 27, 1962",
+     "title": "Mariner 2 launches",
+     "text": "The spare spacecraft lifts off from Launch Complex 12 at Cape Canaveral, 36 days after the failure."
+    },
+    {
+     "when": "Sep 4, 1962",
+     "title": "Course correction",
+     "text": "A 27.8-second motor burn changes Mariner's speed by about 69.5 mph and fixes its aim."
+    },
+    {
+     "when": "Sep 8, 1962",
+     "title": "Three lost minutes",
+     "text": "The spacecraft briefly loses attitude control, possibly from a small impact, then recovers on its own."
+    },
+    {
+     "when": "Oct 31, 1962",
+     "title": "Solar panel trouble",
+     "text": "A partial short circuit cuts one panel's output. It fails for good on November 15."
+    },
+    {
+     "when": "Late Nov 1962",
+     "title": "Running hot",
+     "text": "Temperatures climb as Mariner nears the Sun. Some sensors reach the top of their scales."
+    },
+    {
+     "when": "Dec 14, 5:35 a.m.",
+     "title": "Command from the desert",
+     "text": "Goldstone's Echo Station sends the encounter command because the onboard sequencer can't be trusted."
+    },
+    {
+     "when": "Dec 14, late morning",
+     "title": "Three scans",
+     "text": "The radiometers sweep the night side, the terminator and the sunlit side for about 42 minutes."
+    },
+    {
+     "when": "Dec 14, 11:59 a.m.",
+     "title": "Closest approach",
+     "text": "Mariner passes about 34,800 km from Venus at 19:59:28 UT."
+    },
+    {
+     "when": "Jan 3, 1963",
+     "title": "Last signal",
+     "text": "Johannesburg hears the final telemetry at 07:00 UT, about 86.7 million km from Earth."
+    },
+    {
+     "when": "Dec 15, 1970",
+     "title": "Down to the surface",
+     "text": "The Soviet lander Venera 7 sends the first data ever received from the surface of another planet."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "What it changed",
+   "paras": [
+    "Mariner 2 turned Venus from a place of guesses into a place of measurements, and the measurements were grim. Later probes filled in the picture. Today NASA gives the average surface temperature as about 467 °C (872 °F), hot enough to melt lead, under air about 93 times the pressure at Earth's sea level. The 1962 numbers were in the right range even though different reports from the time quote different figures. Some later summaries give 300 to 400 °F, and some give the raw radiometer readings of a little over 200 °C, which were a lower limit. The planet is the clearest example in the solar system of a runaway greenhouse effect, the idea Sagan had argued for.",
+    "The flight also changed how space science was done. The solar wind went from a disputed theory to a measured fact, and NASA later named its Parker Solar Probe, launched in 2018, after the man who had predicted it. The tracking stations in California, Australia and South Africa became a permanent network that still talks to spacecraft across the solar system. JPL's Mariner series went on to Mars and Mercury and ran until Mariner 10 in 1975. In 1970 the Soviet lander Venera 7 finally reached the surface and sent back the first data ever transmitted from the ground of another planet.",
+    "For an engineer, the lesson is in the margins. Mariner 2 survived a failed solar panel, overheating electronics, a glitching clock and a three-minute attitude loss, and it still did its job because people on the ground had a backup plan for almost every failure."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Photos",
+     "title": "Mariner Mission to Venus (1963), JPL's own illustrated account",
+     "source": "Project Gutenberg",
+     "url": "https://gutenberg.org/files/54585/54585-h/54585-h.htm",
+     "note": "Free full text with photos and diagrams from the people who flew it."
+    },
+    {
+     "kind": "Photos",
+     "title": "Mariner 2: Data from Venus",
+     "source": "NASA",
+     "url": "https://www.nasa.gov/image-article/mariner-2-data-from-venus/"
+    },
+    {
+     "kind": "Video",
+     "title": "Timeline feature video excerpt: 1962",
+     "source": "NASA JPL",
+     "url": "https://www.jpl.nasa.gov/videos/timeline-feature-video-excerpt-1962",
+     "note": "JPL staff on the early days of planetary exploration."
+    },
+    {
+     "kind": "Objects",
+     "title": "Mariner 2 spacecraft record and instrument list",
+     "source": "NASA Space Science Data Coordinated Archive",
+     "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-041A"
+    },
+    {
+     "kind": "Photos",
+     "title": "60 years ago: Mariner 2, first to explore Venus",
+     "source": "NASA History",
+     "url": "https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did JPL build Mariner 2 on the Ranger Moon probe design?",
+   "options": [
+    "Ranger had already reached Venus",
+    "Delays to the Centaur stage forced a smaller spacecraft that could fly on an Atlas-Agena",
+    "The Air Force required it",
+    "Ranger had a better camera"
+   ],
+   "a": 1,
+   "why": "The original Mariner A was planned for Centaur. When Centaur slipped in 1961, the team cut the spacecraft's weight by about two thirds to fit the Atlas-Agena, using the Ranger frame."
+  },
+  {
+   "q": "According to NASA, what software error helped doom Mariner 1?",
+   "options": [
+    "A missing hyphen",
+    "A missing overbar on the symbol R",
+    "A divide-by-zero",
+    "A unit mix-up between feet and meters"
+   ],
+   "a": 1,
+   "why": "NASA says the omitted character was an overbar marking a smoothed radius value. Arthur C. Clarke's \"hyphen\" line is a popular simplification."
+  },
+  {
+   "q": "What did Mariner 2's plasma spectrometer show about the solar wind?",
+   "options": [
+    "It only blows during solar flares",
+    "It doesn't exist beyond Earth's orbit",
+    "It is present all the time",
+    "It blows toward the Sun"
+   ],
+   "a": 2,
+   "why": "Marcia Neugebauer and Conway Snyder's instrument found plasma in every measurement, confirming Eugene Parker's 1958 prediction of a constant solar wind."
+  },
+  {
+   "q": "Why did Goldstone send an emergency command on encounter day?",
+   "options": [
+    "The radio had failed",
+    "The onboard sequencer that should start the scan couldn't be trusted",
+    "Mariner was on a collision course with Venus",
+    "The solar panels had both failed"
+   ],
+   "a": 1,
+   "why": "The CC&S sequencer had been misbehaving, so at 5:35 a.m. Pacific time the Echo Station commanded the encounter sequence directly."
+  },
+  {
+   "q": "Which was NOT one of Mariner 2's findings at Venus?",
+   "options": [
+    "A very hot surface",
+    "Cold cloud tops",
+    "No detectable magnetic field",
+    "Photographs of the surface"
+   ],
+   "a": 3,
+   "why": "Mariner 2 had no camera. Everything it learned came from radiometers and other instruments."
+  },
+  {
+   "q": "About how long did a radio signal take to travel between Earth and Mariner 2 at Venus?",
+   "options": [
+    "About 3 seconds",
+    "About 3 minutes",
+    "About 30 minutes",
+    "About 3 hours"
+   ],
+   "a": 1,
+   "why": "At about 58 million km, the light travel time is 5.79 × 10¹⁰ m ÷ 3 × 10⁸ m/s, or about 193 seconds."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mariner 2",
+   "publisher": "NASA Space Science Data Coordinated Archive",
+   "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-041A"
+  },
+  {
+   "title": "Mariner 2 mission page",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/mariner-2"
+  },
+  {
+   "title": "Mariner 1 mission page",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/mission/mariner-1"
+  },
+  {
+   "title": "60 Years Ago: Mariner 2, First to Explore Venus",
+   "publisher": "NASA History",
+   "url": "https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/"
+  },
+  {
+   "title": "60 Years Ago: Mariner 1 Launch Attempt to Venus",
+   "publisher": "NASA History",
+   "url": "https://www.nasa.gov/history/60-years-ago-mariner-1-launch-attempt-to-venus/"
+  },
+  {
+   "title": "Mariner Mission to Venus (1963)",
+   "publisher": "Jet Propulsion Laboratory, via Project Gutenberg",
+   "url": "https://gutenberg.org/files/54585/54585-h/54585-h.htm"
+  },
+  {
+   "title": "Mariner II Reports, NASA Facts NF B-4-63",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/api/citations/19630006687/downloads/19630006687.pdf"
+  },
+  {
+   "title": "Mariner II Deep Space Telecommunications (news release 63-36-5)",
+   "publisher": "NASA Technical Reports Server",
+   "url": "https://ntrs.nasa.gov/api/citations/19630003286/downloads/19630003286.pdf"
+  },
+  {
+   "title": "Venus Encounter (1962 news release)",
+   "publisher": "NASA JPL",
+   "url": "https://www.jpl.nasa.gov/news/venus-encounter/"
+  },
+  {
+   "title": "Mariner Spacecraft (1962 news release)",
+   "publisher": "NASA JPL",
+   "url": "https://www.jpl.nasa.gov/news/mariner-spacecraft/"
+  },
+  {
+   "title": "Mariner 2",
+   "publisher": "NASA JPL",
+   "url": "https://www.jpl.nasa.gov/missions/mariner-2/"
+  },
+  {
+   "title": "The Grandfather of Interplanetary Exploration",
+   "publisher": "NASA JPL",
+   "url": "https://www.jpl.nasa.gov/news/the-grandfather-of-interplanetary-exploration/"
+  },
+  {
+   "title": "When Computers Were Human",
+   "publisher": "NASA JPL Education",
+   "url": "https://www.jpl.nasa.gov/edu/news/2016/10/31/when-computers-were-human/"
+  },
+  {
+   "title": "Helen Ling, JPL human computer",
+   "publisher": "CSIRO Australia Telescope National Facility",
+   "url": "https://www.atnf.csiro.au/?p=10137"
+  },
+  {
+   "title": "Close Encounter of the First Kind",
+   "publisher": "Caltech",
+   "url": "https://hr.caltech.edu/news/close-encounter-first-kind-37718"
+  },
+  {
+   "title": "Caltech Remembers Eugene Parker (1927 to 2022)",
+   "publisher": "Caltech",
+   "url": "https://hr.caltech.edu/news/caltech-remembers-eugene-parker-19272022"
+  },
+  {
+   "title": "Marcia Neugebauer",
+   "publisher": "The Planetary Society",
+   "url": "https://www.planetary.org/profiles/marcia-neugebauer"
+  },
+  {
+   "title": "The most expensive hyphen in history",
+   "publisher": "Fast Company (Charles Fishman, 2019)",
+   "url": "https://www.fastcompany.com/90365077/the-most-expensive-hyphen-in-history"
+  },
+  {
+   "title": "Venus facts",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/venus/venus-facts/"
+  },
+  {
+   "title": "Mariner 2: Data from Venus",
+   "publisher": "NASA",
+   "url": "https://www.nasa.gov/image-article/mariner-2-data-from-venus/"
+  },
+  {
+   "title": "Deep space exploration firsts",
+   "publisher": "NASA Science",
+   "url": "https://science.nasa.gov/deep-space-exploration/"
+  },
+  {
+   "title": "Category: Mariner 2 (photographs)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Mariner_2"
+  }
+ ]
+}
