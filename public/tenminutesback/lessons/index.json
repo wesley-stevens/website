@@ -2,6 +2,24 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-20",
+   "date": "2026-12-20",
+   "title": "The Prince Who Measured the Sky",
+   "dek": "In 1420s Samarkand, Timur's grandson cut a marble arc with a 40 metre radius into a hillside and used it to measure the heavens. His son had him killed for the throne, and the arc lay buried for centuries.",
+   "year": 1429,
+   "yearLabel": "1420 to 1449",
+   "region": "Central Asia and the steppe",
+   "place": "Samarkand (present-day Uzbekistan)",
+   "themes": [
+    "Science & engineering",
+    "Influential people",
+    "Turning points"
+   ],
+   "minutes": 11,
+   "accent": "#1f4e8c",
+   "file": "lessons/2026-12-20.json"
+  },
+  {
    "id": "2026-12-19",
    "date": "2026-12-19",
    "title": "The Envoy Who Became King",

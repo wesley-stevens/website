@@ -1,0 +1,490 @@
+{
+ "id": "2026-12-20",
+ "date": "2026-12-20",
+ "title": "The Prince Who Measured the Sky",
+ "dek": "In 1420s Samarkand, Timur's grandson cut a marble arc with a 40 metre radius into a hillside and used it to measure the heavens. His son had him killed for the throne, and the arc lay buried for centuries.",
+ "yearLabel": "1420 to 1449",
+ "year": 1429,
+ "region": "Central Asia and the steppe",
+ "place": "Samarkand (present-day Uzbekistan)",
+ "themes": [
+  "Science & engineering",
+  "Influential people",
+  "Turning points"
+ ],
+ "minutes": 11,
+ "accent": "#1f4e8c",
+ "accent2": "#136a6a",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='ub-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='240' fill='url(#ub-sky)'/>\n<g class='glow'><circle cx='40' cy='24' r='1.6'/><circle cx='92' cy='48' r='1.2'/><circle cx='130' cy='18' r='1.8'/><circle cx='176' cy='40' r='1.1'/><circle cx='214' cy='14' r='1.5'/><circle cx='252' cy='52' r='1.2'/><circle cx='300' cy='22' r='1.7'/><circle cx='344' cy='46' r='1.3'/><circle cx='376' cy='16' r='1.5'/><circle cx='66' cy='70' r='1'/><circle cx='154' cy='76' r='1'/><circle cx='326' cy='84' r='1.1'/></g>\n<circle class='glow' cx='92' cy='54' r='12'/><circle class='glow' cx='92' cy='54' r='20' opacity='.25'/>\n<path class='far' d='M0 150 C50 136 100 140 150 132 C200 124 250 136 300 128 C340 122 370 130 400 126 V200 H0 Z'/>\n<rect class='house' x='180' y='96' width='150' height='84'/>\n<rect class='house2' x='180' y='96' width='150' height='8'/>\n<rect class='house2' x='180' y='128' width='150' height='5'/>\n<rect class='house2' x='180' y='156' width='150' height='5'/>\n<g class='ink'><rect x='196' y='108' width='9' height='16' rx='4'/><rect x='222' y='108' width='9' height='16' rx='4'/><rect x='280' y='108' width='9' height='16' rx='4'/><rect x='306' y='108' width='9' height='16' rx='4'/><rect x='196' y='137' width='9' height='15' rx='4'/><rect x='306' y='137' width='9' height='15' rx='4'/></g>\n<path class='acc2' d='M242 96 H268 V180 H242 Z'/>\n<path class='ink' d='M248 96 H262 V180 H248 Z' opacity='.55'/>\n<path class='roof' d='M176 96 H334 L330 90 H180 Z'/>\n<g class='ink'><rect x='196' y='80' width='2' height='10'/><path d='M190 80 L204 80 L197 70 Z'/><rect x='317' y='70' width='2' height='20'/><path d='M311 80 L325 80 L318 70 Z'/></g>\n<path class='fg' d='M0 184 C80 176 160 178 240 176 C300 175 350 178 400 176 V240 H0 Z'/>\n<path class='wood' d='M206 240 C206 214 224 196 255 192 C286 196 304 214 304 240 Z' opacity='.35'/>\n<path class='acc' d='M222 240 C222 222 236 206 255 203 L255 210 C240 213 229 226 229 240 Z'/>\n<path class='acc' d='M281 240 C281 226 270 213 255 210 L255 203 C274 206 288 222 288 240 Z' opacity='.75'/>\n<g class='paper'><rect x='232' y='224' width='5' height='1.5'/><rect x='236' y='216' width='5' height='1.5'/><rect x='242' y='210' width='5' height='1.5'/><rect x='263' y='210' width='5' height='1.5'/><rect x='269' y='216' width='5' height='1.5'/><rect x='273' y='224' width='5' height='1.5'/></g>\n<g class='ink'><circle cx='70' cy='196' r='4'/><path d='M64 202 H76 L78 222 H62 Z'/><rect x='75' y='198' width='22' height='2' transform='rotate(-38 75 199)'/><circle cx='120' cy='194' r='4'/><path d='M114 200 H126 L128 222 H112 Z'/><rect x='108' y='206' width='12' height='9' class='paper'/></g>\n</svg>",
+ "heroAlt": "Illustration: a night sky over a round three-storey observatory on a hill, with a great marble arc in a trench below it and two astronomers watching the stars.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "40 m",
+     "l": "radius of the great meridian arc"
+    },
+    {
+     "v": "1,018",
+     "l": "stars in Ulugh Beg's catalogue"
+    },
+    {
+     "v": "32″",
+     "l": "his error in the tilt of Earth's axis, in arcseconds"
+    },
+    {
+     "v": "1908",
+     "l": "year the buried instrument was found again"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A prince who would rather count stars",
+   "paras": [
+    "Samarkand in the 1420s was one of the richest cities in Asia. It sat on the caravan roads between China, India and Persia, and it was the capital that **Timur** (Tamerlane) had filled with blue-domed buildings paid for by conquest. Timur died in 1405. His empire was split among his heirs, and the province around Samarkand went to his grandson.",
+    "That grandson was **Ulugh Beg**, whose name means \"great prince.\" He was born on March 22, 1394, in Sultaniyya in what is now Iran (one Utrecht scholar converts the Islamic date to March 23). His father was **Shahrukh**, Timur's son, and his mother was **Gawharshad**. In 1409 Shahrukh handed him Samarkand to govern. He was about 15.",
+    "He ruled Samarkand for nearly 40 years, but what he cared about most was mathematics and the sky. His friend, the mathematician **Jamshid al-Kashi**, wrote letters home describing how the prince could work out difficult calculations in his head while riding a horse."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-20/ulugh-beg-timurid-painting.jpg",
+   "caption": "A Timurid painting from about 1425 to 1450, catalogued on Wikimedia Commons as a portrait of Ulugh Beg. Court paintings of this period weren't drawn from life in the modern sense, so treat the face as a type more than a likeness.",
+   "credit": "Unknown Timurid artist, via Wikimedia Commons, public domain (15th century)",
+   "link": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg,_Timurid_painting_1425-50.jpg"
+  },
+  {
+   "type": "text",
+   "h": "A school, then a tower",
+   "paras": [
+    "Ulugh Beg started with a school. Between 1417 and 1420 he built a large madrasa on the **Registan**, Samarkand's central square, and filled its staff with scientists as well as religious scholars. MacTutor's history of mathematics counts about sixty scholars invited to the city. The best known were al-Kashi and the Anatolian astronomer **Qadi Zada al-Rumi**.",
+    "Then came the observatory, on a hill on the north side of town. Sources disagree on the dates. The *Biographical Encyclopedia of Astronomers* says it was founded in 1420, the *Dictionary of Scientific Biography* points to about 1424, and the building seems to have been finished by about 1429. The sizes also vary by source: a round building around 46 to 48 metres across, with estimates of its height running from about 30 to 45 metres. **Babur**, the prince who later founded the Mughal Empire in India, knew Samarkand around 1500 and wrote that the observatory was three stories high.",
+    "Inside was the reason for the whole building: a huge curved scale built into a trench cut down through the hill and up through the building, lined with marble and marked in degrees. Smaller instruments, including an armillary sphere and a triquetrum, stood on the roof."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: Ulugh Beg's Samarkand",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='zone' d='M150 196 C176 176 230 180 262 196 C280 214 272 262 246 280 C220 294 178 290 160 270 C142 248 136 214 150 196 Z'/>\n<path class='route' fill='none' d='M117 341 C170 300 240 230 297 180'/>\n<text class='lbl-p' x='206' y='240' text-anchor='middle'>AFRASIAB</text>\n<text class='lbl' x='206' y='254' text-anchor='middle'>ruins of old Samarkand</text>\n<text class='lbl-p' x='88' y='430' text-anchor='start'>TIMURID SAMARKAND</text>\n<text class='lbl' x='297' y='208' text-anchor='middle'>Observatory</text>\n<text class='lbl' x='117' y='364' text-anchor='middle'>Registan</text>\n<g class='compass'><path d='M336 104 L342 122 L336 118 L330 122 Z'/><text class='lbl' x='336' y='98' text-anchor='middle'>N</text></g>\n<rect class='ink' x='240' y='420' width='72' height='3'/><text class='lbl' x='240' y='414'>1 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='297' cy='180' r='8'/><text x='297' y='183.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='117' cy='341' r='8'/><text x='117' y='344.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='75' cy='392' r='8'/><text x='75' y='395.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='137' cy='292' r='8'/><text x='137' y='295.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='193' cy='276' r='8'/><text x='193' y='279.5' text-anchor='middle'>5</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. Modern Samarkand covers almost all of this area. The dashed line shows the trip of roughly 3.5 km in a straight line from the Registan out to the observatory hill.",
+   "legend": [
+    "Ulugh Beg's observatory, northeast of the Afrasiab ruins. The trench of the great arc survives here.",
+    "The Registan, where Ulugh Beg's madrasa opened around 1420",
+    "Gur-e Amir, Timur's tomb, where Ulugh Beg was buried in 1449",
+    "Bibi Khanym mosque, built by Timur",
+    "Shah-i Zinda, a street of tombs on the edge of the Afrasiab ruins"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Why build it so big?",
+   "paras": [
+    "Astronomers of the time had no telescopes. They measured the sky by sighting along instruments marked with angles. The finer the markings, the better the measurement, and the easiest way to get finer markings was to build the instrument bigger.",
+    "Ulugh Beg's team took that idea to its limit. The main instrument, known as the **Fakhri sextant**, was a 60 degree arc of a circle standing on the line of the meridian, the north to south line that the Sun crosses at noon. Its radius was about 40 metres. Light from the Sun came in through an opening at the top and fell as a bright disk on the marble scale below. The observers read off where the disk's centre landed, which gave them the Sun's height at the moment it crossed the meridian. Repeat that every clear day for years and you can work out the tilt of Earth's axis, the length of the year and the motion of the Sun against the stars.",
+    "The work was a team effort. Al-Kashi ran the observations until he died in 1429. Qadi Zada took over. When he died, the job passed to **Ali Qushji**, the son of Ulugh Beg's falconer. Ulugh Beg is said to have called him \"my virtuous son.\""
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're designing the instrument",
+   "prompt": "It's around 1420. Ulugh Beg gives you a hillside, a budget most astronomers could only dream of and one order: measure the Sun more precisely than anyone before. How do you spend it?",
+   "options": [
+    {
+     "label": "Build many small, portable instruments and average their readings",
+     "result": "Averaging helps, but every small instrument carries its own errors in the markings, and the markings themselves are too coarse to show fractions of a minute of arc."
+    },
+    {
+     "label": "Build one enormous fixed arc on the meridian",
+     "result": "This is what Samarkand chose. A 40 metre radius spreads each degree over about 70 cm of marble, so a carver can mark minutes and even fractions of them."
+    },
+    {
+     "label": "Build a tall tower and sight the Sun from the top",
+     "result": "Height on its own doesn't help. What matters is how finely you can divide the angle you're measuring."
+    }
+   ],
+   "reveal": "The team built the arc, and they cut it into the hill so the structure would be stable and the scale would sit exactly in the meridian plane. The Soviet survey of the remains found that one degree on the scale took up 70.2 cm and one minute took up 11.7 mm. The astrophysicist Jean-Pierre Luminet writes that its radius was double that of the largest earlier instrument of its type."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: the resolution of a 40 metre arc",
+   "intro": "The DSB gives the radius of the Fakhri sextant as R = 40.04 m. Arc length s for an angle θ (in radians) is s = Rθ. Here's what that means for the scale:",
+   "lines": [
+    "1° = π/180 rad = 0.017453 rad",
+    "s(1°) = 40.04 m × 0.017453 = 0.6988 m ≈ 70 cm (the survey measured 70.2 cm)",
+    "s(1′) = 0.6988 m ÷ 60 = 0.01165 m ≈ 11.6 mm (survey: 11.7 mm)",
+    "s(5″) = 11.65 mm ÷ 12 ≈ 0.97 mm, so 1 mm of marble is about 5 arcseconds",
+    "Sun's disk: about 0.53° wide, so its image on the scale is 0.53 × 0.6988 m ≈ 0.37 m across",
+    "Obliquity check: measured 23°30′17″, true value for his time 23°30′48″, error = 31″ ≈ 31 ÷ 5 ≈ 6 mm on the scale"
+   ],
+   "note": "Assumptions: the arc is a perfect circle centred on the aperture, and the modern disk size (about 32 arcminutes) holds. The real limit was never the marble markings. The Sun's image is 37 cm wide and fuzzy at the edge, so the observers had to judge its centre, and a 31 arcsecond error means they placed that centre within about 6 mm on average. The \"true value\" comes from the Biographical Encyclopedia of Astronomers, which gives the difference as 31 to 32 arcseconds depending on rounding."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-20/tycho-mural-quadrant-1598.jpg",
+   "caption": "For comparison: Tycho Brahe's mural quadrant in Denmark, from his 1598 book on his instruments. Tycho worked about 150 years after Samarkand, with an instrument that fit inside one room. His star positions were of similar quality to Ulugh Beg's, which shows how much his finer craftsmanship made up for size.",
+   "credit": "Tycho Brahe, Astronomiae instauratae mechanica (1598), via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Tycho-Brahe-Mural-Quadrant.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The tables",
+   "paras": [
+    "The results went into the **Zij-i Sultani**, the Sultan's astronomical tables, written in Persian. They come in four parts: calendars and dates, trigonometry and spherical astronomy, the motions of the Sun, Moon and planets, and astrology, which every ruler of the time expected from his astronomers.",
+    "The star catalogue lists 1,018 stars. Most catalogues of the time adjusted Ptolemy's positions from the second century. Ulugh Beg's team took new measurements, and the DSB calls the result only the second star catalogue in seventeen centuries, after Hipparchus. MacTutor dates it to 1437.",
+    "The trigonometry was just as impressive. The sine table gives values for every minute of arc to five sexagesimal places, about nine decimal places. MacTutor quotes Ulugh Beg's sine of one degree as 0.017452406437283571. The modern value starts 0.017452406437283512, so he was right to 16 decimal places. That mattered, because the planetary tables were built on those sines.",
+    "Their year length is where sources get confusing. MacTutor gives 365 days, 5 hours, 49 minutes and 15 seconds, about 30 seconds longer than the modern tropical year (the year of the seasons). Jean-Pierre Luminet, an astrophysicist writing in 2018, gives the sidereal year (measured against the stars) as 365 days, 6 hours, 10 minutes and 8 seconds, which he says is 58 seconds too long. Atlas Obscura says \"within 25 seconds.\" Each figure depends on which kind of year is meant, and all of them put Samarkand's error at under a minute."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "How close did Samarkand get?",
+   "unit": "arcseconds of error",
+   "items": [
+    {
+     "label": "Tilt of Earth's axis (obliquity)",
+     "value": 31
+    },
+    {
+     "label": "Yearly precession of the equinoxes",
+     "value": 1.2
+    },
+    {
+     "label": "Latitude of Samarkand",
+     "value": 147
+    }
+   ],
+   "note": "Errors against the true values, from the Biographical Encyclopedia of Astronomers and the DSB: obliquity 23°30′17″ vs 23°30′48″; precession 51.4″ per year vs 50.2″; latitude 39°37′33″ vs about 39°40′. The latitude error looks big, but the modern figure is rounded to whole minutes and may refer to a different spot in the city, so treat that bar as rough."
+  },
+  {
+   "type": "text",
+   "h": "A father, a son and a fatwa",
+   "paras": [
+    "Shahrukh died in 1447 and Ulugh Beg became sultan of the whole Timurid realm at last. He held it for about two years. His eldest son, **Abd al-Latif**, turned against him.",
+    "Abd al-Latif's forces won. Ulugh Beg surrendered and was allowed to set out on a pilgrimage to Mecca. Behind him, a religious court issued a fatwa against him, and assassins caught up with him not far from Samarkand. His gravestone gives the date as October 27, 1449, though some sources place the killing two days earlier. He was 55. Abd al-Latif also had his own brother, **Abd al-Aziz**, killed.",
+    "The son didn't keep the throne long. On May 8, 1450, Abd al-Latif was killed by officers loyal to his father, and another Timurid prince, his cousin Abdullah, took power."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-20/registan-vereshchagin-1870.jpg",
+   "wide": true,
+   "caption": "The Registan, painted by Vasily Vereshchagin in 1869 to 1870, soon after the Russian Empire took Samarkand. This is the Shir-Dor madrasa (built 1619 to 1636). Ulugh Beg's madrasa stands directly opposite, on the other side of the square.",
+   "credit": "Vasily Vereshchagin, State Tretyakov Gallery, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Galerie_Tretiakov_-_Vasili_Vasilyevich_Vereshchagin_-_Medrasah_Shir-Dhor_at_Registan_place_in_Samarkand_(1869_-_1870)_(cropped).jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're Ali Qushji",
+   "prompt": "It's late 1449. Your patron is dead, the new ruler's men are suspicious of anything that smells of his court, and the observatory's work is in your hands: the tables, the catalogue and your own notes. What do you do?",
+   "options": [
+    {
+     "label": "Stay in Samarkand and keep observing quietly",
+     "result": "Some work may have continued for a while (one encyclopedia says the observatory ran for a little over 30 years in all), but without Ulugh Beg's money and protection it slowly faded."
+    },
+    {
+     "label": "Take the work and leave for another court",
+     "result": "This is roughly what Qushji did, though over many years and several cities."
+    },
+    {
+     "label": "Hide the papers and wait for a better ruler",
+     "result": "It's a reasonable bet. The trouble was that no later ruler of Samarkand paid for astronomy on Ulugh Beg's scale."
+    }
+   ],
+   "reveal": "Qushji spent years in **Herat**, where he wrote for Sultan Abu Said, then moved to **Tabriz** after 1469. Around 1472 he settled in **Istanbul**, either on his own or at the invitation of Sultan **Mehmed II**, who had captured the city in 1453. Mehmed made him head of the madrasa at Hagia Sophia, and he died there in 1474. He brought Samarkand's astronomy into the Ottoman schools, and in one of his books he argued that it might well be possible that Earth moves, a rare position in his time."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-20/mehmed-ii-bellini-1480.jpg",
+   "caption": "Sultan Mehmed II, the conqueror of Constantinople, who gave Ali Qushji a home in Istanbul. Painted in 1480, six years after Qushji's death, by the Venetian artist Gentile Bellini (or his workshop).",
+   "credit": "Gentile Bellini, National Gallery, London, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Portrait_of_Mehmed_II_-_National_Gallery,_London.jpg"
+  },
+  {
+   "type": "myth",
+   "claim": "Religious fanatics tore down the observatory as soon as Ulugh Beg was dead.",
+   "verdict": "Too simple. It decayed over about 50 years",
+   "text": "Popular accounts, including Atlas Obscura, say the observatory was razed and its scholars driven away right after the murder. The scholarly sources tell a slower story. The DSB says jurists pushed for it, and the building was in ruins *by the beginning of the 16th century*. The Biographical Encyclopedia of Astronomers says it was in use for a little over 30 years, which takes it well past 1449, and was finally destroyed in the 16th century. Babur still describes it as a three story building around 1500. Hostility from some clerics was real, but neglect, war and builders taking its stone probably did as much damage as any single act."
+  },
+  {
+   "type": "text",
+   "h": "Lost and found",
+   "paras": [
+    "Over the centuries the ruins disappeared under earth, and the site was forgotten. Ulugh Beg's tables survived, copied by hand and used by later astronomers. In England, the Oxford scholar John Greaves published part of them in 1652, and Thomas Hyde printed the star catalogue in Latin in 1665.",
+    "In 1908 **Vasily Vyatkin**, a Russian archaeologist who had spent years studying Samarkand's old documents and monuments, found the observatory again. Over 1908 and 1909 he dug out the lower part of the great arc: two parallel walls faced with marble, set in a trench about 2 metres wide and about 11 metres deep, with the scale still marked from about 57 to 80 degrees. Vyatkin thought it was a quadrant. Later work showed it was a sextant. He died in 1932 and is buried at the site.",
+    "In June 1941 a Soviet team opened the tombs in the Gur-e Amir, Timur's mausoleum. Ulugh Beg was found buried fully clothed, the custom for a martyr, with his head separated from his body, which confirmed the old accounts of how he died."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "1394",
+     "title": "Born",
+     "text": "Ulugh Beg is born in Sultaniyya, in present-day Iran, son of Shahrukh and grandson of Timur."
+    },
+    {
+     "when": "1405 to 1409",
+     "title": "Timur dies; a teenage governor",
+     "text": "After his grandfather's death, his father Shahrukh gives him Samarkand to rule, at about 15."
+    },
+    {
+     "when": "1417 to 1420",
+     "title": "The madrasa",
+     "text": "He builds a madrasa on the Registan and invites scientists to teach there."
+    },
+    {
+     "when": "c. 1420 to 1429",
+     "title": "The observatory",
+     "text": "The building and its 40 metre arc go up on a hill north of the city. Sources give different start dates."
+    },
+    {
+     "when": "1429",
+     "title": "Al-Kashi dies",
+     "text": "The leading mathematician dies. Qadi Zada and later Ali Qushji take charge of the observations."
+    },
+    {
+     "when": "c. 1437",
+     "title": "The catalogue",
+     "text": "The star catalogue of 1,018 stars is ready, part of the Zij-i Sultani."
+    },
+    {
+     "when": "1447",
+     "title": "Sultan at last",
+     "text": "Shahrukh dies and Ulugh Beg inherits the Timurid throne."
+    },
+    {
+     "when": "Oct 27, 1449",
+     "title": "Murdered",
+     "text": "After losing to his son Abd al-Latif, he is killed by assassins near Samarkand while setting out on pilgrimage."
+    },
+    {
+     "when": "May 8, 1450",
+     "title": "The son falls",
+     "text": "Abd al-Latif is killed by officers loyal to his father."
+    },
+    {
+     "when": "c. 1472 to 1474",
+     "title": "Samarkand reaches Istanbul",
+     "text": "Ali Qushji settles in Istanbul under Mehmed II and teaches at Hagia Sophia until his death."
+    },
+    {
+     "when": "c. 1500",
+     "title": "Babur's description",
+     "text": "The young Babur, who briefly held Samarkand, describes the observatory as three stories high. It is in ruins by the early 1500s."
+    },
+    {
+     "when": "1652 and 1665",
+     "title": "Europe reads the tables",
+     "text": "John Greaves and Thomas Hyde publish parts of the Zij in England."
+    },
+    {
+     "when": "1908 to 1909",
+     "title": "Vyatkin digs",
+     "text": "Vasily Vyatkin uncovers the buried arc of the great instrument."
+    },
+    {
+     "when": "June 1941",
+     "title": "The tomb opened",
+     "text": "A Soviet expedition opens Ulugh Beg's grave in the Gur-e Amir and confirms he was beheaded."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Why it still matters",
+   "paras": [
+    "It's tempting to tell this as a story about one gifted prince. The observatory was a big institution, though, with dozens of scholars, builders and stonecutters, and probably many people whose names never made it into the record: the masons who carved a scale to the millimetre, the assistants who stood in a dark trench at noon for years, and the scribes who copied the tables by hand. Ulugh Beg's money and attention made it possible, and his death ended it.",
+    "Its tables kept working long after the building fell. Ali Qushji carried them to the Ottoman schools, and 17th century Europeans printed them as a benchmark. The idea behind the great arc, that precision comes from size and careful division, showed up again in the giant stone instruments of the Jantar Mantar observatories in 18th century India, and in a different form it's the reason radio telescope dishes are so big today.",
+    "Today the trench is open to visitors on the edge of modern Samarkand, and the observatory is part of the UNESCO World Heritage listing for the city."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Photos",
+     "title": "Ulugh Beg Observatory: the surviving arc and visitor details",
+     "source": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/places/ulugh-beg-observatory"
+    },
+    {
+     "kind": "Objects",
+     "title": "The 1665 Latin edition of Ulugh Beg's star catalogue",
+     "source": "Linda Hall Library",
+     "url": "https://www.lindahall.org/about/news/scientist-of-the-day/ulugh-beg/",
+     "note": "Shows the Royal Society's copy and pictures of the observatory site."
+    },
+    {
+     "kind": "Photos",
+     "title": "The Samarkand observatory and its astronomers",
+     "source": "Robert van Gent, Utrecht University",
+     "url": "https://webspace.science.uu.nl/~gent0113/ulughbeg/ulughbeg_observatory.htm",
+     "note": "Old and modern illustrations with scholarly notes."
+    },
+    {
+     "kind": "Photos",
+     "title": "Ulugh Beg, Prince of Stars (illustrated article)",
+     "source": "Jean-Pierre Luminet, arXiv",
+     "url": "https://arxiv.org/pdf/1804.08352",
+     "note": "Includes diagrams and a cutaway of the observatory."
+    },
+    {
+     "kind": "Objects",
+     "title": "UNESCO nomination file for Samarkand",
+     "source": "UNESCO World Heritage Centre",
+     "url": "https://whc.unesco.org/document/153861",
+     "note": "Describes the observatory remains as part of the listed city."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was Ulugh Beg's relationship to Timur (Tamerlane)?",
+   "options": [
+    "Son",
+    "Grandson",
+    "Nephew",
+    "General"
+   ],
+   "a": 1,
+   "why": "His father Shahrukh was Timur's son. Timur died in 1405, and Shahrukh gave Ulugh Beg Samarkand to govern in 1409."
+  },
+  {
+   "q": "Why was the main instrument built so large?",
+   "options": [
+    "To impress foreign ambassadors",
+    "So each degree of the scale could be divided into very fine markings",
+    "So several astronomers could use it at once",
+    "To hold up the building's roof"
+   ],
+   "a": 1,
+   "why": "With a radius of about 40 m, one degree covered about 70 cm of marble and one minute about 11.7 mm."
+  },
+  {
+   "q": "About how many stars are in Ulugh Beg's catalogue?",
+   "options": [
+    "About 100",
+    "About 500",
+    "About 1,000",
+    "About 10,000"
+   ],
+   "a": 2,
+   "why": "The DSB counts 1,018 stars, and most were remeasured instead of copied from Ptolemy."
+  },
+  {
+   "q": "How did Ulugh Beg die?",
+   "options": [
+    "In battle against the Ottomans",
+    "Of plague",
+    "Killed by assassins after his son Abd al-Latif turned on him",
+    "In an accident at the observatory"
+   ],
+   "a": 2,
+   "why": "He surrendered to his son, set out on pilgrimage, and was killed near Samarkand. His gravestone gives October 27, 1449."
+  },
+  {
+   "q": "Where did Ali Qushji end his career?",
+   "options": [
+    "Delhi",
+    "Cairo",
+    "Istanbul",
+    "Baghdad"
+   ],
+   "a": 2,
+   "why": "Around 1472 he settled in Istanbul under Mehmed II and headed the madrasa at Hagia Sophia until he died in 1474."
+  },
+  {
+   "q": "Who found the buried observatory in 1908?",
+   "options": [
+    "Vasily Vyatkin",
+    "Babur",
+    "Thomas Hyde",
+    "Jean-Pierre Luminet"
+   ],
+   "a": 0,
+   "why": "Vyatkin, a Russian archaeologist working in Samarkand, dug out the arc in 1908 and 1909. He is buried at the site."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Ulugh Beg (biography)",
+   "publisher": "MacTutor History of Mathematics, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ulugh_Beg/"
+  },
+  {
+   "title": "Ulugh Beg, Dictionary of Scientific Biography entry by T. N. Kary-Niazov (reprint)",
+   "publisher": "MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/DSB/Ulugh_Beg.pdf"
+  },
+  {
+   "title": "Ulugh Beg, Biographical Encyclopedia of Astronomers (Benno van Dalen)",
+   "publisher": "McGill University, Islamic Scientific Manuscripts Initiative",
+   "url": "https://islamsci.mcgill.ca/RASI/BEA/Ulugh_Beg_BEA.htm"
+  },
+  {
+   "title": "Qushji, Biographical Encyclopedia of Astronomers (İhsan Fazlıoğlu)",
+   "publisher": "McGill University, Islamic Scientific Manuscripts Initiative",
+   "url": "https://islamsci.mcgill.ca/RASI/BEA/Qushji_BEA.htm"
+  },
+  {
+   "title": "Ulugh Beg: biography",
+   "publisher": "Robert H. van Gent, Utrecht University",
+   "url": "https://webspace.science.uu.nl/~gent0113/ulughbeg/ulughbeg_biography.htm"
+  },
+  {
+   "title": "The Samarkand Observatory and Astronomical School of Ulugh Beg",
+   "publisher": "Robert H. van Gent, Utrecht University",
+   "url": "https://webspace.science.uu.nl/~gent0113/ulughbeg/ulughbeg_observatory.htm"
+  },
+  {
+   "title": "Scientist of the Day: Ulugh Beg (William B. Ashworth Jr.)",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/ulugh-beg/"
+  },
+  {
+   "title": "Ulugh Beg, Prince of Stars (Jean-Pierre Luminet, 2018)",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/1804.08352"
+  },
+  {
+   "title": "Samarkand: Crossroads of Cultures, nomination file 603rev and ICOMOS evaluation",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/document/153861"
+  },
+  {
+   "title": "Vasiliy Vyatkin and Samarkand Antiquities (F. Sh. Shamukaramova, 2016)",
+   "publisher": "Problems of History, Philology and Culture",
+   "url": "https://pifk.magtu.ru/en/journal/13-2016-1/137-408.html"
+  },
+  {
+   "title": "Ulugh Beg Observatory",
+   "publisher": "Atlas Obscura",
+   "url": "https://www.atlasobscura.com/places/ulugh-beg-observatory"
+  },
+  {
+   "title": "File: Ulugh Beg, Timurid painting 1425-50.jpg",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg,_Timurid_painting_1425-50.jpg"
+  },
+  {
+   "title": "File: Tycho-Brahe-Mural-Quadrant.jpg",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Tycho-Brahe-Mural-Quadrant.jpg"
+  },
+  {
+   "title": "File: Vereshchagin, Medrasah Shir-Dor at Registan place in Samarkand (1869 to 1870)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Galerie_Tretiakov_-_Vasili_Vasilyevich_Vereshchagin_-_Medrasah_Shir-Dhor_at_Registan_place_in_Samarkand_(1869_-_1870)_(cropped).jpg"
+  },
+  {
+   "title": "File: Bellini, Gentile, Portrait of Mehmed II, National Gallery, London",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Portrait_of_Mehmed_II_-_National_Gallery,_London.jpg"
+  }
+ ]
+}
