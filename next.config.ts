@@ -20,15 +20,21 @@ const nextConfig: NextConfig = {
   // Ten Minutes Back, the daily history lessons in public/tenminutesback/. It's a
   // self-contained static page: serve its index.html at /tenminutesback.
   async rewrites() {
-    return [{ source: "/tenminutesback", destination: "/tenminutesback/index.html" }];
+    return [
+      { source: "/tenminutesback", destination: "/tenminutesback/index.html" },
+      // World Weekly and Science Weekly, the Sunday issues in public/news/.
+      { source: "/news", destination: "/news/index.html" },
+    ];
   },
-  // Keep Ten Minutes Back out of search engines. Nothing on the site links to it,
-  // so the only way in is typing the URL.
+  // Keep Ten Minutes Back and the news pages out of search engines. Nothing on the
+  // site links to them, so the only way in is typing the URL.
   async headers() {
     const noindex = [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }];
     return [
       { source: "/tenminutesback", headers: noindex },
       { source: "/tenminutesback/:path*", headers: noindex },
+      { source: "/news", headers: noindex },
+      { source: "/news/:path*", headers: noindex },
     ];
   },
 };
