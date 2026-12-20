@@ -1,0 +1,808 @@
+{
+ "id": "2026-12-20",
+ "date": "2026-12-20",
+ "weekOf": "Dec 13 to 19, 2026",
+ "title": "Two new American reactors go critical in Idaho, a day apart",
+ "dek": "Radiant's Kaleidos and the government's MARVEL microreactor both started their first chain reactions this week. The FCC also set up 275 MHz of new 6G spectrum, and Rocket Lab now owns Iridium.",
+ "accent": "#1f4e9c",
+ "tldr": [
+  "Two microreactors reached first criticality at Idaho National Laboratory on Dec 16 and Dec 17: Radiant's helium-cooled Kaleidos and the lab's own MARVEL [1, 2].",
+  "The FCC voted on Dec 17 to start preparing 275 MHz between 7125 and 7400 MHz for a licensed auction aimed at 6G [3, 4].",
+  "A Chinese radar satellite unfolded an umbrella antenna of more than 30 square meters, which its builder calls the largest in orbit [5].",
+  "Rocket Lab closed its purchase of Iridium and its 66-satellite constellation, and plans new satellites with up to 20 times more beams [6].",
+  "A Chinese company says its HH70 superconducting tokamak held plasma for 19,835 seconds, about 5.5 hours, a new record for this kind of machine [7].",
+  "An independent benchmark found OpenAI's first in-house chip delivered up to 17.1 times the throughput per watt of Nvidia's Vera Rubin, on samples OpenAI supplied [8, 9].",
+  "A driverless Tesla Cybercab with no passengers hit a barrier near Austin; nobody was hurt [10]."
+ ],
+ "sections": [
+  {
+   "id": "aerospace",
+   "label": "Aerospace, RF & Comms",
+   "kicker": "The FCC lined up new 6G spectrum while China flew a record radar antenna.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "The FCC moves 275 MHz at 7 GHz toward a 6G auction",
+     "dek": "Three votes on Dec 17 touched mobile networks, shared spectrum and satellite trade.",
+     "paras": [
+      "At its Dec 17 open meeting the Federal Communications Commission adopted a Notice of Proposed Rulemaking for the band from 7125 to 7400 MHz [3]. That slice is 275 MHz wide and today belongs only to federal users. The proposal would make it shared federal and commercial spectrum and license the commercial part under the FCC's flexible Part 27 rules, which let a winner run mobile broadband at full power [3]. The Commerce Department's NTIA, which manages federal spectrum, had designated all 275 MHz for that kind of use on Dec 10 [3].",
+      "The band sits just above the 6 GHz band that Wi-Fi uses without a license [4]. Chairman Brendan Carr argued that it holds more capacity than C-band and travels farther than millimeter-wave signals [4]. The physics behind that claim is simple: higher frequencies offer wider channels, while lower frequencies lose less energy through walls and over distance, so 7 GHz is a middle point. Carr said, \"Even as we push more spectrum in the marketplace, the 7 GHz band fills a unique need that other bands can't\" [4].",
+      "The incumbents do not all leave. Under NTIA's study, military satellite downlinks between 7250 and 7400 MHz would drop to secondary status and move over time, while 32 named receive sites keep protection inside coordination zones [3]. NASA's Deep Space Network uplinks at 7145 to 7235 MHz and NOAA's GOES weather satellite uplinks at 7190 to 7250 MHz stay primary, and phone networks could not demand protection from them [3].",
+      "This is still a proposal, and the FCC will take comments before it sets final rules [3]. Broadband Breakfast reports the agency is preparing for a 2028 auction, after a 160 MHz upper C-band auction planned for April 2027, and that the US will push for a worldwide mobile allocation in this band at the 2027 World Radiocommunication Conference [4]."
+     ]
+    },
+    {
+     "type": "map",
+     "h": "Who uses 7125 to 7400 MHz today",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\"><text x=\"180\" y=\"22\" class=\"lbl\" text-anchor=\"middle\">7 GHz band: who is there now</text><rect x=\"30\" y=\"40\" width=\"25\" height=\"30\" class=\"land\"/><text x=\"42\" y=\"86\" class=\"lbl-s\" text-anchor=\"middle\">6 GHz Wi-Fi</text><rect x=\"55\" y=\"40\" width=\"275\" height=\"30\" class=\"acc\"/><text x=\"192\" y=\"60\" class=\"lbl-w\" text-anchor=\"middle\">275 MHz proposed for auction</text><rect x=\"75\" y=\"110\" width=\"90\" height=\"26\" class=\"zone\"/><text x=\"120\" y=\"127\" class=\"lbl-s\" text-anchor=\"middle\">NASA DSN uplink</text><text x=\"120\" y=\"150\" class=\"lbl-s\" text-anchor=\"middle\">7145 to 7235 (stays primary)</text><rect x=\"120\" y=\"165\" width=\"60\" height=\"26\" class=\"zone\"/><text x=\"150\" y=\"182\" class=\"lbl-s\" text-anchor=\"middle\">GOES uplink</text><text x=\"150\" y=\"205\" class=\"lbl-s\" text-anchor=\"middle\">7190 to 7250 (stays primary)</text><rect x=\"180\" y=\"215\" width=\"150\" height=\"26\" class=\"water\"/><text x=\"255\" y=\"232\" class=\"lbl-s\" text-anchor=\"middle\">Military satellite downlinks</text><text x=\"255\" y=\"254\" class=\"lbl-s\" text-anchor=\"middle\">7250 to 7400 (to move, secondary)</text><line x1=\"30\" y1=\"270\" x2=\"330\" y2=\"270\" class=\"axis\"/><line x1=\"30\" y1=\"266\" x2=\"30\" y2=\"274\" class=\"axis\"/><line x1=\"130\" y1=\"266\" x2=\"130\" y2=\"274\" class=\"axis\"/><line x1=\"230\" y1=\"266\" x2=\"230\" y2=\"274\" class=\"axis\"/><line x1=\"330\" y1=\"266\" x2=\"330\" y2=\"274\" class=\"axis\"/><text x=\"30\" y=\"288\" class=\"axl\" text-anchor=\"middle\">7100</text><text x=\"130\" y=\"288\" class=\"axl\" text-anchor=\"middle\">7200</text><text x=\"230\" y=\"288\" class=\"axl\" text-anchor=\"middle\">7300</text><text x=\"318\" y=\"288\" class=\"axl\" text-anchor=\"middle\">7400 MHz</text></svg>",
+     "caption": "The proposal opens the whole 275 MHz to licensed commercial use. NASA and NOAA uplinks keep priority; military downlinks move over time [3]. Drawn roughly to scale on the frequency axis.",
+     "legend": [
+      "Solid blue: proposed commercial block",
+      "Shaded: federal uplinks that stay primary",
+      "Light blue: military downlinks set to relocate"
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Two more FCC votes that matter for satellites",
+     "items": [
+      {
+       "t": "Light licensing",
+       "text": "The commission created a new Part 102 rule set: an operator gets one nationwide license, then registers each site or link through a portal run by a private coordinator, which answers green (go), yellow (coordinate first) or red (not allowed) [11]. Satellite earth station operators now often wait three to six months for manual coordination [11]. It copies the system used in the 70, 80 and 90 GHz bands for two decades, and all three commissioners approved it [12, 11]. The order adds no new bands yet [11]."
+      },
+      {
+       "t": "Satellite reciprocity",
+       "text": "The FCC voted unanimously to ask whether it should respond to foreign rules it sees as shutting out US satellite firms, citing a European proposal to reserve two-thirds of the 2 GHz direct-to-device band for European companies [4]. Commissioner Anna Gomez said, \"Open markets only work when they are truly open in both directions\" [12]."
+      }
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Taijing 6 opens a 30-square-meter umbrella antenna in orbit",
+     "paras": [
+      "On Wednesday, Dec 16, a Kinetica 1 rocket launched from a ship off Shandong province carried the Taijing 6 radar satellite, built by the private Beijing company MinoSpace [5]. Once in orbit it unfolded a mesh umbrella antenna with an area of more than 30 square meters, which China Daily calls the largest space-based umbrella antenna in orbit [5]. Chief designer Chang Wujun said comparable foreign radar umbrellas are 3 to 4.2 meters across, with areas of roughly 7 to 14 square meters [5].",
+      "Taijing 6 is a synthetic aperture radar (SAR) satellite. It sends microwave pulses down, records the echoes as it flies along, and combines them in software as if it had a much longer antenna. Radar sees through clouds and works at night, so the listed uses include disaster monitoring, oceanography and mapping [5]. A bigger dish collects more of the faint echo.",
+      "The hard part is packing. A large antenna built with conventional radial ribs would not fit inside a medium-sized rocket's fairing, Chang said [5]. MinoSpace used a multistage folding design that cuts the stowed height by about 45 percent compared with a radial-rib design [5]. The company has not published the radar band, resolution or image quality, so the performance gain is still a claim until images appear."
+     ]
+    },
+    {
+     "type": "calc",
+     "h": "How much does a 30 square meter dish add?",
+     "intro": "Antenna gain grows with the area of the aperture, measured in wavelengths. We compare Taijing 6's area with the 7 to 14 square meter foreign antennas, then estimate the absolute gain at a typical SAR frequency. Areas come from China Daily [5].",
+     "lines": [
+      {
+       "text": "Gain of an aperture antenna: efficiency times 4 pi times area, divided by wavelength squared.",
+       "tex": "G = \\eta \\, \\frac{4\\pi A}{\\lambda^2}"
+      },
+      {
+       "text": "With the same efficiency and frequency, the gain ratio is just the area ratio. Against a 14 square meter antenna:",
+       "tex": "10\\log_{10}\\!\\left(\\frac{30}{14}\\right) = 10\\log_{10}(2.14) \\approx 3.3\\ \\text{dB}"
+      },
+      {
+       "text": "Against a 7 square meter antenna the advantage is larger:",
+       "tex": "10\\log_{10}\\!\\left(\\frac{30}{7}\\right) = 10\\log_{10}(4.29) \\approx 6.3\\ \\text{dB}"
+      },
+      {
+       "text": "Assume X-band at 9.6 GHz (the band was not disclosed). The wavelength is the speed of light over frequency:",
+       "tex": "\\lambda = \\frac{3\\times10^{8}\\ \\text{m/s}}{9.6\\times10^{9}\\ \\text{Hz}} = 0.03125\\ \\text{m}"
+      },
+      {
+       "text": "Plug in 30 square meters and an aperture efficiency of 0.6:",
+       "tex": "G = 0.6 \\times \\frac{4\\pi \\times 30\\ \\text{m}^2}{(0.03125\\ \\text{m})^2} = 0.6 \\times \\frac{377}{9.77\\times10^{-4}} \\approx 2.3\\times10^{5}"
+      },
+      {
+       "text": "In decibels, that is about 53.6 dBi.",
+       "tex": "10\\log_{10}(2.3\\times10^{5}) \\approx 53.6\\ \\text{dBi}"
+      },
+      {
+       "text": "A radar antenna is used twice, once to transmit and once to receive, so the echo strength rises by twice the gain difference: about 6.6 dB over a 14 square meter dish, or roughly 4.6 times more received power.",
+       "tex": "2 \\times 3.3\\ \\text{dB} = 6.6\\ \\text{dB} \\;\\Rightarrow\\; 10^{0.66} \\approx 4.6"
+      }
+     ],
+     "note": "Assumptions: X-band at 9.6 GHz, aperture efficiency 0.6, identical efficiency for all antennas compared, and an area of exactly 30 square meters (China Daily says more than 30). Real mesh reflectors lose some gain to surface errors."
+    },
+    {
+     "type": "story",
+     "h": "Rocket Lab now owns Iridium",
+     "paras": [
+      "Rocket Lab completed its purchase of Iridium Communications on Dec 17 [6]. Iridium runs 66 satellites in low Earth orbit that are linked to each other by radio crosslinks, so a call can hop from satellite to satellite and come down anywhere, and it serves more than 2.62 million active subscribers [6].",
+      "Breaking Defense notes that the deal also brings Iridium's L-band spectrum rights, used for positioning and timing, direct-to-device service and connectivity [13]. Rocket Lab says it will keep today's services running and build a next-generation constellation in house with up to 20 times more beams per satellite [6]. More beams means smaller spot beams on the ground, and each one can reuse the same frequencies as a neighbor that is far enough away, which multiplies capacity without new spectrum.",
+      "Rocket Lab also plans to launch those satellites on its own Neutron rocket [6]. Chief executive Peter Beck said, \"We now design, build, launch, own, and operate constellations end to end\" [6]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Starship Flight 16 will try to catch both stages",
+     "paras": [
+      "SpaceX targets today, Sunday Dec 20, for Starship Flight 16, with a 75-minute window opening at 4:00 p.m. Eastern and backup days on Dec 21 and 22 [14, 15]. The FAA authorized the flight license on Dec 18 [15]. The plan is to catch the Super Heavy booster with the launch tower's arms minutes after liftoff and the Starship upper stage roughly 22 hours later [15].",
+      "On Flight 15 in November, the ship was caught but the booster cut its boostback burn short because of low propellant and splashed down in the Gulf of Mexico [14, 15]. For this flight SpaceX says it increased booster propellant reserves for the return burns and refined its mission design tools [14]. The ship will carry 24 Starlink V3 satellites, three of which will photograph its heatshield, and SpaceX says each V3 adds 1 terabit per second of capacity [14]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Congress passes a NASA bill that calls for a permanent Moon base",
+     "paras": [
+      "The Senate passed the NASA Authorization Act of 2026 by unanimous consent on Dec 18, after the House approved it 413 to 10 on Dec 16, sending it to the president [16]. It authorizes $26 billion for NASA in fiscal 2027 and a permanent Moon base, and extends International Space Station operations to Sept. 30, 2032 [16]. An authorization sets policy and spending limits; it does not appropriate the money, and NASA still runs on a stopgap at its 2026 level [16]. Within 120 days of enactment NASA must describe its Moon base architecture and the first region it picked [16]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Quick hits",
+     "items": [
+      {
+       "t": "Ariane 6 waits",
+       "text": "Arianespace postponed the VA272 launch of the MetOp-SG-B1 weather satellite, planned for Dec 18, without giving a reason or new date [17]."
+      },
+      {
+       "t": "After the ISS",
+       "text": "Vast submitted its Haven Station design to NASA's Commercial LEO Destinations program on Dec 15 [17]."
+      },
+      {
+       "t": "Artemis Accords",
+       "text": "Kazakhstan signed on Dec 13, becoming the 79th country to join [17]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "label": "Power, Batteries & Grid",
+   "kicker": "Two small reactors reached criticality in Idaho this week.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Kaleidos and MARVEL start their first chain reactions",
+     "dek": "Two small reactors went critical at Idaho National Laboratory one day apart.",
+     "paras": [
+      "A reactor is critical when each fission, on average, triggers exactly one more, so the chain reaction holds steady by itself. Radiant's Kaleidos microreactor reached that point on Dec 16 inside the DOME test bed at Idaho National Laboratory, run by the Energy Department's National Reactor Innovation Center [1]. It is the sixth DOE-authorized advanced reactor to go critical and the first at DOME [18].",
+      "Kaleidos is a high-temperature gas-cooled reactor. Its fuel is TRISO, tiny uranium kernels wrapped in layers of carbon and ceramic, set in graphite blocks, and helium gas carries the heat away [1]. The design output is 3 megawatts of heat and about 1 megawatt of electricity [1]. Criticality happened at essentially zero power with the full commercial fuel load [19]. \"From the onset, we built our approach around one idea: test the real product,\" said Radiant chief nuclear officer Rita Baranwal [1].",
+      "The next steps are to run above 1 megawatt of heat, reach full output, and then operate for 150 hours straight without any operator stepping in [1]. Radiant plans to refuel units about every five years at a factory, which is the main selling point for remote bases and data centers [19].",
+      "One day later, at 7:46 p.m. EST on Dec 17, the lab's own MARVEL reactor went critical in the TREAT facility [2]. MARVEL is much smaller, designed for 85 kilowatts of heat and 10 kilowatts of electricity, with uranium zirconium hydride fuel and a sodium-potassium coolant that circulates by natural convection, with no pumps [2]. Its Stirling engines, which turn heat into electricity, were disconnected after they caused strong vibration, and full-power operation is targeted for late 2027 [2]."
+     ]
+    },
+    {
+     "type": "calc",
+     "h": "What does the Kaleidos endurance test add up to?",
+     "intro": "We use the design figures of 3 megawatts thermal and about 1 megawatt electric, and the planned 150-hour unattended run [1].",
+     "lines": [
+      {
+       "text": "Conversion efficiency is electrical output divided by heat output.",
+       "tex": "\\eta = \\frac{P_e}{P_{th}} = \\frac{1\\ \\text{MW}}{3\\ \\text{MW}} \\approx 33\\%"
+      },
+      {
+       "text": "Heat released during 150 hours at 3 megawatts:",
+       "tex": "E_{th} = 3\\ \\text{MW} \\times 150\\ \\text{h} = 450\\ \\text{MWh} = 1.62\\times10^{12}\\ \\text{J}"
+      },
+      {
+       "text": "Electricity from five years of nonstop running at 1 megawatt, the refueling interval Radiant cites [19]:",
+       "tex": "1\\ \\text{MW} \\times 5 \\times 8766\\ \\text{h} \\approx 43{,}800\\ \\text{MWh}"
+      },
+      {
+       "text": "For scale, HH70's record fusion run had an energy turnover of 1.422 gigajoules [7]. The Kaleidos test releases about a thousand times more heat:",
+       "tex": "\\frac{1.62\\times10^{12}\\ \\text{J}}{1.422\\times10^{9}\\ \\text{J}} \\approx 1140"
+      }
+     ],
+     "note": "Assumptions: constant power for the whole period and 8,766 hours per year (365.25 days). The fusion comparison is only for scale, since HH70 is an experiment that does not aim to make net energy."
+    },
+    {
+     "type": "story",
+     "h": "HH70 holds plasma for 5.5 hours",
+     "paras": [
+      "Energy Singularity, a Shanghai fusion company, says its HH70 tokamak held a plasma for 19,835 seconds, about 5.5 hours, in its 10,699th experiment, announced on Dec 11 [7]. A tokamak is a doughnut-shaped chamber where magnets hold gas hotter than the Sun's core away from the walls. HH70 is described as the first tokamak whose magnets are all high-temperature superconductors, materials that carry current with no resistance at temperatures far easier to reach than older superconductors need [7].",
+      "The previous record for this kind of run, 18,974 seconds, was set in 2003 by Japan's TRIAM-1M at Kyushu University [7]. During the new run the plasma current rose from 14.6 to 18.7 kiloamperes, and the energy turnover grew from 0.844 to 1.422 gigajoules compared with the company's previous best on Dec 8 [7].",
+      "The run did not produce electricity or net energy gain, and these are company figures [7]. Long steady runs still matter, since a power plant must run for days at a time. Data from this phase will feed the next machine, HH170 [7]."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "Longest tokamak discharges",
+     "unit": "seconds",
+     "items": [
+      {
+       "label": "HH70, earlier run",
+       "value": 1337,
+       "display": "1,337 s"
+      },
+      {
+       "label": "HH70, Dec 8",
+       "value": 11339,
+       "display": "11,339 s"
+      },
+      {
+       "label": "TRIAM-1M, 2003",
+       "value": 18974,
+       "display": "18,974 s"
+      },
+      {
+       "label": "HH70, record",
+       "value": 19835,
+       "display": "19,835 s"
+      }
+     ],
+     "note": "Company-reported figures via Interesting Engineering [7]."
+    },
+    {
+     "type": "story",
+     "h": "Two lab tricks lift a solid-state lithium-sulfur battery",
+     "paras": [
+      "A Stanford and SLAC team reported about 25 percent more usable energy from an experimental solid-state lithium-sulfur battery than comparable designs, in work published in Nature Materials on Nov 20 and covered this month [20]. In air, sulfur grows a thin oxide skin that blocks electrons [20]. The team stored the sulfur under vacuum for 48 hours, which removed that layer, then used high-speed milling to mix the cathode more finely, so about 90 percent of the sulfur took part in reactions [20].",
+      "Scaled up, the cells could reach about 500 watt-hours per kilogram, versus about 400 for the best comparable published design and about 300 for today's high-energy lithium-ion cells [20, 21]. Lead author Yukio Cho said the results \"may lay the groundwork for developing practical, stable batteries that are commercially viable\" [21]. Lifetime is the weak point: the cells lose about 20 percent of capacity after roughly 500 cycles, while lithium-ion lasts about 2,000 [20]."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "Cell energy density, watt-hours per kilogram",
+     "unit": "Wh/kg",
+     "items": [
+      {
+       "label": "High-energy Li-ion today",
+       "value": 300,
+       "display": "about 300"
+      },
+      {
+       "label": "Best prior solid Li-S",
+       "value": 400,
+       "display": "about 400"
+      },
+      {
+       "label": "Stanford/SLAC, projected",
+       "value": 500,
+       "display": "about 500"
+      }
+     ],
+     "note": "Projected at industrial scale; not yet a commercial cell [20, 21]."
+    },
+    {
+     "type": "list",
+     "h": "Quick hits",
+     "items": [
+      {
+       "t": "San'ao 2",
+       "text": "Unit 2 of China's San'ao plant in Zhejiang, the country's first nuclear project with private capital, delivered its first power to the grid on Dec 13 and should make more than 9 billion kilowatt-hours a year [22]."
+      },
+      {
+       "t": "Reactors for data centers",
+       "text": "Developer Tract and X-energy agreed to study up to 24 Xe-100 gas-cooled reactors at western US campuses [18]. Texas regulators approved a deal sending 1.2 gigawatts from the Comanche Peak plant to an Amazon data center next door [23]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "label": "Robotics & Control",
+   "kicker": "Humanoid robots are moving toward paid work, and a robotaxi crash is under review.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "A driverless Tesla Cybercab hits a barrier near Austin",
+     "paras": [
+      "On Tuesday, Dec 15, a Tesla Cybercab with nobody inside crashed into a barrier on RM 620 in Round Rock, north of Austin [10]. Nobody was hurt and no citations were issued [10]. Round Rock police said in a preliminary account that the car \"took evasive action\" to avoid a possible collision, and they asked Tesla for video [10].",
+      "The Cybercab has no steering wheel and no pedals, so there is no way for a person to take over [10]. The crash happened in a service area Tesla had extended in early December [10]. Robotaxi Tracker shows Cybercab activity in Round Rock stopped after the crash while service continued in central Austin [10]. NHTSA said it is in contact with Tesla and \"has not opened a formal investigation\" [10].",
+      "From a control point of view, an evasive swerve is a planning choice: the software decided that leaving its lane was safer than whatever it predicted ahead. Whether that call was right will depend on the video and the logs, which are not public. Tesla runs Cybercabs in Austin, Dallas and Miami [10]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Agility Robotics lists its shares with $300 million in Digit orders",
+     "paras": [
+      "Agility Robotics, maker of the Digit humanoid, says it is now the first US publicly listed company focused only on humanoids, trading as AGLT after raising about $465 million gross [24]. It reports more than $300 million in committed multiyear orders for Digit 5 [24]. Those orders carry deployment milestones and specification conditions, so they are not guaranteed revenue [25].",
+      "Logistics firm GXO will add Digit robots at sites in North Carolina and Tennessee in early 2027, after robots at its Georgia site moved more than 100,000 totes [24]. Digit 5 targets a nine-minute recharge and more than 20 hours of work per day, with early customer access in the first half of 2027 [24]. A nine-minute full charge implies a charge rate near 6.7C (60 minutes divided by 9), which is demanding for a battery pack. Agility's shares rose about 21 percent on Dec 17 [25]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "China sets a target of 100 humanoid robot standards",
+     "paras": [
+      "On Dec 18, China's Ministry of Industry and Information Technology and eight other departments issued guidelines for a national humanoid robot standards system, aiming for at least 100 key standards by 2028 with more than 200 companies and institutions involved [25]. Chinese makers produced more than 400 humanoid models and 40,000 units in the first half of 2026, and officials expect more than 100,000 units for the full year [25]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Robot brains and money",
+     "items": [
+      {
+       "t": "Physical Intelligence pi1",
+       "text": "The company trains robot actions together with images, video and language from the start, and its evaluators ran more than 10,000 trials across more than 300 instructions, including laundry and electronics assembly [25]. Access is through an API waitlist, with no public weights [25]."
+      },
+      {
+       "t": "FEAGINE Fi-1-Preview",
+       "text": "This Chinese firm opened API access to a 36-billion-parameter model for robot manipulation and reports 86.5 percent on a LIBERO-Pro 2.0 test, from its own run [25]."
+      },
+      {
+       "t": "URA preprint",
+       "text": "A model pretrained across 61 humanoid designs cut motion-tracking error on Unitree G1 robots by 5 to 21 percent after only 5 to 10 minutes of real practice, according to an arXiv preprint (arXiv:2612.29055) that is not yet peer reviewed [25]."
+      },
+      {
+       "t": "LionsBot",
+       "text": "The Singapore cleaning robot maker raised $84.4 million and says it has more than 8,000 robots in more than 40 countries [25]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "label": "Physics & Quantum",
+   "kicker": "A new estimate lowers the quantum hardware needed to break RSA.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "\"Shor Cuts\" trims the quantum cost of breaking RSA-2048",
+     "paras": [
+      "RSA-2048 is the public-key system behind much of today's secure web traffic. Shor's algorithm could break it on a large, error-corrected quantum computer, and researchers keep lowering the estimate of how large. In a preprint posted this week (arXiv:2612.28634), Alice & Bob and cryptographer Antoine Joux of the CISPA Helmholtz Center cut the requirement from 1,432 logical qubits in a 2025 design to 1,388, or to 1,200 if the machine is allowed to run more often [26]. It is not yet peer reviewed.",
+      "A logical qubit is a reliable qubit built from many error-prone physical ones, so every logical qubit saved removes a large block of hardware. The team used facts about real RSA keys, measured on 300,009 keys from public certificate logs, to shrink the search before the quantum part begins [26]. It also replaced one 33-qubit register with a phase-based method and improved the classical cleanup afterward, which drops the average number of runs from 9.2 to 8.03 [26].",
+      "The other cost is the Toffoli gate, a three-qubit logic gate that is slow and expensive on error-corrected hardware. The fast version needs 690 million per run instead of 713 million, and about 5.54 billion in total instead of 6.56 billion [26]. No quantum computer close to this size exists yet."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "Logical qubits needed to factor RSA-2048",
+     "unit": "logical qubits",
+     "items": [
+      {
+       "label": "2025 design (Gidney)",
+       "value": 1432,
+       "display": "1,432"
+      },
+      {
+       "label": "Shor Cuts, fast",
+       "value": 1388,
+       "display": "1,388"
+      },
+      {
+       "label": "Shor Cuts, compact",
+       "value": 1200,
+       "display": "1,200"
+      }
+     ],
+     "note": "The compact version needs about 44 runs on average instead of about 8 [26]."
+    },
+    {
+     "type": "story",
+     "h": "Microsoft moves its post-quantum deadline up two years",
+     "paras": [
+      "Microsoft now plans to move its critical products and services to hybrid cryptography by the end of 2027, instead of 2029 [27]. Hybrid means pairing a classical algorithm with a new post-quantum one, so data stays safe if either holds. The stated reason is recent findings from AI labs that AI can discover new attacks on the math under classical cryptography [27]. Microsoft also signed a joint statement with Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI and Oracle backing faster adoption, and will publish an updated roadmap in late January 2027 [27]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Webb may have spotted the youngest moons yet",
+     "paras": [
+      "Announced on Dec 10, before this week but not covered here earlier, a study in The Astrophysical Journal Letters reports three possible moons around STORM 58, a young object about 8 times Jupiter's mass in the Orion Nebula's Trapezium Cluster, roughly 1,500 light-years away [28]. The James Webb Space Telescope took about 2,000 infrared images over 36 hours while watching about 40 young planet-sized bodies [28].",
+      "STORM 58 is still hot from its formation, near 2,250 kelvin, so it glows on its own and moons crossing in front of it dim it slightly [28]. The candidates are 3 to 7 times Earth's radius with orbits of under a day to about five days, and would be about a million years old [28]. \"If they are moons, they're big and puffy,\" said Andrew Vanderburg of the Center for Astrophysics [28]. No moon outside the solar system has been confirmed yet, so these need follow-up observations [28]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Quick hits",
+     "items": [
+      {
+       "t": "IceCube-Gen2",
+       "text": "The National Science Foundation awarded $17.5 million on Dec 15 to design a much larger version of the IceCube neutrino detector at the South Pole [17]."
+      },
+      {
+       "t": "NICER retires",
+       "text": "NASA ended science operations of the NICER X-ray telescope on the space station, about six and a half years past its planned mission, and robotic arms stowed it for disposal [17]."
+      },
+      {
+       "t": "UK funding",
+       "text": "IQM was chosen to lead a 14 million pound quantum computing consortium under the UK's ProQure program [29]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & Computing",
+   "kicker": "OpenAI's first chip got an outside efficiency test.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "OpenAI's first chip posts big efficiency numbers in an outside test",
+     "paras": [
+      "SemiAnalysis, an independent research firm, ran OpenAI's in-house Jalapeño accelerator on an agent-style benchmark with an 816-billion-parameter model and compared it with Nvidia's Vera Rubin NVL72 system [8]. At a tight target of about 4.4 seconds per response, Jalapeño delivered 17.1 times the throughput per watt [8]. The gap shrinks as the target relaxes: 3.21 times at about 8 seconds and 1.41 times at about 13 seconds [8].",
+      "The pattern fits the chip's design goal. Fast replies in multistep agent work are limited by moving data between memory and compute, and the chip was built to cut that traffic [8]. Jalapeño was co-developed with Broadcom, carries 216 GiB of HBM4 memory at 15.4 terabytes per second, and is rated at 700 watts, sustaining about 550 watts in testing [9].",
+      "The chips tested were engineering samples supplied by OpenAI, and SemiAnalysis's estimated cost per chip-hour ($1.27 versus $3.61 for Vera Rubin) is a model, not a price list [9, 8]. OpenAI plans limited deployment by the end of 2026 [9]."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "Jalapeño's performance per watt over Vera Rubin, by response-time target",
+     "unit": "times better",
+     "items": [
+      {
+       "label": "about 4.4 s",
+       "value": 17.1,
+       "display": "17.1x"
+      },
+      {
+       "label": "about 8 s",
+       "value": 3.21,
+       "display": "3.21x"
+      },
+      {
+       "label": "about 13 s",
+       "value": 1.41,
+       "display": "1.41x"
+      }
+     ],
+     "note": "SemiAnalysis InferenceX agentic benchmark, as reported by The Neuron [8]."
+    },
+    {
+     "type": "story",
+     "h": "Mistral 5 previews put a 95-billion-parameter model on one GPU",
+     "paras": [
+      "Mistral released open-weight previews of Mistral 5 Nano and Mistral 5 Flash on Dec 17, both pretrained with Nvidia's Nemotron team [30]. Both are mixture-of-experts models, which route each word through only part of the network. Nano has 95 billion parameters but uses 7 billion at a time and runs on one Nvidia H100; Flash has 422 billion with 24 billion active, and both read up to 1 million tokens of text and images [30]. Flash scored 40.4 on the Artificial Analysis Intelligence Index, against 40.6 for DeepSeek's newest model [30]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Google limits its new cyber model to vetted defenders",
+     "paras": [
+      "Google DeepMind introduced Gemini Titanium on Dec 16, a model for finding and fixing software flaws, available only to approved partners such as critical infrastructure operators and allied governments [31]. Google says five outside testers given 48 hours reported more than 100 previously unknown flaws, and its Chrome team found 140 [31]. PPC Land notes the announcement cites no independent reproduction of its benchmark results [32]. The access limits make sense, since a model that finds holes for defenders could also find them for attackers."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Quick hits",
+     "items": [
+      {
+       "t": "DeepSeek on Huawei chips",
+       "text": "DeepSeek said for the first time that a model, V4.1 Flash 1214, was trained on a mix of Nvidia and Huawei accelerators, and that it solves 65.3 percent of an internal test of writing code for Huawei's Ascend 950DT chip [33]."
+      },
+      {
+       "t": "AlphaFold Kinome",
+       "text": "Released on Dec 10, it ranks which kinase enzymes switch on 548,045 protein sites across humans and five model organisms, 154.7 million predictions in all [34]. In held-out tests the correct kinase had a median rank of 12, against 33 for an older method, per a preprint under review [34]. The data are free for noncommercial use; code and weights come later [35]."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does it mean when a nuclear reactor goes critical?",
+   "options": [
+    "It has overheated",
+    "Each fission triggers on average one more, so the chain reaction sustains itself",
+    "It has reached full electrical output",
+    "Its fuel is used up"
+   ],
+   "a": 1,
+   "why": "Criticality is a steady, self-sustaining chain reaction. Kaleidos reached it at essentially zero power [19]."
+  },
+  {
+   "q": "Which band did the FCC propose to prepare for a licensed auction?",
+   "options": [
+    "3.7 to 3.98 GHz",
+    "5.9 to 7.1 GHz",
+    "7.125 to 7.4 GHz",
+    "37 to 40 GHz"
+   ],
+   "a": 2,
+   "why": "The proposal covers 275 MHz between 7125 and 7400 MHz [3]."
+  },
+  {
+   "q": "Roughly how much larger is Taijing 6's antenna area than a 14 square meter foreign SAR antenna, in gain terms?",
+   "options": [
+    "About 0.3 dB",
+    "About 3.3 dB",
+    "About 13 dB",
+    "About 33 dB"
+   ],
+   "a": 1,
+   "why": "Gain scales with area, and 10 log10(30/14) is about 3.3 dB [5]."
+  },
+  {
+   "q": "How many satellites are in Iridium's constellation?",
+   "options": [
+    "24",
+    "66",
+    "180",
+    "11,000"
+   ],
+   "a": 1,
+   "why": "Iridium runs 66 cross-linked satellites in low Earth orbit [6]."
+  },
+  {
+   "q": "What is the main weakness of the Stanford and SLAC lithium-sulfur cells?",
+   "options": [
+    "Low energy density",
+    "Cycle life of about 500 cycles",
+    "They need nickel",
+    "They cannot charge above 0 degrees"
+   ],
+   "a": 1,
+   "why": "They lose about 20 percent of capacity after roughly 500 cycles [20]."
+  },
+  {
+   "q": "In the Shor Cuts preprint, what is the smallest number of logical qubits for factoring RSA-2048?",
+   "options": [
+    "98",
+    "1,200",
+    "6,808",
+    "22,593"
+   ],
+   "a": 1,
+   "why": "The compact version needs 1,200 logical qubits at the cost of more runs [26]."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "First criticality for Kaleidos microreactor",
+   "publisher": "World Nuclear News",
+   "date": "Dec 17, 2026",
+   "url": "https://world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor"
+  },
+  {
+   "n": 2,
+   "title": "MARVEL microreactor goes critical",
+   "publisher": "American Nuclear Society, Nuclear Newswire",
+   "date": "Dec 18, 2026",
+   "url": "https://www.ans.org/news/2026-12-18/article-8677/marvel-microreactor-goes-critical/"
+  },
+  {
+   "n": 3,
+   "title": "FCC Launches Proceeding to Prepare 7 GHz Band for Auction, Proposing 275 Megahertz for Commercial Bidding",
+   "publisher": "GSM Global",
+   "date": "Dec 17, 2026",
+   "url": "https://gsmglobalnews.com/article/d20261217-rt0905-fcc7ghz1.html"
+  },
+  {
+   "n": 4,
+   "title": "FCC Advances 7 GHz Auction, Satellite Reciprocity Proposals",
+   "publisher": "Broadband Breakfast",
+   "date": "Dec 17, 2026",
+   "url": "https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals/"
+  },
+  {
+   "n": 5,
+   "title": "China launches satellite with world's largest space umbrella antenna",
+   "publisher": "China Daily",
+   "date": "Dec 16, 2026",
+   "url": "https://www.chinadaily.com.cn/a/202612/16/WS6b228d3be4b03ebf851a2b34.html"
+  },
+  {
+   "n": 6,
+   "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company (press release, SEC Exhibit 99.1)",
+   "publisher": "Rocket Lab",
+   "date": "Dec 17, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm"
+  },
+  {
+   "n": 7,
+   "title": "China's HH70 fusion reactor shatters world record with 5.5-hour plasma run",
+   "publisher": "Interesting Engineering",
+   "date": "Dec 13, 2026",
+   "url": "https://interestingengineering.com/energy/china-fusion-reactor-sets-world-record"
+  },
+  {
+   "n": 8,
+   "title": "OpenAI Jalapeño Chip Beats NVIDIA by Up to 17x Per Watt",
+   "publisher": "The Neuron",
+   "date": "Dec 16, 2026",
+   "url": "https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/"
+  },
+  {
+   "n": 9,
+   "title": "OpenAI's Jalapeño chip reportedly hits up to 17x Nvidia Vera Rubin's performance per watt, SemiAnalysis says",
+   "publisher": "Crypto Briefing",
+   "date": "Dec 15, 2026",
+   "url": "https://cryptobriefing.com/openai-jalapeno-chip-nvidia-vera-rubin-semianalysis/"
+  },
+  {
+   "n": 10,
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "publisher": "TechCrunch",
+   "date": "Dec 17, 2026",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+  },
+  {
+   "n": 11,
+   "title": "FCC Adopts 'Light Licensing' Framework for Spectrum Sharing: One Nationwide License, Then Register Each Site",
+   "publisher": "GSM Global",
+   "date": "Dec 17, 2026",
+   "url": "https://gsmglobalnews.com/article/d20261217-rt0905-fcclight1.html"
+  },
+  {
+   "n": 12,
+   "title": "FCC Approves New Framework for Spectrum Sharing, Reviews Foreign Market Reciprocity",
+   "publisher": "Via Satellite",
+   "date": "Dec 17, 2026",
+   "url": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/"
+  },
+  {
+   "n": 13,
+   "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
+   "publisher": "Breaking Defense",
+   "date": "Dec 17, 2026",
+   "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/"
+  },
+  {
+   "n": 14,
+   "title": "SpaceX will try to catch both Starship stages on Sunday, December 20",
+   "publisher": "Interesting Engineering",
+   "date": "Dec 15, 2026",
+   "url": "https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch"
+  },
+  {
+   "n": 15,
+   "title": "How to Watch SpaceX Retry the Starship Double Catch on Flight 16",
+   "publisher": "Gizmodo",
+   "date": "Dec 18, 2026",
+   "url": "https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162"
+  },
+  {
+   "n": 16,
+   "title": "Congress Sends NASA Moon Base Bill to Trump",
+   "publisher": "The Ace of Space (Substack)",
+   "date": "Dec 20, 2026",
+   "url": "https://theaceofspace.substack.com/p/congress-sends-nasa-moon-base-bill"
+  },
+  {
+   "n": 17,
+   "title": "Space weekly recap, December 12 - December 18, 2026: Key stories you may have missed",
+   "publisher": "Starlust",
+   "date": "Dec 18, 2026",
+   "url": "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/"
+  },
+  {
+   "n": 18,
+   "title": "New Nuclear (news listing)",
+   "publisher": "World Nuclear News",
+   "date": "Dec 14 to 18, 2026",
+   "url": "https://world-nuclear-news.org/new-nuclear"
+  },
+  {
+   "n": 19,
+   "title": "12/16/2026 The Power and Data Brief",
+   "publisher": "Jeff A. Pierson (Substack)",
+   "date": "Dec 17, 2026",
+   "url": "https://jeffapierson.substack.com/p/12162026-the-power-and-data-brief"
+  },
+  {
+   "n": 20,
+   "title": "Researchers increase energy density of solid-state lithium-sulphur batteries",
+   "publisher": "electrive.com",
+   "date": "Dec 11, 2026",
+   "url": "https://www.electrive.com/2026/12/11/researchers-increase-energy-density-of-solid-state-lithium-sulphur-batteries/"
+  },
+  {
+   "n": 21,
+   "title": "Battery breakthrough could reduce costs by up to 50 per cent and pave the way for much lighter EVs",
+   "publisher": "WhichCar",
+   "date": "Dec 19, 2026",
+   "url": "https://www.whichcar.com.au/news/battery-breakthrough-solid-state-sulphur-cheaper-lighter"
+  },
+  {
+   "n": 22,
+   "title": "New nuclear reactor in China connects to grid as world's largest buildout advances",
+   "publisher": "South China Morning Post",
+   "date": "Dec 14, 2026",
+   "url": "https://scmp.com/economy/china-economy/article/3377978/new-nuclear-reactor-china-connects-grid-worlds-largest-buildout-advances"
+  },
+  {
+   "n": 23,
+   "title": "Nuclear Newswire (news listing)",
+   "publisher": "American Nuclear Society",
+   "date": "Dec 14 to 18, 2026",
+   "url": "https://www.ans.org/news/"
+  },
+  {
+   "n": 24,
+   "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+   "publisher": "Agility Robotics via GlobeNewswire (Finviz)",
+   "date": "Dec 16, 2026",
+   "url": "https://finviz.com/news/434413/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai"
+  },
+  {
+   "n": 25,
+   "title": "Daily Physical AI Signal: China Sets Humanoid Standards Targets While Robot Models Run Longer Tasks",
+   "publisher": "Ken Huang, Agentic AI (Substack)",
+   "date": "Dec 19, 2026",
+   "url": "https://kenhuangus.substack.com/p/daily-physical-ai-signal-china-sets"
+  },
+  {
+   "n": 26,
+   "title": "Alice & Bob's \"Shor Cuts\" Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048",
+   "publisher": "Quantum Computing Report",
+   "date": "Dec 19, 2026",
+   "url": "https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/"
+  },
+  {
+   "n": 27,
+   "title": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats",
+   "publisher": "Quantum Computing Report",
+   "date": "Dec 19, 2026",
+   "url": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/"
+  },
+  {
+   "n": 28,
+   "title": "James Webb Spots Three Possible Newborn Moons That Could Reveal Earth's Earliest Secrets",
+   "publisher": "The Daily Galaxy",
+   "date": "Dec 10, 2026",
+   "url": "https://dailygalaxy.com/2026/12/james-webb-spots-three-newborn-moons/"
+  },
+  {
+   "n": 29,
+   "title": "Daily Quantum Update for Tuesday, December 15, 2026",
+   "publisher": "Sutor Group (Substack)",
+   "date": "Dec 15, 2026",
+   "url": "https://drbobsutor.substack.com/p/daily-quantum-update-for-tuesday-407"
+  },
+  {
+   "n": 30,
+   "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
+   "publisher": "The Next Web",
+   "date": "Dec 17, 2026",
+   "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+  },
+  {
+   "n": 31,
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "publisher": "Google (The Keyword)",
+   "date": "Dec 16, 2026",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "n": 32,
+   "title": "Five testers, 48 hours, 100+ zero-days: Google rations Gemini Titanium",
+   "publisher": "PPC Land",
+   "date": "Dec 17, 2026",
+   "url": "https://ppc.land/five-testers-48-hours-100-zero-days-google-rations-gemini-titanium/"
+  },
+  {
+   "n": 33,
+   "title": "DeepSeek AI trains on Huawei Ascend chips for the first time as China cuts its Nvidia reliance",
+   "publisher": "Notebookcheck",
+   "date": "Dec 15, 2026",
+   "url": "https://notebookcheck.net/DeepSeek-AI-trains-on-Huawei-Ascend-chips-for-the-first-time-as-China-cuts-its-Nvidia-reliance.1479776.0.html"
+  },
+  {
+   "n": 34,
+   "title": "Google DeepMind releases 154.7 million AlphaFold Kinome predictions",
+   "publisher": "R&D World",
+   "date": "Dec 15, 2026",
+   "url": "https://www.rdworldonline.com/google-deepmind-alphafold-kinome-kinase-predictions/"
+  },
+  {
+   "n": 35,
+   "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+   "publisher": "MarkTechPost",
+   "date": "Dec 13, 2026",
+   "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+  },
+  {
+   "n": 36,
+   "title": "News (Dec 17 to 19, 2026 listings)",
+   "publisher": "Quantum Computing Report",
+   "date": "Dec 19, 2026",
+   "url": "https://quantumcomputingreport.com/news/"
+  },
+  {
+   "n": 37,
+   "title": "LONGi Breaks World Record to 35.5% for Crystalline Silicon-Perovskite Tandem Solar Cell Efficiency (checked: July 2026 result, not this week)",
+   "publisher": "LONGi",
+   "date": "Jul 2026",
+   "url": "https://www.longi.com/us/news/longi-breaks-world-record-for-crystalline-silicon-perovskite-tandem-solar-cell-efficiency/"
+  },
+  {
+   "n": 38,
+   "title": "Highest Efficiency Solar Cells: Perovskite Solar Cells (2026 Update)",
+   "publisher": "Fluxim",
+   "date": "Nov 12, 2026",
+   "url": "https://www.fluxim.com/research-blogs/perovskite-silicon-tandem-pv-record-updates"
+  },
+  {
+   "n": 39,
+   "title": "Wireless communications breakthrough: a deployable phased-array transceiver for small satellites (checked: September 2026 release, not this week)",
+   "publisher": "Institute of Science Tokyo via EurekAlert!",
+   "date": "Sep 15, 2026",
+   "url": "https://www.eurekalert.org/news-releases/1144085"
+  }
+ ]
+}

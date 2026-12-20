@@ -1,3 +1,22 @@
 {
-  "issues": []
+  "issues": [
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "weekOf": "Dec 13 to 19, 2026",
+      "title": "Two new American reactors go critical in Idaho, a day apart",
+      "dek": "Radiant's Kaleidos and the government's MARVEL microreactor both started their first chain reactions this week. The FCC also set up 275 MHz of new 6G spectrum, and Rocket Lab now owns Iridium.",
+      "accent": "#1f4e9c",
+      "minutes": 20,
+      "bullets": [
+        "Two microreactors go critical in Idaho",
+        "FCC readies 7 GHz band for 6G",
+        "Record umbrella radar antenna in orbit",
+        "Rocket Lab completes Iridium purchase",
+        "HH70 tokamak runs 5.5 hours",
+        "OpenAI chip tops Vera Rubin per watt"
+      ],
+      "file": "science/2026-12-20.json"
+    }
+  ]
 }
