@@ -1,0 +1,561 @@
+{
+ "id": "2026-12-21",
+ "date": "2026-12-21",
+ "title": "The Missing Seven",
+ "dek": "In 1939 a crew in Veracruz dug up half a stone with a date carved on it, and the first number was broken off. Working it out rewrote the history of the calendar that, 14 years ago today, was supposed to end the world.",
+ "yearLabel": "32 BCE to 2012",
+ "year": -32,
+ "region": "Central and South America and the Caribbean",
+ "place": "Tres Zapotes, Veracruz, Mexico",
+ "themes": [
+  "Influential people",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#0f6b63",
+ "accent2": "#9a5316",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='stelac-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='240' fill='url(#stelac-sky)'/>\n<circle class='glow' cx='92' cy='74' r='22' opacity='.9'/><circle class='glow' cx='92' cy='74' r='36' opacity='.18'/>\n<path class='far' d='M0 142 C40 124 80 120 118 128 C150 96 176 92 196 98 C222 104 236 126 262 130 C310 118 360 122 400 134 V200 H0 Z'/>\n<path class='house' d='M0 170 C30 150 60 158 90 152 C130 146 170 158 210 154 C260 148 320 158 400 148 V240 H0 Z'/>\n<path class='wood' d='M25 196 Q30 140.0 32 84 L36 84 Q35 140.0 33 196 Z'/><g class='fg'><path d='M34 84 Q15 78 -3 93 Q17 92 34 84 Z'/><path d='M34 84 Q19 68 3 71 Q20 81 34 84 Z'/><path d='M34 84 Q30 61 25 58 Q30 74 34 84 Z'/><path d='M34 84 Q43 62 52 60 Q42 75 34 84 Z'/><path d='M34 84 Q53 71 71 77 Q51 84 34 84 Z'/><path d='M34 84 Q52 83 69 102 Q50 96 34 84 Z'/><path d='M34 84 Q23 87 12 110 Q24 100 34 84 Z'/></g><path class='wood' d='M353 190 Q358 126.0 360 62 L364 62 Q363 126.0 361 190 Z'/><g class='fg'><path d='M362 62 Q341 56 320 72 Q343 71 362 62 Z'/><path d='M362 62 Q344 43 327 47 Q346 58 362 62 Z'/><path d='M362 62 Q357 36 352 32 Q358 51 362 62 Z'/><path d='M362 62 Q372 37 382 34 Q371 52 362 62 Z'/><path d='M362 62 Q383 47 404 54 Q381 62 362 62 Z'/><path d='M362 62 Q382 61 402 82 Q380 76 362 62 Z'/><path d='M362 62 Q350 66 337 92 Q351 81 362 62 Z'/></g><path class='wood' d='M315 178 Q320 137.0 322 96 L326 96 Q325 137.0 323 178 Z'/><g class='fg'><path d='M324 96 Q310 92 297 102 Q312 102 324 96 Z'/><path d='M324 96 Q313 84 302 86 Q314 94 324 96 Z'/><path d='M324 96 Q321 79 318 77 Q321 89 324 96 Z'/><path d='M324 96 Q330 80 337 78 Q330 90 324 96 Z'/><path d='M324 96 Q338 86 351 91 Q336 96 324 96 Z'/><path d='M324 96 Q337 95 350 109 Q336 105 324 96 Z'/><path d='M324 96 Q316 98 308 115 Q317 108 324 96 Z'/></g><path class='fg' d='M0 190 C70 178 120 184 160 190 L176 214 H292 L306 188 C340 180 370 184 400 180 V240 H0 Z'/>\n<path class='wood' d='M160 190 L176 214 H292 L306 188 L298 188 L284 206 H184 L170 190 Z'/>\n<path class='smoke2' d='M196 212 L198 92 L212 84 L226 90 L238 80 L252 88 L266 84 L272 94 L274 212 Z'/>\n<path class='smoke' d='M262 88 L266 84 L272 94 L274 212 L264 212 Z' opacity='.55'/>\n<circle class='ink' cx='231.0' cy='98.4' r='2.4'/><rect class='ink' x='214.0' y='103.4' width='34' height='3.6' rx='1.5'/><rect class='ink' x='214.0' y='109.6' width='34' height='3.6' rx='1.5'/><rect class='ink' x='214.0' y='115.8' width='34' height='3.6' rx='1.5'/><circle class='ink' cx='231.0' cy='129.4' r='2.4'/><rect class='ink' x='214.0' y='134.4' width='34' height='3.6' rx='1.5'/><circle class='ink' cx='231.0' cy='148.0' r='2.4'/><rect class='ink' x='214.0' y='153.0' width='34' height='3.6' rx='1.5'/><rect class='ink' x='214.0' y='159.2' width='34' height='3.6' rx='1.5'/><rect class='ink' x='214.0' y='165.4' width='34' height='3.6' rx='1.5'/><circle class='ink' cx='222.5' cy='179.0' r='2.4'/><circle class='ink' cx='231.0' cy='179.0' r='2.4'/><circle class='ink' cx='239.5' cy='179.0' r='2.4'/><rect class='ink' x='214.0' y='184.0' width='34' height='3.6' rx='1.5'/><rect class='ink' x='214.0' y='190.2' width='34' height='3.6' rx='1.5'/><rect class='ink' x='214.0' y='196.4' width='34' height='3.6' rx='1.5'/><g transform='translate(158 186) scale(1 1)'><path class='acc' d='M-16 30 C-18 10 -8 -4 4 -4 C12 -4 14 4 12 12 L12 30 Z'/><circle class='ink' cx='10' cy='-13' r='8'/><path class='glow' d='M-4 -17 Q10 -23 24 -17 L18 -20 Q14 -30 6 -29 Q1 -27 1 -20 Z'/><path class='acc' d='M4 2 L28 4 L29 8 L4 12 Z'/><circle class='ink' cx='30' cy='6' r='3'/></g><g transform='translate(312 184) scale(-1 1)'><path class='acc2' d='M-16 30 C-18 10 -8 -4 4 -4 C12 -4 14 4 12 12 L12 30 Z'/><circle class='ink' cx='10' cy='-13' r='8'/><path class='glow' d='M-4 -17 Q10 -23 24 -17 L18 -20 Q14 -30 6 -29 Q1 -27 1 -20 Z'/><path class='acc2' d='M4 2 L28 4 L29 8 L4 12 Z'/><circle class='ink' cx='30' cy='6' r='3'/></g><g transform='translate(120 198) scale(1 1)'><path class='house2' d='M-16 30 C-18 10 -8 -4 4 -4 C12 -4 14 4 12 12 L12 30 Z'/><circle class='ink' cx='10' cy='-13' r='8'/><path class='glow' d='M-4 -17 Q10 -23 24 -17 L18 -20 Q14 -30 6 -29 Q1 -27 1 -20 Z'/><path class='house2' d='M4 2 L28 4 L29 8 L4 12 Z'/><circle class='ink' cx='30' cy='6' r='3'/></g><rect class='wood' x='346' y='150' width='4' height='56' rx='2' transform='rotate(14 348 178)'/><path class='ink' d='M329 200 l14 4 l-6 16 q-12 -3 -11 -9 Z'/><path class='fg' d='M0 226 Q100 216 200 224 T400 220 V240 H0 Z'/></svg>",
+ "heroAlt": "Illustration: workers in straw hats kneel in a pit around a broken stone slab carved with rows of bars and dots, with palms and a low mound behind them.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "32 BCE",
+     "l": "date carved on Stela C"
+    },
+    {
+     "v": "144,000",
+     "l": "days in one b'ak'tun, the largest place in the count"
+    },
+    {
+     "v": "30+",
+     "l": "years before the missing top half proved the reading"
+    },
+    {
+     "v": "1,872,000",
+     "l": "days in the cycle that ended on December 21, 2012"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Numbers in the mud",
+   "paras": [
+    "On the morning of January 16, 1939, a crew of twelve men from the hamlet of Tres Zapotes, in the wet lowlands of Veracruz, Mexico, were levering a slab of basalt out of the ground with wooden poles. The dig belonged to the Smithsonian and the National Geographic Society. Its leader, **Matthew Stirling**, had come for a giant stone head that he had first seen the year before, after eight hours on horseback.",
+    "The slab was the bottom half of a broken monument, carved on one side. Stirling asked the crew to clear the back. Several of them were on their knees in the pit when one called out in Spanish. Stirling later gave the words as *\"Chief! Here are numbers!\"* The accounts used for this lesson don't record the man's name.",
+    "The numbers were rows of bars and dots, running down the slab in a column. A dot is one and a bar is five. Read from the top, the surviving part said 16, 6, 16, 18. Above the 16 the stone was snapped off, and the number that mattered most had gone with it."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: where the early dates turn up",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'><rect class='mwater' width='360' height='440'/><path class='mland coast' d='M-6 31 6 44 19 85 26 99 52 122 62 146 71 162 97 167 107 180 117 182 146 173 172 167 201 172 220 165 237 143 243 124 245 99 253 82 272 75 318 65 356 66 363 85 343 112 340 136 330 173 318 173 314 201 314 231 295 258 318 265 340 262 373 258 L373 374 343 359 330 352 292 345 259 332 227 325 188 306 136 258 117 248 91 248 58 265 32 257 -6 245 Z' stroke-linejoin='round'/><text class='lbl-w' x='170' y='92' text-anchor='middle'>Gulf of Mexico</text><text class='lbl-w' x='96' y='330' text-anchor='middle'>Pacific Ocean</text><text class='lbl-p' x='300' y='112' text-anchor='middle'>YUCATÁN</text><text class='lbl' x='70' y='174' text-anchor='end'>Tres Zapotes</text><text class='lbl' x='262' y='198' text-anchor='start'>Tikal</text><text class='lbl' x='128' y='232' text-anchor='end'>Chiapa de Corzo</text><text class='lbl' x='196' y='325' text-anchor='middle'>Takalik Abaj</text><g class='compass'><path d='M336 22 L342 40 L336 36 L330 40 Z'/><text class='lbl' x='336' y='16' text-anchor='middle'>N</text></g><g class='compass'><path d='M16 414 H77 V417 H16 Z'/></g><text class='lbl' x='16' y='407'>200 km (approx.)</text><g class='pin'><circle cx='162' cy='231' r='8'/><text x='162' y='235' text-anchor='middle'>2</text></g><g class='pin'><circle cx='202' cy='302' r='8'/><text x='202' y='305' text-anchor='middle'>3</text></g><g class='pin'><circle cx='272' cy='214' r='8'/><text x='272' y='217' text-anchor='middle'>4</text></g><g class='pin'><circle cx='174' cy='199' r='8'/><text x='174' y='202' text-anchor='middle'>5</text></g><g class='pin'><circle cx='194' cy='205' r='8'/><text x='194' y='209' text-anchor='middle'>6</text></g><g class='pin'><circle cx='228' cy='296' r='8'/><text x='228' y='300' text-anchor='middle'>7</text></g><g class='pin pin-acc'><circle cx='83' cy='171' r='8'/><text x='83' y='175' text-anchor='middle'>1</text></g></svg>",
+   "caption": "Southern Mexico and northern Central America, roughly to scale and without modern borders. The oldest surviving Long Count dates cluster in the west and along the Pacific slope, outside the later heartland of the great Maya cities.",
+   "legend": [
+    "Tres Zapotes: Stela C, 32 BCE",
+    "Chiapa de Corzo: a fragment usually read as 36 BCE",
+    "Takalik Abaj: early, badly worn dates",
+    "Tikal: Stela 29, 292 CE, and the 2012 party",
+    "Tortuguero: Monument 6, the source of the 2012 story",
+    "Palenque: a text that looks ahead to the year 4772",
+    "Iximche: state \"New Dawn\" ceremonies in December 2012"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A clock with five hands",
+   "paras": [
+    "People across ancient Mexico and Central America kept a 260-day count, made by pairing the numbers 1 to 13 with 20 named days, alongside a 365-day year. Together the two repeat only after 52 years. That covers most of a lifetime, but it can't tell your grandfather's 6 Etz'nab from yours.",
+    "The **Long Count** fixed that by counting every day from a single starting point: August 11, 3114 BCE, in the usual conversion. It works like a car's odometer in base 20, with one adjustment. A *k'in* is one day and 20 of those make a *winal*. It then takes 18 winals to make a *tun* of 360 days, which keeps it near the length of a year. After that it is twenties again: 7,200 days in a *k'atun*, 144,000 in a *b'ak'tun*. Later Maya scribes wrote an empty place with a shell sign, one of the earliest known uses of zero.",
+    "Who invented it is an open question. The system is famous as Maya, yet the oldest dates come from places like Tres Zapotes and Chiapa de Corzo, where the carving style is called epi-Olmec, after the older Olmec culture of the Gulf Coast. Many of the earliest inscriptions are damaged and can be read more than one way."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "What the crew found, and what was missing",
+   "svg": "<svg viewBox='0 0 360 400' xmlns='http://www.w3.org/2000/svg'><rect class='mland' width='360' height='400' rx='6'/><path class='zone' d='M34 90 L36 22 L58 14 L112 16 L140 24 L142 86 L120 98 L104 86 L84 100 L62 86 Z'/><path class='far' d='M34 96 L62 92 L84 106 L104 92 L120 104 L142 92 L146 384 L30 384 Z' fill-opacity='.55'/><g class='compass'><path d='M77.2 41.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M91.2 41.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M60.0 49.6 h56 v6 h-56 Z'/></g><text class='lbl-p' x='164' y='48'>7 b'ak'tun</text><text class='lbl' x='164' y='64'>7 × 144,000 = 1,008,000 days</text><g class='compass'><path d='M84.2 119.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M60.0 127.6 h56 v6 h-56 Z'/><path d='M60.0 137.6 h56 v6 h-56 Z'/><path d='M60.0 147.6 h56 v6 h-56 Z'/></g><text class='lbl-p' x='164' y='126'>16 k'atun</text><text class='lbl' x='164' y='142'>16 × 7,200 = 115,200 days</text><g class='compass'><path d='M84.2 177.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M60.0 185.6 h56 v6 h-56 Z'/></g><text class='lbl-p' x='164' y='184'>6 tun</text><text class='lbl' x='164' y='200'>6 × 360 = 2,160 days</text><g class='compass'><path d='M84.2 221.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M60.0 229.6 h56 v6 h-56 Z'/><path d='M60.0 239.6 h56 v6 h-56 Z'/><path d='M60.0 249.6 h56 v6 h-56 Z'/></g><text class='lbl-p' x='164' y='228'>16 winal</text><text class='lbl' x='164' y='244'>16 × 20 = 320 days</text><g class='compass'><path d='M70.2 279.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M84.2 279.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M98.2 279.8 a3.8 3.8 0 1 0 7.6 0 a3.8 3.8 0 1 0 -7.6 0 Z'/><path d='M60.0 287.6 h56 v6 h-56 Z'/><path d='M60.0 297.6 h56 v6 h-56 Z'/><path d='M60.0 307.6 h56 v6 h-56 Z'/></g><text class='lbl-p' x='164' y='286'>18 k'in</text><text class='lbl' x='164' y='302'>18 × 1 = 18 days</text><g class='compass'><path d='M58.8 341.2 a3.2 3.2 0 1 0 6.4 0 a3.2 3.2 0 1 0 -6.4 0 Z'/><path d='M47.0 347.9 h30 v5 h-30 Z'/><path d='M88 332 h34 v30 h-34 Z'/></g><path class='mland' d='M94 338 L116 356 L113 359 L91 341 Z M116 338 L94 356 L97 359 L119 341 Z'/><text class='lbl-p' x='164' y='348'>6 Etz'nab</text><text class='lbl' x='164' y='364'>day name in the 260-day count</text><text class='lbl' x='164' y='78'>(missing in 1939)</text></svg>",
+   "caption": "A simplified diagram of the date on Stela C. The dashed piece at the top is the half that was missing in 1939. The real carving is more weathered, and the day sign here is a schematic stand-in."
+  },
+  {
+   "type": "decision",
+   "h": "You're reading the broken stone",
+   "prompt": "The date says something, 16, 6, 16, 18. If the lost number is an 8, the stone dates to 363 CE and fits everything experts believe. If it's a 7, the date is 32 BCE, older than any dated Maya monument known, and far west of any Maya city. What do you report?",
+   "options": [
+    {
+     "label": "Say 8, the date that fits",
+     "result": "It would have started no arguments. It would also have been wrong."
+    },
+    {
+     "label": "Say the date can't be recovered",
+     "result": "That sounds careful, but it throws away a clue that is still on the stone."
+    },
+    {
+     "label": "Look for something else on the stone to test it",
+     "result": "This is what the Stirlings did. The last sign in the column was the key."
+    }
+   ],
+   "reveal": "Below the numbers was one more: a 6, attached to a day sign. In his 1940 report Matthew Stirling read it as the day 6 Etz'nab and pointed out that only a 7 in the broken place would produce it. The working is often credited to his wife and expedition partner, **Marion Stirling**, who ran the camp's books and its field laboratory. Matthew called her his \"co-explorer, co-author and general co-ordinator.\" Accounts differ on how to split the credit between them."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: a check digit from 32 BCE",
+   "intro": "The 260-day count runs independently of the Long Count, so it works like the check digit on a barcode. Let b be the missing b'ak'tun number and N the total days since the start. Day 0 of the count is 4 Ajaw.",
+   "lines": [
+    "Readable part: 16 × 7,200 + 6 × 360 + 16 × 20 + 18 = 115,200 + 2,160 + 320 + 18 = 117,698",
+    "So N = 144,000b + 117,698",
+    "Day name: it cycles every 20, and 144,000 mod 20 = 0, so b can't change it. 117,698 mod 20 = 18, and the 18th name after Ajaw is Etz'nab. This matches the stone.",
+    "Day number = ((N + 3) mod 13) + 1. The +3 makes N = 0 give 4.",
+    "144,000 mod 13 = 12, which is the same as −1. (117,698 + 3) mod 13 = 12.",
+    "Day number = ((12 − b) mod 13) + 1. We need 6, so (12 − b) mod 13 = 5, giving b = 7. (b = 8 would give 5 Etz'nab.)",
+    "N = 7 × 144,000 + 117,698 = 1,125,698 days",
+    "Add the correlation constant 584,283: Julian Day 1,709,981 = September 3, 32 BCE (Julian calendar), or September 1 in the Gregorian calendar run backward"
+   ],
+   "note": "Assumptions: the 6 and the four readable numbers are read correctly, and the standard GMT correlation (584,283) holds. The next b that also works is 7 + 13 = 20, about 5,125 years later, so 7 is the only sensible answer. The same constant takes 13 × 144,000 = 1,872,000 days to Julian Day 2,456,283, which is December 21, 2012."
+  },
+  {
+   "type": "text",
+   "h": "Thirty years of doubt",
+   "paras": [
+    "Few specialists believed it. A date of 32 BCE, about a year before the Battle of Actium on the other side of the world, implied that people on the Gulf Coast were writing dates in stone more than three centuries before the oldest securely dated monument at Tikal. It was easier to suppose the Stirlings had misread a worn stone.",
+    "Then a farmer turned up a carved fragment in the Tres Zapotes area. The archaeologist Michael Tellenbach saw it in March 1971, when it was being kept in the village jail. Sources give different years for the discovery (1969, 1970 and 1972 all appear), and Tellenbach himself said only that it was probably the lost top of Stela C. The piece carried the missing number, a bar and two dots, which makes 7."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-21/copan-broken-idol-1844.jpg",
+   "caption": "A broken Maya stela at Copán, in Honduras, drawn by Frederick Catherwood and published in 1844. His pictures, made with the writer John Lloyd Stephens, showed many readers abroad for the first time that these ruins were covered in writing.",
+   "credit": "Frederick Catherwood, 1844, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Broken_Idol_at_Copan_by_Frederick_Catherwood.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The librarian and the newspaperman",
+   "paras": [
+    "The Stirlings could do that arithmetic only because two unlikely people had already worked out the rules. In 1880 **Ernst Förstemann**, a librarian in Dresden with a taste for mathematics, published a facsimile of a Maya book in his care, one of only a handful to survive. Spanish priests had burned many others. The Dresden Codex is a strip of fig-bark paper about 3.5 metres long, folded like an accordion and crowded with tables that track Venus and predict eclipses. Working from the numbers alone, Förstemann figured out the base-20 system and the long tally of days."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-21/dresden-codex-humboldt-1810.jpg",
+   "wide": true,
+   "caption": "Five pages of the Dresden Codex as printed by Alexander von Humboldt in 1810, 70 years before Förstemann's edition. The columns of bars and dots are numbers, and the oval shells are zeros. Swipe to see the whole strip.",
+   "credit": "Alexander von Humboldt, 1810, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Humboldt_1810_pp_47_48_50_51_52.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-21/forstemann-portrait.jpg",
+   "caption": "Ernst Förstemann, head of the Royal Library in Dresden, painted by Julius Scholtz (died 1893).",
+   "credit": "Julius Scholtz, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Scholtz-F%C3%B6rstemann.jpg"
+  },
+  {
+   "type": "text",
+   "h": "",
+   "paras": [
+    "The second was **Joseph Goodman**, who had edited the Territorial Enterprise in Nevada and in 1862 hired a young reporter named Samuel Clemens, later Mark Twain. After selling the paper Goodman grew raisins near Fresno, California, and spent about twelve years on Maya inscriptions. In 1905 he proposed how to line up the Long Count with the European calendar. Two later scholars, Juan Martínez Hernández and J. Eric S. Thompson, refined it, and their initials make up its name: GMT.",
+    "It was an estimate for a long time, and rival proposals moved dates by centuries. In 2013 a team led by Douglas Kennett tested it. They took a carved wooden lintel from Temple I at Tikal, whose inscription dates it to about 695 to 712 under GMT, and radiocarbon-dated a sequence of its growth layers. The answer was 658 to 696. GMT was the only major proposal that fit. (A version two days off, using 584,285, still has supporters.)"
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-21/dresden-codex-numbers.jpg",
+   "caption": "A detail from page 9 of the Dresden Codex, with bar-and-dot numbers in red and black. The book was probably made in Yucatán. Estimates of its date run from about 1200 to the 1400s.",
+   "credit": "Dresden Codex, unknown Maya scribes, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Dresden_Codex_p09.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The day the odometer rolled",
+   "paras": [
+    "Apply the same rules to 13.0.0.0.0 and you land on December 21, 2012. For ancient scribes this was a big round number, the same one that marked the start of the current creation. For the rest of the world it became something else. Films, paperbacks and websites announced an apocalypse. An Ipsos poll for Reuters that spring asked 16,262 people in 21 countries, and one in ten agreed that the Maya calendar marked the end of the world."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "Who thought the calendar marked the end?",
+   "unit": "% agreeing, March 2012",
+   "items": [
+    {
+     "label": "China",
+     "value": 20
+    },
+    {
+     "label": "Mexico",
+     "value": 13
+    },
+    {
+     "label": "Russia",
+     "value": 13
+    },
+    {
+     "label": "Japan",
+     "value": 13
+    },
+    {
+     "label": "United States",
+     "value": 12
+    },
+    {
+     "label": "All 21 countries",
+     "value": 10
+    },
+    {
+     "label": "Great Britain",
+     "value": 7
+    },
+    {
+     "label": "Germany",
+     "value": 4
+    }
+   ],
+   "note": "Ipsos Global Advisor for Reuters, fielded March 6 to 20, 2012. Selected countries. Statement: the Mayan calendar, \"which some say 'ends' in 2012, marks the end of the world.\""
+  },
+  {
+   "type": "myth",
+   "claim": "The Maya predicted that the world would end on December 21, 2012.",
+   "verdict": "No known Maya text says so",
+   "text": "The story leaned on Tortuguero Monument 6, a damaged stone whose largest known fragment is in the Metropolitan Museum in New York. James Doyle, writing for the museum, explains that its main subject is the dedication of a building on January 11, 669. The carver mentioned the far-off 13th b'ak'tun to place that local event in a grand span of time. A text at Palenque does something similar with a date in October 4772, an odd thing to carve if you expected everything to stop in 2012. After 13.0.0.0.0 the count simply carries on."
+  },
+  {
+   "type": "text",
+   "h": "Whose calendar is it?",
+   "paras": [
+    "Millions of Maya people live in Guatemala, Mexico and their neighbours, and in 2012 many were tired of the story being told without them. Two months before the date, Felipe Gómez of the Maya alliance Oxlajuj Ajpop accused the Guatemalan government and tour companies of \"folklore-for-profit.\"",
+    "On December 20 more than 7,000 people came to Tikal. Tourists climbed Temple II, which is forbidden, and a site adviser said the damage couldn't be repaired."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a Maya spiritual guide at Tikal",
+   "prompt": "It's the evening of December 20, 2012. You've travelled to Tikal to hold a ceremony for the end of the 13th b'ak'tun in a plaza your ancestors built. Officials tell you the area is closed for a stage show. What do you do?",
+   "options": [
+    {
+     "label": "Wait at the plaza until they let you in",
+     "result": "The Mam authorities who came that day did get in, very late in the evening."
+    },
+    {
+     "label": "Leave and hold the ceremony closer to home",
+     "result": "Many communities had planned exactly this, at their own sacred places."
+    },
+    {
+     "label": "Get on the radio and tell people what's happening",
+     "result": "This also happened. A federation of Maya radio stations reported the lockout, and it spread online."
+    }
+   ],
+   "reveal": "The federation reported that religious authorities were admitted at 11:45 p.m., fifteen minutes before the new cycle, and that Indigenous people were a minority inside. A Kaqchikel group publicly rejected the state's version of the event. Elsewhere, wrote Cultural Survival, many people held \"quiet, simple ceremonies in sacred places local to their communities, with friends and family.\""
+  },
+  {
+   "type": "text",
+   "h": "Still counting",
+   "paras": [
+    "The Long Count itself fell out of use before Europeans arrived. The 260-day count never stopped. In the highlands of Guatemala, K'iche' daykeepers called *ajq'ijab'* still use it to choose days for ceremonies, and new ones are initiated at a festival named for the day 8 B'atz'. The Smithsonian notes that 260 days is about the length of a human pregnancy, and it is also tied to the growing season for corn.",
+    "Stela C is in the National Museum of Anthropology in Mexico City. We don't know who carved it, what language they spoke at home or what happened on that September day. If the modern conversion is right, though, we know exactly which day it was, because they wrote it down twice, in two systems that check each other. If you keep their count going, today is 13.0.14.3.13, 8 Ben."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Aug 11, 3114 BCE",
+     "title": "Day zero",
+     "text": "The mythical starting point of the Long Count, written 13.0.0.0.0. Nobody was keeping the count yet. It was calculated backward much later."
+    },
+    {
+     "when": "36 BCE",
+     "title": "Chiapa de Corzo",
+     "text": "The usual reading of a broken stela in Chiapas makes it the oldest known Long Count date. Another reading gives 182 CE."
+    },
+    {
+     "when": "32 BCE",
+     "title": "Stela C",
+     "text": "A date falling in early September is carved in basalt at Tres Zapotes."
+    },
+    {
+     "when": "292 CE",
+     "title": "Tikal joins in",
+     "text": "Stela 29 is the earliest securely dated monument with a Long Count in the Maya lowlands."
+    },
+    {
+     "when": "669",
+     "title": "Tortuguero Monument 6",
+     "text": "A lord dedicates a building, and his scribe mentions the 13th b'ak'tun, 1,343 years ahead."
+    },
+    {
+     "when": "1739",
+     "title": "A book reaches Dresden",
+     "text": "The court library's Johann Christian Götze buys a \"Mexican book\" in Vienna. One modern study puts the purchase in 1734."
+    },
+    {
+     "when": "1880",
+     "title": "Förstemann's facsimile",
+     "text": "The Dresden librarian publishes the codex and starts to crack its arithmetic."
+    },
+    {
+     "when": "1905",
+     "title": "Goodman's correlation",
+     "text": "The former newspaper editor links the Maya and European calendars."
+    },
+    {
+     "when": "Jan 16, 1939",
+     "title": "\"Here are numbers!\"",
+     "text": "The Tres Zapotes crew uncovers the date on the lower half of Stela C."
+    },
+    {
+     "when": "About 1969 to 1972",
+     "title": "The top half",
+     "text": "A farmer finds the missing piece. The number on it is 7."
+    },
+    {
+     "when": "Dec 21, 2012",
+     "title": "13.0.0.0.0",
+     "text": "The count completes its 13th b'ak'tun. The next day is 13.0.0.0.1."
+    },
+    {
+     "when": "2013",
+     "title": "The lab weighs in",
+     "text": "Radiocarbon dates from a Tikal lintel support the GMT correlation."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Interactive",
+     "title": "Maya calendar converter: turn your birthday into a Long Count date",
+     "source": "Smithsonian National Museum of the American Indian",
+     "url": "https://maya.nmai.si.edu/calendar/maya-calendar-converter"
+    },
+    {
+     "kind": "Video",
+     "title": "Sun, Corn, and the Calendar",
+     "source": "Smithsonian National Museum of the American Indian",
+     "url": "https://si.edu/object/sun-corn-and-calendar:yt_giplvFBpuEg",
+     "note": "Under three minutes, told from a Maya perspective."
+    },
+    {
+     "kind": "Photos",
+     "title": "Stela C, lower half",
+     "source": "San José State University art history image library",
+     "url": "https://arth.sjsu.edu/image_db/work.php?w_id=64729"
+    },
+    {
+     "kind": "Objects",
+     "title": "Tortuguero Monument 6 and the misread doomsday",
+     "source": "The Metropolitan Museum of Art",
+     "url": "https://www.metmuseum.org/articles/tortuguero"
+    },
+    {
+     "kind": "Objects",
+     "title": "The Dresden Codex, digitized",
+     "source": "Library of Congress",
+     "url": "https://www.loc.gov/item/2021667917/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does a bar stand for in the number system on Stela C?",
+   "options": [
+    "One",
+    "Five",
+    "Ten",
+    "Twenty"
+   ],
+   "a": 1,
+   "why": "A dot is one and a bar is five. A 7 is one bar with two dots."
+  },
+  {
+   "q": "How could the Stirlings work out the missing number?",
+   "options": [
+    "They found the top half the same week",
+    "They dated the basalt with radiocarbon",
+    "The day name at the bottom only fits if the lost number is 7",
+    "They copied it from the Dresden Codex"
+   ],
+   "a": 2,
+   "why": "Each extra b'ak'tun lowers the day number by one (mod 13), so 6 Etz'nab picks out 7. It works like a check digit."
+  },
+  {
+   "q": "Why does the Long Count have a unit of 360 days instead of 400?",
+   "options": [
+    "The scribes made a mistake",
+    "It keeps the tun close to the length of a year",
+    "It matches the phases of Venus",
+    "Spanish priests changed it"
+   ],
+   "a": 1,
+   "why": "The system is base 20 except at one place, where 18 winals of 20 days make a 360-day tun."
+  },
+  {
+   "q": "What was Joseph Goodman's day job before he studied the Maya calendar?",
+   "options": [
+    "Newspaper editor",
+    "Museum curator",
+    "Astronomer",
+    "Army engineer"
+   ],
+   "a": 0,
+   "why": "He edited the Territorial Enterprise in Nevada and hired Samuel Clemens in 1862. He was growing raisins when he took up the inscriptions."
+  },
+  {
+   "q": "What is Tortuguero Monument 6 mainly about?",
+   "options": [
+    "The end of the world",
+    "A solar eclipse",
+    "A treaty with Tikal",
+    "The dedication of a building in 669"
+   ],
+   "a": 3,
+   "why": "The far-off 13th b'ak'tun is mentioned only to set a local ceremony in a larger span of time."
+  },
+  {
+   "q": "Which Maya calendar is still in daily use in highland Guatemala?",
+   "options": [
+    "The Long Count",
+    "The 260-day count",
+    "The Venus table",
+    "None of them"
+   ],
+   "a": 1,
+   "why": "K'iche' daykeepers still use the 260-day count to choose days for ceremonies. The Long Count had lapsed before Europeans arrived."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Tres Zapotes (illustrated report on the sculpture)",
+   "publisher": "Richard Diehl, Foundation for the Advancement of Mesoamerican Studies",
+   "url": "https://www.famsi.org/research/diehl/section01d.html"
+  },
+  {
+   "title": "Matthew Williams Stirling and Marion Stirling Pugh papers",
+   "publisher": "National Anthropological Archives, Smithsonian Institution",
+   "url": "https://sova.si.edu/record/NAA.2016-24"
+  },
+  {
+   "title": "1491: New Revelations of the Americas Before Columbus (excerpt on the 1939 discovery)",
+   "publisher": "Charles C. Mann",
+   "url": "https://erenow.org/modern/newrevelations/35.php"
+  },
+  {
+   "title": "Algunas consideraciones sobre la \"Estela C\" y su complemento, la \"Estela Covarrubias\"",
+   "publisher": "Michael Tellenbach, Indiana 4, 1977",
+   "url": "https://journals.iai.spk-berlin.de/index.php/indiana/article/viewFile/1626/1264"
+  },
+  {
+   "title": "The missing digit of Stela C",
+   "publisher": "John Baez, Azimuth, 2026 (quotes Stirling's 1940 report)",
+   "url": "https://johncarlosbaez.wordpress.com/2026/02/12/stela-c/"
+  },
+  {
+   "title": "Stela C with fragmentary Long Count date",
+   "publisher": "San José State University, Visual Resources Library",
+   "url": "https://arth.sjsu.edu/image_db/work.php?w_id=64729"
+  },
+  {
+   "title": "The Role of Solar Observations in Developing the Preclassic Maya Calendar",
+   "publisher": "Susan Milbrath, Latin American Antiquity, 2017",
+   "url": "https://www.cambridge.org/core/product/CE9899861546A50ACE1819A6796D8694/core-reader"
+  },
+  {
+   "title": "The Maya calendar system",
+   "publisher": "Smithsonian National Museum of the American Indian",
+   "url": "https://maya.nmai.si.edu/calendar/calendar-system"
+  },
+  {
+   "title": "The Maya Calendar System (teaching PDF)",
+   "publisher": "Smithsonian National Museum of the American Indian",
+   "url": "https://maya.nmai.si.edu/sites/default/files/resources/The%20Maya%20Calendar%20System.pdf"
+  },
+  {
+   "title": "Maya \"Long Count\" Numbers",
+   "publisher": "Linton Satterthwaite, Expedition, Penn Museum, 1960",
+   "url": "https://www.penn.museum/sites/expedition/maya-long-count-numbers/"
+  },
+  {
+   "title": "Correlating the Ancient Maya and Modern European Calendars with High-Precision AMS 14C Dating",
+   "publisher": "Kennett et al., Scientific Reports, 2013",
+   "url": "https://www.nature.com/articles/srep01597"
+  },
+  {
+   "title": "Maya Long Count calendar and European calendar linked using carbon-14 dating",
+   "publisher": "Penn State, 2013",
+   "url": "https://www.psu.edu/news/research/story/maya-long-count-calendar-and-european-calendar-linked-using-carbon-14-dating"
+  },
+  {
+   "title": "Time Line of Decipherment",
+   "publisher": "NOVA, PBS",
+   "url": "https://www.pbs.org/wgbh/nova/mayacode/time-03.html"
+  },
+  {
+   "title": "The Dresden Codex",
+   "publisher": "Library of Congress",
+   "url": "https://www.loc.gov/item/2021667917/"
+  },
+  {
+   "title": "A \"Priceless Mexican Book Written in Hieroglyphs\"",
+   "publisher": "Nikolai Grube, University of Hamburg",
+   "url": "https://www.csmc.uni-hamburg.de/publications/aom/023-en.html"
+  },
+  {
+   "title": "Joseph T. Goodman biography",
+   "publisher": "Mark Twain Project, UC Berkeley",
+   "url": "https://www.marktwainproject.org/biographies/bio_goodman_joseph.html"
+  },
+  {
+   "title": "\"The Blood Was Pooled, the Skulls Were Piled\": Maya Star Wars and a Misconstrued Doomsday",
+   "publisher": "James Doyle, The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/articles/tortuguero"
+  },
+  {
+   "title": "One in Seven Global Citizens Believe End of the World is Coming in Their Lifetime",
+   "publisher": "Ipsos for Reuters, May 2012",
+   "url": "https://www.ipsos.com/en-us/one-seven-14-global-citizens-believe-end-world-coming-their-lifetime"
+  },
+  {
+   "title": "Maya demand an end to doomsday myth",
+   "publisher": "AFP via Phys.org, October 2012",
+   "url": "https://phys.org/news/2012-10-maya-demand-doomsday-myth.html"
+  },
+  {
+   "title": "Tourists to Guatemala Damaged Temple II at Tikal",
+   "publisher": "Archaeology magazine, December 2012",
+   "url": "https://archaeology.org/news/2012/12/27/guatemala-tikal-maya-temple-ii-unesco/"
+  },
+  {
+   "title": "Mayan temple damaged in tourist apocalypse frenzy",
+   "publisher": "AFP via Dawn, December 2012",
+   "url": "https://www.dawn.com/2012/12/24/mayan-temple-damaged-in-tourist-apocalypse-frenzy/"
+  },
+  {
+   "title": "Mayan Priests Denied Access to Ceremonial Places in Guatemala",
+   "publisher": "Global Voices, December 2012",
+   "url": "https://globalvoices.org/2012/12/22/mayan-priests-denied-access-to-ceremonial-places-in-guatemala/"
+  },
+  {
+   "title": "Change Is in All of Us",
+   "publisher": "Danielle DeLuca, Cultural Survival Quarterly, 2013",
+   "url": "https://www.culturalsurvival.org/es/publications/cultural-survival-quarterly/change-all-us"
+  },
+  {
+   "title": "Mesoamerican Long Count calendar (used for the list of earliest dates and the Palenque date)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mesoamerican_Long_Count_calendar"
+  },
+  {
+   "title": "Joseph T. Goodman; Marion Stirling Pugh; Tres Zapotes (minor details)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+  },
+  {
+   "title": "Dresden Codex images (category)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Dresden_Codex"
+  }
+ ]
+}
