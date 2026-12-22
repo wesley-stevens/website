@@ -1,0 +1,525 @@
+{
+ "id": "2026-12-22",
+ "date": "2026-12-22",
+ "title": "The Island That Remembered",
+ "dek": "Twenty-two years ago this week, the sea floor off Sumatra broke along 1,300 km and sent waves across the Indian Ocean. On one small island near the epicenter, almost everyone survived because of a word their grandparents taught them.",
+ "yearLabel": "2004",
+ "year": 2004,
+ "region": "South and Southeast Asia",
+ "place": "Indian Ocean coasts: Aceh (Indonesia), Thailand, Sri Lanka, India",
+ "themes": [
+  "Disasters",
+  "Science & engineering",
+  "Turning points",
+  "Influential people"
+ ],
+ "minutes": 11,
+ "accent": "#0e5a73",
+ "accent2": "#9c3f24",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='ts-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='160' fill='url(#ts-sky)'/>\n<path class='far' d='M0 120 C40 112 70 116 100 110 C130 104 150 112 180 112 L180 132 H0 Z'/>\n<path class='water' d='M0 132 C70 130 140 128 200 122 C240 117 270 104 300 94 C318 88 334 90 346 100 C356 108 362 118 372 124 C382 128 392 130 400 130 V166 H0 Z'/>\n<path class='water-hi' d='M262 108 C280 98 300 88 318 88 C334 88 344 96 350 106 C340 100 330 96 318 97 C300 98 282 104 262 112 Z'/>\n<path class='smoke' d='M284 102 C298 92 314 86 328 88 C340 90 348 98 352 108 C344 100 334 96 322 96 C308 96 296 100 284 106 Z'/>\n<rect class='water-hi' x='40' y='140' width='50' height='2' rx='1'/><rect class='water-hi' x='130' y='148' width='70' height='2' rx='1'/><rect class='water-hi' x='360' y='142' width='30' height='2' rx='1'/>\n<path class='paper' d='M0 164 H400 V196 C320 192 240 198 160 196 C100 195 50 200 0 202 Z'/>\n<g class='ink' opacity='.55'><ellipse cx='60' cy='178' rx='9' ry='3'/><ellipse cx='150' cy='184' rx='12' ry='3.5'/><ellipse cx='262' cy='176' rx='8' ry='2.5'/><ellipse cx='330' cy='186' rx='10' ry='3'/></g>\n<g class='acc2'><path d='M100 174 l7 -3 l0 6 Z'/><path d='M206 182 l7 -3 l0 6 Z'/><path d='M296 172 l-7 -3 l0 6 Z'/></g>\n<path class='wood' d='M118 196 l8 -9 l3 2 l-7 9 Z'/>\n<path class='fg' d='M0 202 C50 198 110 196 170 198 C240 200 320 196 400 198 V240 H0 Z'/>\n<path class='fg' d='M0 186 C30 184 50 190 70 202 L0 214 Z'/>\n<g><rect class='house' x='300' y='170' width='60' height='32'/><path class='roof' d='M310 171 C310 150 350 150 350 171 Z'/><rect class='acc' x='326' y='184' width='8' height='18' rx='4'/><rect class='glow' x='308' y='180' width='8' height='10' rx='4'/><rect class='glow' x='344' y='180' width='8' height='10' rx='4'/><rect class='house2' x='366' y='140' width='9' height='62'/><path class='roof' d='M364 141 L370.5 128 L377 141 Z'/><circle class='acc' cx='330' cy='147' r='2'/></g>\n<g><path class='wood' d='M214 204 C212 184 208 166 200 150 L203 149 C212 165 217 184 218 204 Z'/><g class='fg'><path d='M201 150 C190 140 176 140 168 146 C180 142 192 146 201 152 Z'/><path d='M201 150 C210 136 224 134 232 140 C220 138 210 144 202 152 Z'/><path d='M201 150 C196 134 186 126 176 126 C188 132 196 142 200 152 Z'/><path d='M201 150 C210 142 226 146 232 156 C222 148 210 148 202 152 Z'/></g></g>\n<g><path class='wood' d='M260 202 C260 186 262 172 268 160 L271 161 C266 173 264 187 264 202 Z'/><g class='fg'><path d='M269 160 C258 152 246 154 240 160 C250 156 260 158 269 163 Z'/><path d='M269 160 C276 148 290 148 296 154 C286 152 276 156 270 163 Z'/><path d='M269 160 C266 146 256 140 248 142 C258 146 264 154 268 163 Z'/></g></g>\n<g class='ink'><circle cx='40' cy='196' r='2.4'/><path d='M38 199 l4 0 l1 7 l3 4 l-2 1 l-3 -4 l-2 4 l-2 -1 l2 -5 Z'/><circle cx='58' cy='199' r='2.2'/><path d='M56 202 l4 0 l1 6 l3 4 l-2 1 l-3 -4 l-2 4 l-2 -1 l2 -5 Z'/><circle cx='22' cy='194' r='2'/><path d='M20 197 l3.6 0 l1 5 l2.6 3.5 l-1.8 1 l-2.6 -3.5 l-1.8 3.5 l-1.8 -1 l1.8 -4.5 Z'/><circle cx='86' cy='203' r='2.4'/><path d='M84 206 l4 0 l1 7 l3 4 l-2 1 l-3 -4 l-2 4 l-2 -1 l2 -5 Z'/><circle cx='94' cy='205' r='1.6'/><path d='M92.8 207 l2.6 0 l.6 4.5 l2 2.5 l-1.4 .8 l-2 -2.6 l-1.3 2.6 l-1.3 -.7 l1.3 -3.2 Z'/></g>\n</svg>",
+ "heroAlt": "Illustration: the sea pulled far back from a tropical beach, leaving fish and rocks on the wet seabed, while a huge wave rises on the horizon. People run inland past palm trees toward a domed mosque on higher ground.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "9.1",
+     "l": "magnitude (USGS lists 9.0 on some pages, 9.1 on others)"
+    },
+    {
+     "v": "~228,000",
+     "l": "people killed or missing (NOAA)"
+    },
+    {
+     "v": "1,300 km",
+     "l": "length of seafloor that broke"
+    },
+    {
+     "v": "1.7 million",
+     "l": "people displaced"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A quiet Sunday morning",
+   "paras": [
+    "December 26, 2004 was a Sunday. In Thailand the beach resorts were full of Christmas holidaymakers. In southern India and Sri Lanka, fishing families were at the shore early. In Aceh, the province at the northern tip of the Indonesian island of Sumatra, many people were at home or at the markets.",
+    "About 30 km under the seabed off Sumatra, two pieces of Earth's crust had been locked together for a long time. The India plate slides slowly under the plate that carries Sumatra and the Andaman Islands, along a deep groove in the sea floor called the **Sunda trench**. Where the plates touch, they stick, and the strain builds for centuries. At 7:58:53 a.m. local time (00:58:53 UTC), the stuck section let go.",
+    "The break started off northwest Sumatra and raced north toward the Andaman Islands. USGS scientists put its length at 1,200 to 1,300 km and its width at more than 100 km. Estimates of how long the rupture took vary: one USGS page says 3 to 4 minutes of slip on the fault, while another tracks the break running north at about 2.5 km per second for roughly 8 minutes. In northern Sumatra the ground shook for several minutes. The USGS later estimated the energy at about 475 megatons of TNT."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the rupture and the waves, December 26, 2004",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='mland coast' d='M0 0 H142.5 L120 10.5 L79.5 51 L49.5 67.5 L49.5 103.5 L42 145.5 L28.5 162 L7.5 178.5 L0 175.5 Z'/>\n<path class='mland coast' d='M48 153 L60 171 L73.5 192 L69 204 L54 211.5 L45 202.5 L42 180 L43.5 165 Z'/>\n<path class='mland coast' d='M232.5 0 L258 52.5 L270 63 L292.5 52.5 L309 52.5 L315 90 L322.5 150 L319.5 177 L337.5 198 L349.5 222 L360 255 V0 Z'/>\n<path class='mland coast' d='M273 216 L283.5 216 L307.5 222 L325.5 243 L351 267 L360 273 V333 L351 318 L337.5 300 L325.5 277.5 L307.5 262.5 L288 240 L274.5 231 Z'/>\n<ellipse class='mland coast' cx='286.5' cy='261' rx='10' ry='3.5' transform='rotate(35 286.5 261)'/>\n<ellipse class='mland coast' cx='309' cy='285' rx='9' ry='3.5' transform='rotate(40 309 285)'/>\n<ellipse class='mland coast' cx='236' cy='118' rx='3' ry='20'/>\n<ellipse class='mland coast' cx='247' cy='180' rx='2.5' ry='12' transform='rotate(-15 247 180)'/>\n<path class='zone' d='M288 262 C280 236 268 206 256 178 C248 156 240 126 236 96 L224 98 C228 128 236 158 244 182 C256 210 268 240 278 266 Z'/>\n<path class='route2' fill='none' d='M272 330 C266 296 258 262 246 226 C236 196 226 160 220 120 C218 104 216 92 214 80'/>\n<path class='route' fill='none' d='M276 250 C200 240 120 220 80 200'/>\n<path class='route' fill='none' d='M274 240 C220 200 140 150 70 125'/>\n<path class='route' fill='none' d='M286 246 C296 230 306 208 314 188'/>\n<path class='route' fill='none' d='M276 258 C200 290 90 280 8 258'/>\n<path class='ink' d='M2 258 L12 253 L11 263 Z'/>\n<text class='lbl-p' x='60' y='40' text-anchor='middle'>INDIA</text>\n<text class='lbl-p' x='58' y='232' text-anchor='middle'>SRI LANKA</text>\n<text class='lbl-p' x='300' y='26' text-anchor='middle'>MYANMAR</text>\n<text class='lbl-p' x='356' y='136' text-anchor='end'>THAILAND</text>\n<text class='lbl-p' x='356' y='356' text-anchor='end'>SUMATRA</text>\n<text class='lbl-w' x='150' y='80' text-anchor='middle'>Bay of Bengal</text>\n<text class='lbl-w' x='160' y='380' text-anchor='middle'>Indian Ocean</text>\n<text class='lbl-w' x='282' y='96' text-anchor='middle'>Andaman Sea</text>\n<text class='lbl' x='16' y='247'>to Somalia, ~7 h</text>\n<text class='lbl' x='150' y='204' text-anchor='middle'>~2 to 3 h</text>\n<text class='lbl' x='238' y='316' text-anchor='middle'>Sunda trench</text>\n<g class='compass'><path d='M24 300 L30 318 L24 314 L18 318 Z'/><text class='lbl' x='24' y='294' text-anchor='middle'>N</text></g>\n<rect class='ink' x='16' y='420' width='67.5' height='3'/><text class='lbl' x='16' y='414'>500 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='282' cy='250' r='8'/><text x='282' y='253.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='268' cy='214' r='8'/><text x='268' y='217.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='292' cy='272' r='8'/><text x='292' y='275.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='326' cy='176' r='8'/><text x='326' y='179.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='306' cy='152' r='8'/><text x='306' y='155.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='248' cy='142' r='8'/><text x='248' y='145.5' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='38' cy='206' r='8'/><text x='38' y='209.5' text-anchor='middle'>7</text></g>\n<g class='pin'><circle cx='54' cy='122' r='8'/><text x='54' y='125.5' text-anchor='middle'>8</text></g>\n</svg>",
+   "caption": "The shaded band is the approximate zone that ruptured. Dashed lines show the general direction of the waves, with rough arrival times. Coastlines are simplified.",
+   "legend": [
+    "Epicenter, about 3.3°N 95.8°E, 7:58 a.m. local time",
+    "Banda Aceh and Lhoknga, hit within about 20 to 30 minutes",
+    "Simeulue island, where people knew the word smong",
+    "Khao Lak and Phuket, Thailand, hit after about 1.5 to 2 hours",
+    "Islands off Thailand and Myanmar where Moken sea nomads live (approximate)",
+    "Andaman and Nicobar Islands (India), hit within about 20 minutes",
+    "Peraliya, Sri Lanka, where the train was wrecked",
+    "Tamil Nadu coast of India, including Chennai and Cuddalore"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Twenty minutes in Aceh",
+   "paras": [
+    "When a fault like this slips, it shoves the seabed. The USGS estimates the block above the fault moved about 10 metres to the west-southwest and rose by several metres. That lifted a huge volume of ocean, all at once, along the full length of the break. The water then ran downhill in every direction as a set of waves.",
+    "Aceh was closest. The first waves reached its coast in about 20 to 30 minutes. On the west coast of Sumatra the water ran up the land to heights above 30 metres, and NOAA gives a highest figure of 51 metres. It flooded up to 5 km inland. The town of **Lhoknga** was hit by a wave around 100 feet (30 m) high. National Geographic reports that its population fell from about 7,000 to about 400.",
+    "Counts for the capital, **Banda Aceh**, differ. National Geographic says the tsunami killed about a quarter of its people, while History.com says more than 100,000 died in a city of 320,000. In Aceh and North Sumatra together, the USGS gives at least 108,100 confirmed dead and about 127,700 missing and presumed dead.",
+    "In the middle of the wrecked city, the **Baiturrahman Grand Mosque** was still standing, with only a slight tilt and cracks in its minaret. Survivors ran inside, and it sheltered displaced families in the weeks after. Mirza Irwansyah of Syiah Kuala University counted at least 27 mosques in the city that survived, and put it down mostly to solid construction compared with the houses around them."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-22/kutaraja-mosque-c1880.jpg",
+   "caption": "Kutaraja, today's Banda Aceh, during a river flood around 1880. The building at left is the mosque under construction. Dutch colonial forces had destroyed the earlier mosque when they invaded in 1873, and the new one was finished in 1881. It is today's Baiturrahman Grand Mosque.",
+   "credit": "Tropenmuseum collection, via Wikimedia Commons, public domain (photographed before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Markt_en_moskee_in_aanbouw_tijdens_overstroming_Koetaradja_TMnr_60039169.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The island that remembered",
+   "paras": [
+    "Less than 100 km from the epicenter lies **Simeulue**, a small island with about 80,000 people. It was hit by the same waves as Aceh. Fewer than 10 people there died.",
+    "The reason goes back to 1907, when a tsunami killed hundreds of people on the island. Survivors turned it into stories, lullabies and songs, and the local Devayan language has a word for it: *smong*. Mohd Riswan, interviewed by the radio program *The World* in 2024, remembered his father's bedtime advice: *\"If an earthquake is strong, followed by receding water, immediately find higher ground to be safe.\"* In 2004 his family felt the shaking and climbed.",
+    "Nobody on Simeulue had a siren or a text alert. What they had was a three-step rule passed down for nearly a century: strong shaking, water pulling back, run uphill."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The sea had done this before",
+   "paras": [
+    "Indonesia sits on one of the most active plate boundaries on Earth, and its written history has older tsunamis in it. The best known came in August 1883, when the volcano **Krakatau** in the strait between Java and Sumatra blew itself apart. NOAA's records put the deaths at about 36,000, and more than 34,000 of them were killed by the waves. The largest wave, on the Banten coast of Java, was estimated at 41 metres high, and the tsunami was recorded as far away as Hawaii and South America.",
+    "By 2004 that disaster was more than a century old. Outside places like Simeulue, the lessons had mostly faded from everyday memory around the Indian Ocean."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-22/krakatau-1883-lithograph.jpg",
+   "caption": "Krakatau erupting in 1883, from a lithograph published in the Royal Society's 1888 report on the eruption.",
+   "credit": "Parker & Coward, via Wikimedia Commons, public domain (published 1888)",
+   "link": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-22/anjer-coral-block-1883.jpg",
+   "caption": "A block of coral thrown up from the sea onto land at Anjer, Java, by the 1883 Krakatau tsunami. The man at right shows the scale. Boulders like this are one way geologists find tsunamis that nobody wrote down.",
+   "credit": "Tropenmuseum collection, via Wikimedia Commons, public domain (photographed in the 1880s)",
+   "link": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Groot_brok_koraal_uit_zee_dat_bij_Anjer_op_land_is_geworpen_na_de_uitbarsting_van_de_Krakatau_in_1883._TMnr_60005541.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're on a beach in Phuket",
+   "prompt": "It's mid-morning in Thailand. You're on the sand with your family. The sea starts to froth and bubble, then slides back far from the shore, leaving boats and fish stranded on the wet seabed. People around you walk out to look. What do you do?",
+   "options": [
+    {
+     "label": "Walk out and look at the exposed seabed",
+     "result": "Many people on Thai beaches did this. It was strange and beautiful, and nobody around them knew what it meant."
+    },
+    {
+     "label": "Take photos from where you are",
+     "result": "Plenty of people did this too. Some of the best-known photos of the day show the sea pulled back, minutes before the wave."
+    },
+    {
+     "label": "Tell everyone to get off the beach right now",
+     "result": "This is what a 10-year-old did, and her family listened."
+    }
+   ],
+   "reveal": "**Tilly Smith**, a 10-year-old from Surrey in England, had learned about tsunamis in a geography class taught by Andrew Kearney. She recognized the receding water and the froth and told her parents a tsunami was coming. They warned others and hotel staff, and the beach and hotel were cleared. Reports say about 100 people were saved, and nobody on that beach was killed or badly hurt. A drawn-back sea can give a few minutes of warning. On many coasts the first sign is the water rising instead, so strong shaking alone is reason enough to move."
+  },
+  {
+   "type": "text",
+   "h": "Two hours with no warning",
+   "paras": [
+    "The waves crossed the open ocean at the speed of a jet airliner. They reached Thailand in about 1.5 to 2 hours, Sri Lanka in 2 to 3 hours, and India in about 2 hours. The northeast coast of Somalia was hit about seven hours after the earthquake. In all, NOAA counts 17 countries affected in South and Southeast Asia and in East and Southern Africa.",
+    "That was enough time to save a great many people, and almost nobody was told. The Pacific Ocean had a tsunami warning system, run from Hawaii. The Indian Ocean had none. Scientists at the **Pacific Tsunami Warning Center** in Hawaii detected the earthquake and did what they could, including working with the U.S. State Department to try to alert countries in East Africa. There was no network of sea gauges in the Indian Ocean to confirm a wave, and no agreed chain of people to call. NOAA had deployed only a few deep-ocean tsunami buoys by then, all in the Northern Hemisphere."
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: why the wave took 2.5 hours to reach Sri Lanka",
+   "intro": "A tsunami has a wavelength of tens to hundreds of kilometres, far longer than the ocean is deep. Waves like that are called shallow-water waves, and their speed depends only on gravity and depth: v = √(g·h). Here is the check, step by step.",
+   "lines": [
+    "Assume an average ocean depth on the route of h ≈ 4,000 m, with g = 9.81 m/s²",
+    "v = √(9.81 × 4,000) = √39,240 ≈ 198 m/s",
+    "198 m/s × 3.6 = about 713 km/h, close to a jet airliner's cruising speed",
+    "Great-circle distance, epicenter (3.3°N, 95.8°E) to Galle, Sri Lanka (6.0°N, 80.2°E): d ≈ 1,750 km",
+    "t = d ÷ v = 1,750 km ÷ 713 km/h ≈ 2.5 hours (observed: 2 to 3 hours)",
+    "Same method to Hafun, Somalia (10.4°N, 51.3°E): d ≈ 4,970 km, t ≈ 4,970 ÷ 713 ≈ 7.0 hours (observed: about 7 hours)",
+    "Near shore the wave slows: at h = 10 m, v = √(9.81 × 10) ≈ 9.9 m/s, about 36 km/h",
+    "Energy has to go somewhere, so the wave grows taller. Green's law says height scales as h^(−1/4): (4,000 ÷ 10)^(1/4) = 400^(1/4) ≈ 4.5 times taller"
+   ],
+   "note": "Assumptions: a constant 4,000 m depth (the real sea floor varies a lot, and the Bay of Bengal is shallower in places), straight-line paths, and Green's law, which ignores breaking, friction and the way bays focus energy. Banda Aceh is about 250 km from the epicenter, but the rupture ran right past it, so the waves started much closer and arrived in 20 to 30 minutes. The run-up heights of 30 m and more came from local seabed and coastline shape on top of this simple growth."
+  },
+  {
+   "type": "text",
+   "h": "Who died, and why",
+   "paras": [
+    "The deaths did not fall evenly. In March 2005 the aid group **Oxfam** surveyed villages and found that in some places up to four times as many women died as men. In four villages in North Aceh, 284 of 366 dead were female. In Cuddalore district in India, 391 women died compared with 146 men.",
+    "Oxfam's explanations came from the details of that morning. In Aceh it was a Sunday, so many women were at home with children while men were out at sea, in the fields or on errands. In India, women were waiting on the beach for fishermen to bring in the catch. In parts of eastern Sri Lanka it was the usual hour for women to bathe in the sea. Many women stayed behind to look for their children, and fewer women had been taught to swim or to climb trees.",
+    "Foreign tourists made up a large share of the dead in Thailand, which lost about 5,400 people (some counts with the missing reach 8,000), around 2,000 of them visitors. Sweden alone lost almost 550 citizens."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "Deaths by country (approximate)",
+   "unit": "people killed",
+   "items": [
+    {
+     "label": "Indonesia",
+     "value": 167000
+    },
+    {
+     "label": "Sri Lanka",
+     "value": 35000
+    },
+    {
+     "label": "India",
+     "value": 15000
+    },
+    {
+     "label": "Thailand",
+     "value": 5400
+    }
+   ],
+   "note": "Figures differ between sources and many bodies were never found. Indonesia: NOAA (over 167,000, including missing). Sri Lanka: 35,399 (EM-DAT, via VOA). India: about 15,000 and Thailand: about 5,400 to 8,000 (History.com). Somalia, the Maldives, Myanmar, Malaysia, Tanzania, Kenya and Bangladesh also lost people."
+  },
+  {
+   "type": "decision",
+   "h": "You live in Peraliya, Sri Lanka",
+   "prompt": "A big wave has just rushed through your village on Sri Lanka's southwest coast and pulled back. A crowded passenger train from Colombo, the Ocean Queen Express, has stopped on the line beside the beach. Its heavy carriages look like the strongest thing in sight. More water could come. What do you do?",
+   "options": [
+    {
+     "label": "Climb into the train with your family",
+     "result": "Many villagers did exactly this. Steel carriages on a railway embankment looked far safer than a house."
+    },
+    {
+     "label": "Run inland, away from the sea, as far as you can",
+     "result": "This was the safer choice, though nobody had told people that a tsunami comes as a series of waves."
+    }
+   ],
+   "reveal": "After people boarded, two larger waves struck the train, tore it off the tracks and rolled it onto its side more than 100 metres from the shore. It is the deadliest railway disaster on record. Counts vary: AFP reports about 1,000 dead, National Geographic gives about 1,700, and a beachside memorial marks 1,270 people buried in mass graves. On every anniversary since, the train stops at Peraliya for a few minutes of silence. The first wave in a tsunami is often not the biggest, and the danger can last for hours."
+  },
+  {
+   "type": "myth",
+   "claim": "The Moken sea nomads survived because they had a mysterious sixth sense.",
+   "verdict": "They survived because of knowledge",
+   "text": "The **Moken**, a sea-going people who live on islands off Thailand and Myanmar, lost no lives in their island villages, though their homes were destroyed. News stories often made this sound like animal instinct. What they actually had was a legend about the *laboon*, \"the wave that eats people,\" which teaches that the sea pulls back before it comes. Spear-fisherman Saleh Kalathalay noticed the sea retreating and ran to warn people, and people got clear of the shore in time. Like smong on Simeulue, it was a tradition built from watching the ocean over many generations."
+  },
+  {
+   "type": "text",
+   "h": "What changed",
+   "paras": [
+    "The tsunami left about 1.7 million people displaced and caused more than $13 billion in damage. It also set off a rebuilding of warning systems. In 2005, UNESCO's Intergovernmental Oceanographic Commission began setting up the **Indian Ocean Tsunami Warning and Mitigation System**, and the Japan Meteorological Agency and the Pacific Tsunami Warning Center sent interim alerts while it was built. NOAA increased its fleet of deep-ocean buoys about sixfold.",
+    "On October 12, 2011, 23 countries ran an exercise called IOWave11 built around a pretend magnitude 9.2 earthquake off Sumatra. Regional warning centres in Australia, India and Indonesia started their service at the same time, and by March 31, 2013 they were fully operational, with forecasts for almost 800 coastal zones.",
+    "Machines solved only part of the problem. The 2004 dead included many people who were a few hundred metres from safety and had nobody to tell them to move. Simeulue, the Moken islands and one beach in Phuket showed what a single piece of shared knowledge could do. Today Simeulue musicians record new versions of the smong songs so that teenagers keep learning them, and Tilly Smith's story is used in classrooms around the world."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "1873 to 1881",
+     "title": "A new mosque in Kutaraja",
+     "text": "Dutch forces invade Aceh and destroy its main mosque. The replacement, finished in 1881, becomes the Baiturrahman Grand Mosque."
+    },
+    {
+     "when": "August 1883",
+     "title": "Krakatau",
+     "text": "The volcano's collapse sends tsunamis across the Sunda Strait. About 36,000 people die, more than 34,000 of them from the waves."
+    },
+    {
+     "when": "1907",
+     "title": "Smong on Simeulue",
+     "text": "A tsunami kills hundreds on Simeulue. Survivors pass the lesson down in stories and songs."
+    },
+    {
+     "when": "7:58 a.m., Dec 26, 2004",
+     "title": "The fault breaks",
+     "text": "A magnitude 9.1 earthquake begins off northwest Sumatra and the rupture runs about 1,300 km north."
+    },
+    {
+     "when": "About 20 to 30 min",
+     "title": "Aceh and the Andamans",
+     "text": "Waves strike Aceh, the Andaman and Nicobar Islands and Simeulue. Run-up exceeds 30 metres on Sumatra's west coast."
+    },
+    {
+     "when": "About 1.5 to 2 h",
+     "title": "Thailand",
+     "text": "The sea draws back on Thai beaches, then floods resorts and fishing villages around Khao Lak and Phuket."
+    },
+    {
+     "when": "About 2 to 3 h",
+     "title": "Sri Lanka and India",
+     "text": "The waves hit the coasts of Sri Lanka and southern India. At Peraliya, a crowded train is swept off its tracks."
+    },
+    {
+     "when": "About 7 h",
+     "title": "Africa",
+     "text": "Waves reach the northeast coast of Somalia, measured at 3.4 to 9.4 metres."
+    },
+    {
+     "when": "March 2005",
+     "title": "Oxfam's report",
+     "text": "Surveys show that in some villages up to four times as many women died as men."
+    },
+    {
+     "when": "2005",
+     "title": "Building a system",
+     "text": "UNESCO's IOC begins setting up the Indian Ocean Tsunami Warning and Mitigation System. Japan and the Pacific centre issue interim alerts."
+    },
+    {
+     "when": "October 12, 2011",
+     "title": "IOWave11",
+     "text": "23 countries test the system with a pretend magnitude 9.2 quake off Sumatra. Australia, India and Indonesia start regional service."
+    },
+    {
+     "when": "March 31, 2013",
+     "title": "Fully operational",
+     "text": "The three regional centres are fully running, covering almost 800 coastal zones around the ocean."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Video",
+     "title": "Sea Gypsies Saw Signs In The Waves (60 Minutes, 2005)",
+     "source": "CBS News",
+     "url": "https://www.cbsnews.com/news/sea-gypsies-saw-signs-in-the-waves/",
+     "note": "Bob Simon visits a Moken village after the tsunami."
+    },
+    {
+     "kind": "Audio",
+     "title": "Some people on Simeulue relied on folklore to escape the 2004 tsunami",
+     "source": "The World (PRX)",
+     "url": "https://theworld.org/stories/2024/12/27/some-people-on-indonesias-simeulue-island-relied-on-folklore-to-escape-the-2004-tsunami",
+     "note": "Radio story with Simeulue residents and the smong songs."
+    },
+    {
+     "kind": "Interactive",
+     "title": "The 2004 Indian Ocean tsunami: wave heights and tide gauge records",
+     "source": "NOAA / NWS Tsunami Warning Center",
+     "url": "https://www.tsunami.gov/previous.events/?p=12-26-04"
+    },
+    {
+     "kind": "Photos",
+     "title": "Sri Lanka train memorial honours tsunami tragedy",
+     "source": "VOA News (AFP)",
+     "url": "https://www.voanews.com/a/sri-lanka-train-memorial-honors-tsunami-tragedy/7914416.html",
+     "note": "The 20th anniversary stop at Peraliya."
+    },
+    {
+     "kind": "Photos",
+     "title": "The Indian Ocean tsunami of 2004: a wake-up call",
+     "source": "National Weather Service Heritage",
+     "url": "https://vlab.noaa.gov/web/nws-heritage/-/the-banda-aceh-tsunami-of-2004-a-wake-up-call"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What caused the 2004 Indian Ocean tsunami?",
+   "options": [
+    "A volcanic eruption",
+    "A submarine landslide",
+    "A megathrust earthquake that lifted the seabed",
+    "A meteor impact"
+   ],
+   "a": 2,
+   "why": "The India plate's boundary under Sumatra and the Andaman Islands slipped along about 1,300 km, lifting the seabed by several metres and the ocean with it."
+  },
+  {
+   "q": "Why did so few people die on Simeulue island, close to the epicenter?",
+   "options": [
+    "A sea wall protected it",
+    "Islanders had passed down the lesson of a 1907 tsunami as smong",
+    "The waves missed it",
+    "It had a new siren system"
+   ],
+   "a": 1,
+   "why": "Stories and songs about the 1907 tsunami taught people to head for high ground after strong shaking and receding water. Fewer than 10 of about 80,000 people died."
+  },
+  {
+   "q": "About how fast did the tsunami cross the deep ocean?",
+   "options": [
+    "About 70 km/h",
+    "About 200 km/h",
+    "About 700 km/h",
+    "About 2,000 km/h"
+   ],
+   "a": 2,
+   "why": "Using v = √(g·h) with h ≈ 4,000 m gives about 198 m/s, or roughly 713 km/h."
+  },
+  {
+   "q": "What did Tilly Smith notice on the beach in Phuket?",
+   "options": [
+    "Birds flying inland",
+    "The sea frothing and drawing back",
+    "A siren",
+    "The ground shaking"
+   ],
+   "a": 1,
+   "why": "She recognized the receding, frothing water from a school geography lesson, and her warning helped clear the beach."
+  },
+  {
+   "q": "According to Oxfam, which group died at much higher rates in many villages?",
+   "options": [
+    "Fishermen at sea",
+    "Tourists",
+    "Women",
+    "Soldiers"
+   ],
+   "a": 2,
+   "why": "In some villages up to four times as many women died as men, because of where they were that morning and because fewer had learned to swim or climb."
+  },
+  {
+   "q": "When were the Indian Ocean's regional tsunami warning centres fully operational?",
+   "options": [
+    "December 2004",
+    "2006",
+    "March 2013",
+    "2020"
+   ],
+   "a": 2,
+   "why": "Interim alerts began in 2005, regional service started with the IOWave11 exercise in October 2011, and the three centres were fully operational from March 31, 2013."
+  }
+ ],
+ "sources": [
+  {
+   "title": "M9.0, December 26, 2004, Northern Sumatra: How long did it shake?",
+   "publisher": "U.S. Geological Survey",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science/m90-december-26-2004-northern-sumatra"
+  },
+  {
+   "title": "Tsunami Generation from the 2004 M=9.1 Sumatra-Andaman Earthquake",
+   "publisher": "U.S. Geological Survey, Pacific Coastal and Marine Science Center",
+   "url": "https://www.usgs.gov/centers/pcmsc/science/tsunami-generation-2004-m91-sumatra-andaman-earthquake"
+  },
+  {
+   "title": "Indian Ocean Tsunami Remembered: Scientists Reflect",
+   "publisher": "U.S. Geological Survey",
+   "url": "https://www.usgs.gov/news/indian-ocean-tsunami-remembered-scientists-reflect-2004-indian-ocean-killed-thousands"
+  },
+  {
+   "title": "The 2004 Indian Ocean tsunami",
+   "publisher": "NOAA JetStream",
+   "url": "https://www.noaa.gov/jetstream/2004tsu_max"
+  },
+  {
+   "title": "December 26, 2004 event page",
+   "publisher": "NOAA / NWS Tsunami Warning Center",
+   "url": "https://www.tsunami.gov/previous.events/?p=12-26-04"
+  },
+  {
+   "title": "The Indian Ocean Tsunami of 2004: A Wake-Up Call",
+   "publisher": "National Weather Service Heritage",
+   "url": "https://vlab.noaa.gov/web/nws-heritage/-/the-banda-aceh-tsunami-of-2004-a-wake-up-call"
+  },
+  {
+   "title": "Why no one was prepared for the deadliest tsunami in history",
+   "publisher": "National Geographic",
+   "url": "https://www.nationalgeographic.com/environment/article/tsunami-indian-ocean"
+  },
+  {
+   "title": "On this day: the historic Krakatau eruption of 1883",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "url": "https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883"
+  },
+  {
+   "title": "Some people on Indonesia's Simeulue island relied on folklore to escape the 2004 tsunami",
+   "publisher": "The World",
+   "url": "https://theworld.org/stories/2024/12/27/some-people-on-indonesias-simeulue-island-relied-on-folklore-to-escape-the-2004-tsunami"
+  },
+  {
+   "title": "Sea Gypsies Saw Signs In The Waves",
+   "publisher": "CBS News, 60 Minutes",
+   "url": "https://www.cbsnews.com/news/sea-gypsies-saw-signs-in-the-waves/"
+  },
+  {
+   "title": "Geography and the Indian Ocean Tsunami",
+   "publisher": "American Association of Geographers",
+   "url": "https://www.aag.org/geography-and-the-indian-ocean-tsunami"
+  },
+  {
+   "title": "Did a 10-year-old's geography lesson save lives in Thailand?",
+   "publisher": "Snopes",
+   "url": "https://www.snopes.com/fact-check/10-year-old-tsunami-warning-thailand/"
+  },
+  {
+   "title": "December tsunami killed four times more women (Oxfam briefing)",
+   "publisher": "Oxfam, via Scoop",
+   "url": "https://www.scoop.co.nz/stories/PO0503/S00240/december-tsunami-killed-four-times-more-women.htm"
+  },
+  {
+   "title": "Tsunamis may have killed four women for every man",
+   "publisher": "The Irish Times (Reuters)",
+   "url": "https://www.irishtimes.com/news/tsunamis-may-have-killed-four-women-for-every-man-1.426299"
+  },
+  {
+   "title": "Sri Lanka train memorial honors tsunami tragedy",
+   "publisher": "VOA News (AFP)",
+   "url": "https://www.voanews.com/a/sri-lanka-train-memorial-honors-tsunami-tragedy/7914416.html"
+  },
+  {
+   "title": "The train tragedy at Peraliya",
+   "publisher": "The Star (Malaysia)",
+   "url": "https://www.thestar.com.my/news/regional/2014/12/22/the-train-tragedy-at-peraliya"
+  },
+  {
+   "title": "How Indonesian mosques survived the tsunami",
+   "publisher": "The National (AP)",
+   "url": "https://www.thenationalnews.com/world/southeast-asia/how-indonesian-mosques-survived-the-tsunami"
+  },
+  {
+   "title": "Mosque a testament to survival",
+   "publisher": "RNZ",
+   "url": "https://www.rnz.co.nz/news/world/262628/mosque-a-testament-to-survival"
+  },
+  {
+   "title": "UNESCO: Indian Ocean tsunami exercise billed a success",
+   "publisher": "PreventionWeb (UNESCO-IOC)",
+   "url": "https://www.preventionweb.net/news/unesco-indian-ocean-tsunami-exercise-billed-success"
+  },
+  {
+   "title": "IOTWS operations and limitations",
+   "publisher": "UN ESCAP",
+   "url": "https://www.unescap.org/kp/2014/iotws-operations-and-limitations"
+  },
+  {
+   "title": "The deadliest tsunami in history",
+   "publisher": "History.com",
+   "url": "https://www.history.com/news/deadliest-tsunami-2004-indian-ocean"
+  },
+  {
+   "title": "Tsunami devastates Indian Ocean coast",
+   "publisher": "History.com, This Day in History",
+   "url": "https://www.history.com/this-day-in-history/december-26/tsunami-devastates-indian-ocean-coast"
+  },
+  {
+   "title": "Krakatoa eruption lithograph (1888)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg"
+  },
+  {
+   "title": "Coral block thrown ashore at Anjer, 1883 (Tropenmuseum)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Groot_brok_koraal_uit_zee_dat_bij_Anjer_op_land_is_geworpen_na_de_uitbarsting_van_de_Krakatau_in_1883._TMnr_60005541.jpg"
+  },
+  {
+   "title": "Market and mosque under construction during a flood, Kutaraja (Tropenmuseum)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Markt_en_moskee_in_aanbouw_tijdens_overstroming_Koetaradja_TMnr_60039169.jpg"
+  }
+ ]
+}

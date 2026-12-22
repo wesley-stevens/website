@@ -2,6 +2,25 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-22",
+   "date": "2026-12-22",
+   "title": "The Island That Remembered",
+   "dek": "Twenty-two years ago this week, the sea floor off Sumatra broke along 1,300 km and sent waves across the Indian Ocean. On one small island near the epicenter, almost everyone survived because of a word their grandparents taught them.",
+   "year": 2004,
+   "yearLabel": "2004",
+   "region": "South and Southeast Asia",
+   "place": "Indian Ocean coasts: Aceh (Indonesia), Thailand, Sri Lanka, India",
+   "themes": [
+    "Disasters",
+    "Science & engineering",
+    "Turning points",
+    "Influential people"
+   ],
+   "minutes": 11,
+   "accent": "#0e5a73",
+   "file": "lessons/2026-12-22.json"
+  },
+  {
    "id": "2026-12-21",
    "date": "2026-12-21",
    "title": "The Missing Seven",
