@@ -2,6 +2,24 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-23",
+   "date": "2026-12-23",
+   "title": "Victory or Death at Trenton",
+   "dek": "On Christmas night 1776, with his army about to dissolve, George Washington sent 2,400 cold men across an ice-choked river in a storm. By breakfast they had captured most of a Hessian garrison and kept a failing revolution alive.",
+   "year": 1776,
+   "yearLabel": "1776",
+   "region": "North America",
+   "place": "Delaware River and Trenton, New Jersey, USA",
+   "themes": [
+    "Turning points",
+    "Influential people",
+    "Science & engineering"
+   ],
+   "minutes": 11,
+   "accent": "#1f3d64",
+   "file": "lessons/2026-12-23.json"
+  },
+  {
    "id": "2026-12-22",
    "date": "2026-12-22",
    "title": "The Island That Remembered",

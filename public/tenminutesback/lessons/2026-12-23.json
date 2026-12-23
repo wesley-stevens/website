@@ -1,0 +1,502 @@
+{
+ "id": "2026-12-23",
+ "date": "2026-12-23",
+ "title": "Victory or Death at Trenton",
+ "dek": "On Christmas night 1776, with his army about to dissolve, George Washington sent 2,400 cold men across an ice-choked river in a storm. By breakfast they had captured most of a Hessian garrison and kept a failing revolution alive.",
+ "yearLabel": "1776",
+ "year": 1776,
+ "region": "North America",
+ "place": "Delaware River and Trenton, New Jersey, USA",
+ "themes": [
+  "Turning points",
+  "Influential people",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#1f3d64",
+ "accent2": "#8c2f2b",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='tr-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='150' fill='url(#tr-sky)'/>\n<rect class='ink' width='400' height='150' opacity='.62'/>\n<g class='smoke2'><ellipse cx='70' cy='30' rx='80' ry='18'/><ellipse cx='230' cy='20' rx='110' ry='20'/><ellipse cx='370' cy='40' rx='70' ry='16'/></g>\n<path class='far' d='M0 118 C40 108 80 112 120 104 C170 96 210 108 260 102 C310 96 350 104 400 98 V140 H0 Z'/>\n<path class='fg' d='M0 128 C60 124 120 130 180 126 C250 122 320 128 400 124 V142 H0 Z' opacity='.8'/>\n<rect class='water' y='138' width='400' height='102'/>\n<rect class='ink' y='138' width='400' height='102' opacity='.35'/>\n<g class='paper' opacity='.85'><path d='M10 160 L46 156 L58 162 L22 167 Z'/><path d='M300 152 L344 149 L356 155 L312 159 Z'/><path d='M120 222 L168 216 L184 224 L134 230 Z'/><path d='M330 210 L380 205 L394 213 L342 219 Z'/><path d='M40 200 L70 197 L78 203 L48 206 Z'/><path d='M230 160 L262 157 L270 162 L238 165 Z'/></g>\n<rect class='water-hi' x='80' y='176' width='50' height='2' rx='1'/><rect class='water-hi' x='260' y='192' width='60' height='2' rx='1'/><rect class='water-hi' x='20' y='228' width='40' height='2' rx='1'/>\n<path class='wood' d='M96 188 H316 L302 204 H112 Z'/>\n<rect class='ink' x='104' y='186' width='204' height='3'/>\n<g class='ink'>\n<circle cx='130' cy='160' r='5'/><path d='M124 166 H136 L138 187 H122 Z'/>\n<circle cx='152' cy='162' r='5'/><path d='M146 168 H158 L159 187 H145 Z'/>\n<circle cx='176' cy='158' r='5'/><path d='M170 164 H182 L184 187 H168 Z'/>\n<circle cx='200' cy='150' r='5.5'/><path d='M193 156 H207 L210 187 H190 Z'/><path d='M192 147 L208 147 L204 142 L196 142 Z'/>\n<circle cx='226' cy='160' r='5'/><path d='M220 166 H232 L233 187 H219 Z'/>\n<circle cx='250' cy='162' r='5'/><path d='M244 168 H256 L257 187 H243 Z'/>\n<circle cx='274' cy='159' r='5'/><path d='M268 165 H280 L282 187 H266 Z'/>\n<circle cx='296' cy='164' r='5'/><path d='M290 170 H302 L302 187 H290 Z'/>\n</g>\n<path class='wood' d='M312 170 L340 216 L337 218 L309 172 Z'/>\n<path class='wood' d='M118 172 L92 214 L95 216 L121 174 Z'/>\n<rect class='wood' x='238' y='120' width='2.5' height='44'/>\n<path class='acc' d='M240 120 L268 126 L240 134 Z'/>\n<circle class='glow' cx='186' cy='176' r='4'/><circle class='glow' cx='186' cy='176' r='9' opacity='.3'/>\n<g class='paper' opacity='.9'><circle cx='20' cy='40' r='1.4'/><circle cx='60' cy='80' r='1.2'/><circle cx='100' cy='20' r='1.5'/><circle cx='140' cy='66' r='1.2'/><circle cx='180' cy='30' r='1.4'/><circle cx='220' cy='90' r='1.2'/><circle cx='260' cy='50' r='1.5'/><circle cx='300' cy='16' r='1.2'/><circle cx='340' cy='72' r='1.4'/><circle cx='380' cy='30' r='1.3'/><circle cx='40' cy='120' r='1.2'/><circle cx='120' cy='110' r='1.4'/><circle cx='320' cy='112' r='1.3'/><circle cx='360' cy='140' r='1.2'/><circle cx='80' cy='150' r='1.3'/><circle cx='160' cy='132' r='1.1'/><circle cx='280' cy='140' r='1.2'/><circle cx='240' cy='10' r='1.1'/></g>\n</svg>",
+ "heroAlt": "Illustration: a long boat packed with soldiers poling across a dark river through ice floes, snow falling, a small flag and a lantern glowing in the boat.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "2,400",
+     "l": "soldiers who crossed with Washington"
+    },
+    {
+     "v": "18",
+     "l": "cannon ferried over the ice"
+    },
+    {
+     "v": "909",
+     "l": "Hessians who surrendered (Washington's count)"
+    },
+    {
+     "v": "0",
+     "l": "Americans killed in the fighting"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A cause almost finished",
+   "paras": [
+    "By December 1776 the American Revolution looked like it was over. The Declaration of Independence was barely five months old, and since then **George Washington's** army had done little but lose. It was beaten on Long Island in August. On November 16 the garrison of Fort Washington, on Manhattan, surrendered. What was left of the army retreated across New Jersey and over the Delaware River into Pennsylvania, with British and German troops close behind.",
+    "The men who made it across were in rough shape. Pennsylvania's state park service, which runs the crossing site today, describes them as discouraged and hungry, short of blankets and shoes, and often too sick to fight. Worse, most of their enlistments ran out at the end of the year. A U.S. Army history notes that expiring enlistments were about to shrink the army to roughly 1,500 men. Washington had to do something while he still had an army to do it with.",
+    "On December 19 a new essay by **Thomas Paine** appeared in print. It opened: *\"These are the times that try men's souls.\"* *The American Crisis* was written for people who were ready to give up. A popular story says Washington had it read aloud to his troops before the crossing, but the Council on Foreign Relations notes there is no evidence from the time that this happened."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-23/leutze-crossing-1851.jpg",
+   "wide": true,
+   "caption": "Emanuel Leutze's Washington Crossing the Delaware, painted in Düsseldorf in 1851, 75 years after the event. It is the picture most Americans have in their heads, and much of it is wrong (see the myth below).",
+   "credit": "Emanuel Leutze, The Metropolitan Museum of Art, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_MET_DP215410.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The soldiers in Trenton",
+   "paras": [
+    "Across the river, the small town of Trenton was held by about 1,400 to 1,500 soldiers (sources differ) in three regiments under **Colonel Johann Rall**. They were Germans, mostly from the principality of Hesse-Kassel, so Americans called them all Hessians. Britain hired somewhere between 30,000 and 34,000 German soldiers for the war, depending on whose count you use. The money went to their rulers, who rented out their armies. The Smithsonian notes that some of the men volunteered, others were drafted, and others were more or less grabbed off the streets.",
+    "Rall was a tough, experienced officer and he didn't think much of the Americans. When officers urged him to build defenses, Mount Vernon's historians quote him as answering: *\"Let them come... We will go at them with the bayonet.\"* His men weren't relaxed, though. New Jersey militia had been raiding their outposts for weeks, and many of the Hessians were sleeping in their uniforms with their muskets beside them."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the plan for December 25 and 26, 1776",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M92 0 C110 30 130 54 146 72 C166 96 186 128 204 160 C214 180 222 198 224 214 C224 236 210 258 192 280 C176 300 166 322 160 346 C154 372 150 404 146 440 L132 440 C136 404 140 372 146 344 C152 318 162 294 178 274 C196 252 210 232 210 214 C208 198 200 182 190 166 C172 134 152 104 132 80 C116 60 98 34 80 0 Z'/>\n<path class='mwater coast' d='M214 212 C244 214 268 210 292 218 C310 224 326 222 344 226 L344 230 C326 226 310 228 290 222 C268 216 244 220 216 218 Z'/>\n<path class='route' d='M146 72 L160 76 L196 110 C204 140 212 172 218 198'/>\n<path class='route2' d='M196 110 C232 130 244 160 230 200'/>\n<path class='route2' d='M228 222 C262 196 296 158 330 124'/>\n<text class='lbl-p' x='64' y='190' text-anchor='middle'>PENNSYLVANIA</text>\n<text class='lbl-p' x='290' y='300' text-anchor='middle'>NEW JERSEY</text>\n<text class='lbl-w' transform='rotate(58 96 128)' x='96' y='128' text-anchor='middle'>Delaware River</text>\n<text class='lbl-w' x='300' y='246' text-anchor='middle'>Assunpink Creek</text>\n<text class='lbl' x='240' y='206'>TRENTON</text>\n<text class='lbl' x='334' y='112' text-anchor='end'>Princeton</text>\n<g class='compass'><path d='M334 26 L340 44 L334 40 L328 44 Z'/><text class='lbl' x='334' y='20' text-anchor='middle'>N</text></g>\n<rect class='ink' x='16' y='410' width='80' height='3'/><text class='lbl' x='16' y='404'>5 miles (approx.)</text>\n<g class='pin-acc pin'><circle cx='146' cy='72' r='8'/><text x='146' y='75.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='196' cy='110' r='8'/><text x='196' y='113.5' text-anchor='middle'>2</text></g>\n<g class='pin-acc pin'><circle cx='222' cy='206' r='8'/><text x='222' y='209.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='196' cy='238' r='8'/><text x='196' y='241.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='176' cy='328' r='8'/><text x='176' y='331.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='330' cy='124' r='8'/><text x='330' y='127.5' text-anchor='middle'>6</text></g>\n</svg>",
+   "caption": "Approximate and simplified. Washington's main force crossed at McConkey's Ferry and marched about 9 to 10 miles south. The dashed line is the river road, the dotted line the inland road, and the dotted line to Princeton shows where the army went a week later.",
+   "legend": [
+    "McConkey's Ferry, where 2,400 men crossed on Christmas night",
+    "Birmingham, where the column split onto two roads",
+    "Trenton: the Hessian garrison, attacked about 8 a.m. on December 26",
+    "Trenton Ferry, where Ewing's 800 militia were supposed to cross",
+    "Near Bristol, where Cadwalader's 1,800 men were supposed to cross",
+    "Princeton, where Washington won again on January 3, 1777"
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "Three columns were planned. One got across.",
+   "unit": "soldiers",
+   "items": [
+    {
+     "label": "Washington, at McConkey's Ferry (crossed)",
+     "value": 2400
+    },
+    {
+     "label": "Cadwalader, near Bristol (turned back)",
+     "value": 1800
+    },
+    {
+     "label": "Ewing, at Trenton Ferry (turned back)",
+     "value": 800
+    }
+   ],
+   "note": "Figures from George Washington's Mount Vernon. Cadwalader's force was 1,200 Philadelphia militia and 600 Continentals. Both smaller columns were stopped by ice."
+  },
+  {
+   "type": "text",
+   "h": "Boats built for iron",
+   "paras": [
+    "Since the start of December, Washington had been ordering boats along the river collected so the British couldn't use them. The most useful were **Durham boats**, long, high-sided cargo boats built to carry iron ore and pig iron down the Delaware. Most were about 40 to 60 feet long and about 8 feet wide, and loaded they floated in only 20 to 30 inches of water. Crews of five to seven pushed them along with long poles while the captain steered with a long oar at the stern. Horses and cannon went on flat ferry boats instead.",
+    "The crews came from **Colonel John Glover's** regiment from Marblehead, Massachusetts, mostly fishermen and sailors, along with Pennsylvania and New Jersey river men. Glover's regiment had already rescued the army once, rowing about 9,000 men across the East River after the defeat on Long Island. The National Park Service describes the regiment as highly integrated, with Black, Native American and white men serving side by side. One of them, **Caesar Glover**, had been kidnapped from Africa as a child of about eight and enslaved in Marblehead. He enlisted in 1775 and was freed around 1778."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're George Washington",
+   "prompt": "It's 11 p.m. on Christmas night. A nor'easter has just hit, with sleet and snow driving across the river. The crossing is about three hours behind schedule, so there's no way to reach Trenton before daylight, and a surprise attack depends on darkness. What do you do?",
+   "options": [
+    {
+     "label": "Call it off and bring everyone back before the British notice",
+     "result": "This was the safe choice. But the army would still fall apart on January 1, and no other chance was coming."
+    },
+    {
+     "label": "Keep going and attack in daylight",
+     "result": "This is what Washington did. Turning back would have meant giving up the only real chance he had."
+    },
+    {
+     "label": "Wait on the New Jersey shore for the storm to pass",
+     "result": "Waiting in the open, 10 miles from the enemy, would have given away the whole plan."
+    }
+   ],
+   "reveal": "Washington pressed on. The challenge and countersign that night was *\"Victory or Death.\"* His two supporting columns had worse luck: Cadwalader and Ewing both looked at the ice-choked river and turned back, so Washington was attacking alone with fewer than half the men he had planned on."
+  },
+  {
+   "type": "text",
+   "h": "A night on the ice",
+   "paras": [
+    "Temperatures that night ran around 29 to 33 degrees Fahrenheit, with a northeast wind. The river was roughly 850 to 1,000 feet wide. It had frozen over lightly two days earlier and then broken up, so chunks of ice were sliding down with the current. **Henry Knox**, the artillery commander, wrote to his wife that \"floating ice in the river made the labor almost incredible.\"",
+    "In his report to Congress, Washington wrote that it was three in the morning before the artillery was all across, and nearly four before the troops started marching. One soldier remembered that \"it blew a perfect hurricane.\" The army then marched about 9 miles south in sleet and snow, many of the men in worn-out shoes, and split into two divisions so they could hit the town from two directions."
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: why the crossing took all night",
+   "intro": "Was the crossing slow because of bad luck, or was it a throughput problem? Here is a rough model using the numbers above. Values marked (assumed) are not from the sources and are reasonable guesses.",
+   "lines": [
+    "Infantry: about 2,100 men. Boats: 16 Durham boats and 4 flats (General Greene's order of December 19).",
+    "Durham load (assumed): 40 standing men per boat, so one wave = 16 × 40 = 640 men",
+    "Waves needed = 2,100 ÷ 640 ≈ 3.3, so 4 waves",
+    "One-way distance ≈ 900 ft, round trip ≈ 1,800 ft. Speed through ice and current (assumed) ≈ 1.5 ft/s",
+    "Travel time per round trip = 1,800 ÷ 1.5 = 1,200 s = 20 min. Add 10 min to load and unload (assumed): 30 min per wave",
+    "Infantry total ≈ 4 × 30 min = 2 hours",
+    "Flats carry 18 guns (a 6-pounder weighed up to about 1,750 lb) and about 100 horses. Assume 2 guns or 8 horses per trip: 18 ÷ 2 + 100 ÷ 8 ≈ 9 + 13 = 22 trips",
+    "Per flat: 22 ÷ 4 ≈ 6 trips. At an assumed 45 min per round trip (slow, heavy, hard to steer): 6 × 45 min ≈ 4.5 hours"
+   ],
+   "note": "The model says the infantry was never the problem. The four flats carrying guns and horses were the bottleneck, and with a start after dark (assumed around 6 p.m.) plus storm delays, 4.5 hours or more of flat-boat work runs past 1 a.m. That fits Washington's report that the artillery wasn't over until 3 a.m. The Journal of the American Revolution puts the whole crossing at nine to ten hours."
+  },
+  {
+   "type": "text",
+   "h": "Eight o'clock",
+   "paras": [
+    "Washington wrote that his upper division reached the first Hessian outpost at exactly eight o'clock, and the other division arrived on the river side of town soon after. Knox placed most of his cannon at the top of the town, where they could fire down into the streets. The Hessians, caught half-formed and attacked from two sides, never got their defense organized.",
+    "Rall was shot twice, carried back to his headquarters, and died that night. About 400 Hessians escaped south across the bridge over Assunpink Creek, but most of the garrison surrendered. The fight lasted about an hour.",
+    "Washington counted 23 officers and 886 men taken prisoner. The full return sent with his letter listed 918 prisoners, and the editors of his papers count 22 Hessians killed. The American Battlefield Trust lists no Americans killed in the fighting and 5 wounded. One of the wounded was an 18-year-old lieutenant named **James Monroe**, a future president. The Americans also took muskets, bayonets, six brass cannon and food and clothing that they badly needed."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-23/trumbull-capture-of-the-hessians.jpg",
+   "caption": "John Trumbull's painting of the surrender. The mortally wounded Rall, held up in the center, faces Washington on horseback.",
+   "credit": "John Trumbull, Yale University Art Gallery, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Capture_of_the_Hessians_at_Trenton_December_26_1776.jpeg"
+  },
+  {
+   "type": "myth",
+   "claim": "The Hessians lost because they were drunk from celebrating Christmas.",
+   "verdict": "No evidence for it",
+   "text": "This is the most repeated story about Trenton, and the Washington Crossing Park Association calls it a myth. Rall had received warnings of an attack, his outposts had been hit for weeks, and an American raiding party of about 40 men struck one of his posts on Christmas night itself. Washington even praised the Hessian guards for how they behaved. The story may come from what happened next: the Americans found 40 hogsheads (large barrels) of rum in Trenton, and several were drunk before Washington ordered the rest destroyed. The drinking happened on the winning side."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-23/faden-map-1777.jpg",
+   "wide": true,
+   "caption": "A British map published in London in 1777 by William Faden, showing the operations from December 26, 1776 to January 3, 1777. Trenton is in the center and the Delaware curves through it. Pinch to zoom.",
+   "credit": "William Faden, via Wikimedia Commons, public domain (published 1777)",
+   "link": "https://commons.wikimedia.org/wiki/File:Washington's_crossing_Delaware_River_map.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're a Continental soldier",
+   "prompt": "It's December 30, back in New Jersey after a third trip across the Delaware in a week. Your enlistment ends in two days. You've been cold, hungry and wet for a month. General Washington rides up and asks your regiment to stay on for one more month, for a bounty of ten dollars. What do you do?",
+   "options": [
+    {
+     "label": "Go home. You've done your part",
+     "result": "Nobody would have blamed you. Your time was up."
+    },
+    {
+     "label": "Take the ten dollars and stay a month",
+     "result": "Plenty of men made this choice once the first few did."
+    },
+    {
+     "label": "Stay longer than he asked",
+     "result": "According to the American Battlefield Trust, many men offered to stay six weeks instead of one month."
+    }
+   ],
+   "reveal": "Washington's appeal worked. The American Battlefield Trust says that in the end almost every man volunteered. He had an army for at least a few more weeks, and he used it right away."
+  },
+  {
+   "type": "text",
+   "h": "Ten crucial days",
+   "paras": [
+    "The British commander, General William Howe, had been settling in for the winter in New York. After Trenton he cancelled General Charles Cornwallis's leave to go home to England and sent him to deal with Washington. On January 2, 1777, Cornwallis marched on Trenton with about 5,500 men and 28 cannon. The Americans held the line of Assunpink Creek, then slipped away during the night, and on January 3 beat a British force at **Princeton**. The days from December 25 to January 3 are now called the Ten Crucial Days.",
+    "The Hessian prisoners were marched into Philadelphia, which German printmakers later illustrated, and many were held around Lancaster, Pennsylvania, a town with a large German-speaking population. Some of them liked what they saw. Of all the German soldiers sent to America, historian Friederike Baer estimates that 5,000 to 6,000 stayed in North America after the war, and as many as 3,500 settled in the United States."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-23/hessian-prisoners-philadelphia-engraving.jpg",
+   "caption": "An 18th-century German print. The caption reads: \"The Hessians, surprised at Trenton by General Washington on 25 Dec. 1776, are brought into Philadelphia as prisoners of war.\" (The date in the print is off by a day.)",
+   "credit": "Library of Congress, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Die_Hessen,_vom_General_Washington_am_25ten_Dec._1776,_zu_Trenton_%C3%BCberfallen,_werden_als_Kriegsgefangne_in_Philadelphia_eingebracht.jpg"
+  },
+  {
+   "type": "myth",
+   "claim": "Leutze's painting shows what the crossing looked like.",
+   "verdict": "Mostly no",
+   "text": "The Metropolitan Museum, which owns it, lists the problems itself. The boats are crossing in the wrong direction. The ice floes are impossibly large. There were no horses or artillery in the real boats, and the boat in the picture is far too small for what it carries. The crossing happened at night, but Leutze painted dawn. He used the Rhine in Germany as a stand-in for the Delaware. Many historians also point out that the flag shown wasn't adopted until 1777. Leutze wasn't making a record. He was making a symbol."
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Aug 27, 1776",
+     "title": "Defeat on Long Island",
+     "text": "Washington's army is beaten. Glover's Marblehead men ferry about 9,000 soldiers to safety across the East River."
+    },
+    {
+     "when": "Nov 16",
+     "title": "Fort Washington falls",
+     "text": "The Manhattan garrison surrenders. The army retreats across New Jersey."
+    },
+    {
+     "when": "Early Dec",
+     "title": "Over the Delaware",
+     "text": "The army crosses into Pennsylvania. Washington orders every boat on the river collected."
+    },
+    {
+     "when": "Dec 19",
+     "title": "The American Crisis",
+     "text": "Thomas Paine's essay is published: \"These are the times that try men's souls.\""
+    },
+    {
+     "when": "Dec 25, evening",
+     "title": "The crossing begins",
+     "text": "Troops start crossing at McConkey's Ferry. A nor'easter hits around 11 p.m."
+    },
+    {
+     "when": "Dec 26, 3 to 4 a.m.",
+     "title": "All across",
+     "text": "The last guns are over by 3 a.m. The army starts marching near 4."
+    },
+    {
+     "when": "Dec 26, 8 a.m.",
+     "title": "The attack",
+     "text": "Both divisions hit Trenton. The battle lasts about an hour."
+    },
+    {
+     "when": "Dec 26, night",
+     "title": "Rall dies",
+     "text": "The army and its prisoners cross back into Pennsylvania. Rall dies of his wounds in Trenton."
+    },
+    {
+     "when": "Dec 30",
+     "title": "Back again",
+     "text": "Washington crosses the Delaware for the third time that week and asks his men to stay on for a $10 bounty."
+    },
+    {
+     "when": "Jan 2, 1777",
+     "title": "Second Trenton",
+     "text": "Cornwallis attacks along Assunpink Creek and is held off until dark."
+    },
+    {
+     "when": "Jan 3, 1777",
+     "title": "Princeton",
+     "text": "After a night march, Washington wins at Princeton."
+    },
+    {
+     "when": "1851",
+     "title": "The painting",
+     "text": "Emanuel Leutze finishes his huge canvas in Düsseldorf. The Met receives it as a gift in 1897."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Why a small battle mattered",
+   "paras": [
+    "Trenton was tiny by the standards of the war. Fewer than 4,000 men were involved on both sides, and it lasted an hour. Its effect was out of proportion to its size. Mount Vernon's historians write that the victory rebuilt American morale after a summer of defeats. It persuaded enough soldiers to stay that Washington could win again at Princeton, and it showed doubters that the Continental Army could still win battles.",
+    "It also looks different depending on where you stand. For a farmer's son from Hesse who never chose to fight in America, Trenton meant months as a prisoner far from home, and for some of them it was the start of a new life in Pennsylvania. For men like Caesar Glover, it was one more hard night of a war being fought in the name of liberty by a country that still allowed slavery, including in the boat crews. Next time you see the Leutze painting, look past the man standing in the bow. The people who got the army across were the ones holding the poles."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Objects",
+     "title": "Washington Crossing the Delaware (1851), the painting itself",
+     "source": "The Metropolitan Museum of Art",
+     "url": "https://www.metmuseum.org/art/collection/search/11417",
+     "note": "High-resolution image and an audio guide that discusses what the painting leaves out."
+    },
+    {
+     "kind": "Interactive",
+     "title": "First Battle of Trenton battle map",
+     "source": "American Battlefield Trust",
+     "url": "https://www.battlefields.org/learn/maps/trenton-first-battle-dec-26-1776"
+    },
+    {
+     "kind": "Photos",
+     "title": "The crossing site today, with replica Durham boats",
+     "source": "Washington Crossing Historic Park",
+     "url": "https://www.washingtoncrossingpark.org/cross-with-us/history/"
+    },
+    {
+     "kind": "Objects",
+     "title": "Washington's own report of the battle to John Hancock, December 27, 1776",
+     "source": "Founders Online, National Archives",
+     "url": "https://founders.archives.gov/documents/Washington/03-07-02-0355"
+    },
+    {
+     "kind": "Objects",
+     "title": "Caesar Glover: a legacy of service and resilience",
+     "source": "National Park Service",
+     "url": "https://www.nps.gov/articles/000/caesar-glover-a-legacy-of-service-and-resilience.htm"
+    },
+    {
+     "kind": "Objects",
+     "title": "The full text of The American Crisis",
+     "source": "ushistory.org (Independence Hall Association)",
+     "url": "https://ushistory.org/PAINE/crisis/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Washington need to attack before the end of December 1776?",
+   "options": [
+    "Congress had ordered him to",
+    "Most of his soldiers' enlistments were about to expire",
+    "The British were about to receive reinforcements from Canada",
+    "The Delaware was about to freeze solid"
+   ],
+   "a": 1,
+   "why": "Thousands of enlistments ran out at the end of the year. A U.S. Army history says the army would have shrunk to about 1,500 men."
+  },
+  {
+   "q": "What were Durham boats normally used for?",
+   "options": [
+    "Fishing for cod",
+    "Carrying iron ore and pig iron",
+    "Ferrying passengers between Philadelphia and New York",
+    "Warships of the Pennsylvania navy"
+   ],
+   "a": 1,
+   "why": "They were long, shallow-draft cargo boats built to haul iron down the Delaware."
+  },
+  {
+   "q": "What happened to the two supporting columns under Cadwalader and Ewing?",
+   "options": [
+    "They attacked Trenton from the south",
+    "They were captured by the British",
+    "They couldn't cross because of the ice",
+    "They arrived a day late"
+   ],
+   "a": 2,
+   "why": "Both forces were stopped by the ice-choked river, so Washington attacked with only his own 2,400 men."
+  },
+  {
+   "q": "What does the evidence say about the Hessians being drunk on Christmas?",
+   "options": [
+    "Washington's letter confirms it",
+    "There's no evidence for it, and Rall had been warned",
+    "Only the officers were drunk",
+    "They had drunk the 40 hogsheads of rum the night before"
+   ],
+   "a": 1,
+   "why": "The garrison had been raided for weeks and slept in uniform. The rum was found and partly drunk by the Americans after the battle."
+  },
+  {
+   "q": "According to the engineer's corner model, what slowed the crossing most?",
+   "options": [
+    "Too few boats for the infantry",
+    "The four flats carrying guns and horses",
+    "The distance across the river",
+    "Waiting for Glover's regiment to arrive"
+   ],
+   "a": 1,
+   "why": "Four waves of Durham boats could move the infantry in about two hours. The guns and horses on four flats took more than twice as long, matching Washington's report that the artillery wasn't over until 3 a.m."
+  },
+  {
+   "q": "Which future U.S. president was wounded at Trenton?",
+   "options": [
+    "John Adams",
+    "Thomas Jefferson",
+    "James Monroe",
+    "Andrew Jackson"
+   ],
+   "a": 2,
+   "why": "James Monroe, then an 18-year-old lieutenant, was wounded in the fighting."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of Trenton",
+   "publisher": "George Washington's Mount Vernon, Digital Encyclopedia",
+   "url": "https://mountvernon.org/encyclopedia/battle-trenton"
+  },
+  {
+   "title": "10 Facts about Washington's Crossing of the Delaware River",
+   "publisher": "George Washington's Mount Vernon",
+   "url": "https://mountvernon.org/george-washington/the-revolutionary-war/the-trenton-princeton-campaign/10-facts-about-washingtons-crossing-of-the-delaware-river"
+  },
+  {
+   "title": "The Trenton-Princeton Campaign",
+   "publisher": "George Washington's Mount Vernon",
+   "url": "https://edit.mountvernon.org/george-washington/the-revolutionary-war/the-trenton-princeton-campaign"
+  },
+  {
+   "title": "From George Washington to John Hancock, 27 December 1776",
+   "publisher": "Founders Online, National Archives",
+   "url": "https://founders.archives.gov/documents/Washington/03-07-02-0355"
+  },
+  {
+   "title": "Trenton",
+   "publisher": "American Battlefield Trust",
+   "url": "https://www.battlefields.org/learn/battles/trenton"
+  },
+  {
+   "title": "The Ten Crucial Days: A Second Success at Trenton",
+   "publisher": "American Battlefield Trust",
+   "url": "https://www.battlefields.org/learn/articles/ten-crucial-days-second-success-trenton"
+  },
+  {
+   "title": "Hessians",
+   "publisher": "American Battlefield Trust",
+   "url": "https://www.battlefields.org/learn/articles/hessians"
+  },
+  {
+   "title": "A Christmas surprise",
+   "publisher": "U.S. Army (Rodney Foytik, U.S. Army Heritage and Education Center), 2007",
+   "url": "https://www.army.mil/article/6634/a_christmas_surprise"
+  },
+  {
+   "title": "The Hessians were supposed to quickly end the American Revolution",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://smithsonianmag.com/history/the-hessians-were-supposed-to-quickly-end-the-american-revolution-instead-they-endured-years-of-battles-and-suffered-thousands-of-casualties-180989252"
+  },
+  {
+   "title": "Christmas Night, 1776: How Did They Cross?",
+   "publisher": "Journal of the American Revolution (William Welsch), 2020",
+   "url": "https://allthingsliberty.com/2020/12/christmas-night-1776-how-did-they-cross/"
+  },
+  {
+   "title": "Washington Crossing Historic Park: The Revolutionary War",
+   "publisher": "Pennsylvania Department of Conservation and Natural Resources",
+   "url": "https://www.pa.gov/en/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/washington-crossing-historic-park/history.html"
+  },
+  {
+   "title": "Were the Hessians drunk at Trenton?",
+   "publisher": "Washington Crossing Park Association",
+   "url": "https://www.washingtoncrossingpark.org/hessians-drunk/"
+  },
+  {
+   "title": "A Hero of 1776 (John Glover)",
+   "publisher": "National Park Service, Salem Maritime",
+   "url": "https://www.nps.gov/sapa/planyourvisit/overlooked-hero_a-hero-of-1776.htm"
+  },
+  {
+   "title": "Caesar Glover: A Legacy of Service and Resilience",
+   "publisher": "National Park Service",
+   "url": "https://www.nps.gov/articles/000/caesar-glover-a-legacy-of-service-and-resilience.htm"
+  },
+  {
+   "title": "The 1776 Publication of The American Crisis No. 1",
+   "publisher": "Council on Foreign Relations",
+   "url": "https://www.cfr.org/articles/the-1776-publication-of-the-american-crisis-no-1"
+  },
+  {
+   "title": "Washington Crossing the Delaware (97.34)",
+   "publisher": "The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/art/collection/search/11417"
+  },
+  {
+   "title": "Beyond Myths: Look Again",
+   "publisher": "The Metropolitan Museum of Art",
+   "url": "https://www.metmuseum.org/primer/american-wing/beyond-myths"
+  },
+  {
+   "title": "Images: Leutze painting, Trumbull painting, Faden map (1777), German print of Hessian prisoners",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Battle_of_Trenton"
+  }
+ ]
+}
