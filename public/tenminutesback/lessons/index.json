@@ -2,6 +2,25 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-24",
+   "date": "2026-12-24",
+   "title": "The Morning the Strait Moved",
+   "dek": "Before dawn on December 28, 1908, the ground under the Strait of Messina shook for more than half a minute. Two cities fell, and then the sea came in.",
+   "year": 1908,
+   "yearLabel": "1908",
+   "region": "Europe",
+   "place": "Messina (Sicily) and Reggio Calabria, Italy",
+   "themes": [
+    "Disasters",
+    "Science & engineering",
+    "Influential people",
+    "Turning points"
+   ],
+   "minutes": 11,
+   "accent": "#7a2e1f",
+   "file": "lessons/2026-12-24.json"
+  },
+  {
    "id": "2026-12-23",
    "date": "2026-12-23",
    "title": "Victory or Death at Trenton",

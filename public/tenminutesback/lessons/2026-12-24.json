@@ -1,0 +1,439 @@
+{
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "title": "The Morning the Strait Moved",
+ "dek": "Before dawn on December 28, 1908, the ground under the Strait of Messina shook for more than half a minute. Two cities fell, and then the sea came in.",
+ "yearLabel": "1908",
+ "year": 1908,
+ "region": "Europe",
+ "place": "Messina (Sicily) and Reggio Calabria, Italy",
+ "themes": [
+  "Disasters",
+  "Science & engineering",
+  "Influential people",
+  "Turning points"
+ ],
+ "minutes": 11,
+ "accent": "#7a2e1f",
+ "accent2": "#1d4f6e",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='msn-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='150' fill='url(#msn-sky)'/>\n<path class='far' d='M0 112 C40 92 80 86 120 96 C160 80 200 70 240 84 C280 72 330 78 400 92 V140 H0 Z'/>\n<path class='far' opacity='.6' d='M0 128 C70 118 150 124 220 116 C290 110 350 120 400 116 V142 H0 Z'/>\n<g class='ink' opacity='.25'><rect x='30' y='10' width='1' height='22' transform='rotate(12 30 10)'/><rect x='90' y='24' width='1' height='22' transform='rotate(12 90 24)'/><rect x='150' y='6' width='1' height='22' transform='rotate(12 150 6)'/><rect x='210' y='30' width='1' height='22' transform='rotate(12 210 30)'/><rect x='270' y='12' width='1' height='22' transform='rotate(12 270 12)'/><rect x='330' y='26' width='1' height='22' transform='rotate(12 330 26)'/><rect x='380' y='8' width='1' height='22' transform='rotate(12 380 8)'/></g>\n<rect class='water' y='138' width='400' height='102'/>\n<rect class='water-hi' x='40' y='160' width='50' height='2' rx='1'/><rect class='water-hi' x='150' y='172' width='70' height='2' rx='1'/><rect class='water-hi' x='60' y='196' width='40' height='2' rx='1'/>\n<path class='acc2' opacity='.55' d='M230 240 C232 200 250 160 290 138 C320 122 350 124 372 138 C356 136 340 142 334 152 C350 150 362 156 366 166 C380 160 392 164 400 170 V240 Z'/>\n<path class='water-hi' d='M290 138 C320 122 350 124 372 138 C356 136 340 142 334 152 C326 140 310 134 290 138 Z'/>\n<g class='ink'><path d='M200 150 H244 L238 158 H206 Z' transform='rotate(-10 222 154)'/><rect x='220' y='124' width='2' height='26' transform='rotate(-10 222 154)'/><rect x='232' y='130' width='2' height='20' transform='rotate(-10 222 154)'/></g>\n<g class='smoke2'><circle cx='70' cy='86' r='10'/><circle cx='78' cy='66' r='14'/><circle cx='66' cy='44' r='18'/></g>\n<g class='smoke'><circle cx='60' cy='92' r='8'/><circle cx='64' cy='74' r='11'/><circle cx='56' cy='54' r='14'/><circle cx='68' cy='30' r='17'/></g>\n<path class='acc' d='M52 120 L56 104 L60 114 L64 98 L68 112 L72 106 L76 120 Z'/>\n<path class='glow' d='M58 120 L62 110 L66 120 Z'/>\n<path class='fg' d='M0 170 H230 C226 190 222 214 220 240 H0 Z'/>\n<rect class='house' x='0' y='116' width='46' height='54'/><path class='roof' d='M-4 118 L18 104 L28 112 L34 106 L50 118 Z'/>\n<rect class='glow' x='8' y='126' width='8' height='10'/><rect class='glow' x='26' y='126' width='8' height='10'/><rect class='ink' x='8' y='146' width='8' height='10'/>\n<path class='house2' d='M46 170 V124 L62 120 L72 132 L84 126 L100 130 V170 Z'/>\n<rect class='ink' x='54' y='140' width='8' height='12'/><rect class='ink' x='76' y='142' width='8' height='10'/>\n<path class='house' d='M100 170 V128 H140 L136 138 L146 146 V170 Z'/>\n<rect class='glow' x='108' y='138' width='8' height='10'/><rect class='ink' x='124' y='150' width='8' height='10'/>\n<path class='house2' d='M146 170 V136 L162 132 L176 140 L196 134 V170 Z'/>\n<rect class='ink' x='156' y='148' width='8' height='10'/><rect class='glow' x='178' y='146' width='7' height='9'/>\n<g class='wood'><rect x='20' y='182' width='40' height='5' transform='rotate(-8 20 182)'/><rect x='70' y='190' width='30' height='4' transform='rotate(14 70 190)'/><rect x='130' y='184' width='36' height='5' transform='rotate(-4 130 184)'/></g>\n<g class='house2' opacity='.9'><rect x='96' y='200' width='14' height='10' transform='rotate(18 96 200)'/><rect x='44' y='206' width='18' height='12' transform='rotate(-12 44 206)'/><rect x='170' y='200' width='16' height='10' transform='rotate(8 170 200)'/></g>\n<g class='ink'><circle cx='120' cy='206' r='3'/><rect x='117.5' y='209' width='5' height='10' rx='2'/><circle cx='130' cy='207' r='2.6'/><rect x='127.8' y='209.6' width='4.4' height='9' rx='2'/><circle cx='190' cy='214' r='3'/><rect x='187.5' y='217' width='5' height='10' rx='2'/></g>\n</svg>",
+ "heroAlt": "Illustration: a ruined row of seafront buildings at dawn in the rain, a fire burning, people climbing through rubble, a ship in the strait and a large wave rising toward the shore.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "5:20 a.m.",
+     "l": "local time of the main shock, Monday, December 28, 1908"
+    },
+    {
+     "v": "7.1",
+     "l": "estimated moment magnitude (Mw)"
+    },
+    {
+     "v": "80,000+",
+     "l": "deaths; modern estimates run from about 80,000 to 100,000"
+    },
+    {
+     "v": "10 min",
+     "l": "or less before the tsunami hit both shores"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Two cities facing each other",
+   "paras": [
+    "Stand on the waterfront of **Messina**, on the northeastern tip of Sicily, and you can see mainland Italy across the water. The Strait of Messina is only a few kilometres wide at its northern end. On the far shore sits **Reggio Calabria**. In 1908 ferries, fishing boats and steamers crossed between them every day.",
+    "Messina was a rich port city with a long memory of disaster. Sicilians and Calabrians call their region *la terra ballerina*, the dancing land. An earthquake in 1693 killed about 60,000 people in southern Sicily, and a sequence of quakes in 1783 killed about 50,000 in Calabria and wrecked Messina. After 1783 the city rebuilt its grand seafront row of palaces, the **Palazzata**, along the curve of its sickle-shaped harbour.",
+    "By late 1908 the Christmas holidays were still going. Most families were asleep in masonry buildings, many of them standing on weak ground near the shore."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-24/messina-1783-broadside.jpg",
+   "caption": "A German broadside about the 1783 earthquake that wrecked Messina, printed in Augsburg the same year. It shows collapsing buildings, fires and ships tossed in the harbour. People in 1908 knew their city had been destroyed before.",
+   "credit": "F. M. Will, Augsburg, 1783, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Einblattdruck_-_Messina_-_Erdbeben_1783_-_Will.jpg"
+  },
+  {
+   "type": "figure",
+   "h": "Map: the Strait of Messina in 1908",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='mland coast' d='M0 82 L74 93 L147 74 L209 62 L239 61 L221 74 L200 101 L187 120 L193 128 L181 136 L160 163 L129 241 L104 287 L68 319 L55 334 L31 365 L18 388 L6 404 L0 410 Z'/>\n<path class='mland coast' d='M368 23 L332 47 L276 74 L246 89 L233 101 L233 124 L243 155 L233 186 L230 225 L233 256 L258 311 L301 334 L368 326 Z'/>\n<path class='route2' d='M209 93 C190 140 160 210 130 280 C116 312 104 336 98 350'/>\n<circle class='zone' cx='181' cy='124' r='14'/>\n<circle class='zone' cx='236' cy='186' r='12'/>\n<text class='lbl-w' x='120' y='34' text-anchor='middle'>Tyrrhenian Sea</text>\n<text class='lbl-w' x='250' y='400' text-anchor='middle'>Ionian Sea</text>\n<text class='lbl-w' transform='rotate(-68 196 210)' x='196' y='210' text-anchor='middle'>Strait of Messina</text>\n<text class='lbl-p' x='70' y='200' text-anchor='middle'>SICILY</text>\n<text class='lbl-p' x='306' y='220' text-anchor='middle'>CALABRIA</text>\n<text class='lbl' x='150' y='128' text-anchor='end'>Messina</text>\n<text class='lbl' x='256' y='190'>Reggio Calabria</text>\n<text class='lbl' x='30' y='400'>Taormina</text>\n<g class='compass'><path d='M336 50 L342 68 L336 64 L330 68 Z'/><text class='lbl' x='336' y='44' text-anchor='middle'>N</text></g>\n<rect class='ink' x='14' y='428' width='70' height='3'/><text class='lbl' x='14' y='422'>10 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='170' cy='190' r='8'/><text x='170' y='193.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='196' cy='136' r='8'/><text x='196' y='139.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='222' cy='196' r='8'/><text x='222' y='199.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='246' cy='106' r='8'/><text x='246' y='109.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='112' cy='336' r='8'/><text x='112' y='339.5' text-anchor='middle'>5</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The dotted line is the approximate trace of the offshore fault proposed in a 2019 study; other researchers place the source elsewhere in the strait. Shaded circles mark the two cities that were destroyed.",
+   "legend": [
+    "Approximate area of the rupture under the strait (exact fault still debated)",
+    "Messina's harbour and the Palazzata seafront, flattened by the shaking and then hit by the tsunami",
+    "Reggio Calabria's waterfront, also struck by the shaking and the tsunami",
+    "Villa San Giovanni and the Calabrian ferry landings, near the strait's narrow northern end",
+    "Southern end of the Messina-Taormina fault as modelled in 2019"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Half a minute",
+   "paras": [
+    "At 5:20 in the morning the ground began to shake. The Italian National Institute of Geophysics and Volcanology (INGV) says the vibration lasted more than 30 seconds; other accounts give 30 to 42 seconds. That is a long time for a poorly built masonry house to hold together.",
+    "About 90 percent of the buildings in Messina and Reggio were destroyed or badly damaged. Italy's Civil Protection Department blames two things above all: weak foundation ground and poor building quality. Buildings collapsed onto families still in their beds. The Palazzata, rebuilt after 1783, came down again. Broken pipes fed fires in Messina, and a cold rain soon started to fall on the ruins.",
+    "In the dark, survivors who could crawl out headed for open space. In Messina that meant the waterfront, where the wide quays seemed safer than narrow streets lined with tottering walls."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a survivor in Messina",
+   "prompt": "The shaking has stopped. Your building is half collapsed, it's dark and raining, and you can hear people calling for help under the rubble. Which way do you go?",
+   "options": [
+    {
+     "label": "Down to the wide quays by the harbour, away from falling walls",
+     "result": "This felt like the safest choice, and many people made it. The open waterfront was the lowest ground in the city."
+    },
+    {
+     "label": "Uphill, away from the sea, through the wrecked streets",
+     "result": "Slower and frightening in the dark, with aftershocks shaking loose more stone, but it puts height between you and the water."
+    },
+    {
+     "label": "Stay and dig for the people you can hear",
+     "result": "Thousands of survivors did exactly this, with bare hands, for hours and days."
+    }
+   ],
+   "reveal": "Within about ten minutes the sea pulled back and then came in as a tsunami, sweeping the low ground on both sides of the strait. People who had gathered on the quays were among its victims. Nobody in 1908 had warning systems or tsunami drills, and the instinct to escape walls led many people toward the water."
+  },
+  {
+   "type": "text",
+   "h": "The sea comes in",
+   "paras": [
+    "Witnesses on both shores saw the water drain away from the harbours first. Then it returned. Wave heights reported by scientists range from about 8 m to more than 10 m, and one study cited in a 2019 paper records run-up as high as 13 m at one spot. The wave smashed boats against the quays and ran into the lower parts of both cities. One estimate puts the tsunami's own death toll at about 2,000.",
+    "The disaster also cut the cities off. The tsunami broke the submarine telegraph cables across the strait, so telegraph and telephone links were partly down, and damaged railways slowed relief by land. The shaking was felt as far away as Malta, Greece, Albania and Montenegro, but for most of December 28 the rest of Italy had little idea how bad it was."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "How many died? It depends who you ask",
+   "unit": "deaths",
+   "items": [
+    {
+     "label": "Civil Protection Dept.",
+     "value": 80000
+    },
+    {
+     "label": "Scientific Reports, 2019",
+     "value": 80000
+    },
+    {
+     "label": "INGV, 2021",
+     "value": 100000
+    },
+    {
+     "label": "Older accounts, high end",
+     "value": 200000
+    }
+   ],
+   "note": "Records were destroyed along with the city halls, many bodies were never recovered, and population figures for the holiday season were uncertain. The 2019 paper says \"more than\" 80,000. Modern scientific and government sources cluster between 80,000 and about 100,000."
+  },
+  {
+   "type": "myth",
+   "claim": "The 1908 earthquake killed 200,000 people.",
+   "verdict": "Probably too high",
+   "text": "Older accounts and some popular histories give figures as high as 200,000, and US Navy and encyclopedia summaries still quote that as the top of the range. Modern Italian government and scientific sources give about 80,000 to 100,000. Both sides agree the true number will never be known. Whichever figure you use, a 2019 study calls it the most destructive earthquake in Europe in the 20th and 21st centuries."
+  },
+  {
+   "type": "text",
+   "h": "Strangers in the harbour",
+   "paras": [
+    "The first help came from whoever was already nearby. Italian sailors went to work at once, and four British merchant ships in the strait sent their crews ashore. On Tuesday morning the British cruiser **HMS Sutlej** arrived, and so did Russian warships of the Baltic squadron, including the battleships *Tsesarevich* and *Slava*.",
+    "Russian sailors dug survivors out of the ruins and, in the first chaotic days, were the only organised force keeping order in Messina. Some of them were killed when an aftershock brought walls down on top of them. King **Victor Emmanuel III** reached the city on December 30 aboard the battleship *Napoli*, and the government put the area under martial law with General Francesco Mazza in charge.",
+    "Ordinary survivors lived through weeks of cold and hunger in the open or in tent camps. The Italian government moved many of them to other cities. Others left the country altogether: in January 1909 the emigrant ship *Florida* sailed from Naples for New York carrying about 850 passengers, many of them refugees from the earthquake. Close to the American coast she collided with the liner *Republic* in fog. Three people aboard *Florida* died, and the damaged ship still made it into New York harbor."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-24/two-sicilies-1783-map.jpg",
+   "caption": "A British map from 1783 of the Kingdom of the Two Sicilies, drawn to show the places destroyed by that year's earthquakes. The same stretch of coast on both sides of the strait was hit again in 1908.",
+   "credit": "Anonymous engraver, 1783, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Two_Sicilies_1783.jpg"
+  },
+  {
+   "type": "text",
+   "h": "The Americans arrive",
+   "paras": [
+    "The US Navy's **Great White Fleet**, sixteen battleships on a world cruise, was steaming home through the Mediterranean. The small station ship USS *Scorpion* came from Constantinople and reached Messina on January 3, 1909, the first American naval vessel on the scene. The supply ship *Culgoa* brought hundreds of tons of food, the tender *Yankton* brought six Navy surgeons, and the flagship *Connecticut* called on January 9.",
+    "Some of the American work was personal. The US consul in Messina, Arthur S. Cheney, and his wife Laura had been killed, and the battleship *Illinois* came to recover their bodies. The supply ship *Celtic* carried a prefabricated hospital from the United States. Americans living in Italy paid for and staffed an \"American Village\" of shelters, and a Navy detachment under Assistant Surgeon Martin Donelson stayed to build housing until June 1909."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're running the relief effort",
+   "prompt": "It's January 1909. Messina is a field of rubble, aftershocks keep coming, and tens of thousands of survivors are living in tents. You can put your ships, money and workers into one thing first. What do you choose?",
+   "options": [
+    {
+     "label": "Ship survivors out to other Italian cities",
+     "result": "This empties the danger zone fast and gets people into real buildings, but it scatters families and may empty the city for good."
+    },
+    {
+     "label": "Build wooden shelters on site",
+     "result": "Survivors can stay near their homes, jobs and missing relatives. It is slower and needs lumber, carpenters and ships to bring them."
+    },
+    {
+     "label": "Start clearing the rubble to rebuild",
+     "result": "Rebuilding is the long-term goal, but heavy clearing while aftershocks continue is dangerous, and bodies are still buried."
+    }
+   ],
+   "reveal": "In practice the authorities did all three in stages. The government relocated many survivors to other cities, while Italian and foreign groups set up camps and shelters on site, including a tent city paid for by a bank in Parma and the American Village. Major rubble clearing didn't begin until May 1909."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: rebuilding a magnitude from a fault",
+   "intro": "Moment magnitude comes from the seismic moment, M0 = mu x A x D, where mu is the shear rigidity of the rock, A is the area of fault that slipped and D is the average slip. A 2019 study modelled the 1908 rupture as a fault 58 km long and 15 km wide (down-dip), with about 5 m of slip at depth and 0.5 m at the seabed.",
+   "lines": [
+    "Assume mu = 3.0 x 10^10 Pa (a standard value for crustal rock)",
+    "A = L x W = 58,000 m x 15,000 m = 8.7 x 10^8 m^2",
+    "Assume an average slip D = 3 m (between the 0.5 m at the surface and 5 m at depth)",
+    "M0 = 3.0 x 10^10 x 8.7 x 10^8 x 3 = 7.83 x 10^19 N m",
+    "Mw = (2/3) x (log10 M0 - 9.1) = (2/3) x (19.894 - 9.1) = (2/3) x 10.794 = 7.20",
+    "With D = 2 m instead: M0 = 5.22 x 10^19 N m, Mw = (2/3) x (19.718 - 9.1) = 7.08",
+    "Tsunami speed in water of depth h: c = sqrt(g x h). Assume h = 500 m: c = sqrt(9.81 x 500) = 70.0 m/s (about 252 km/h)",
+    "Time to cover an assumed 10 km from the source to shore: t = 10,000 m / 70.0 m/s = 143 s, about 2.4 minutes. Even in 100 m of water (c = 31.3 m/s) it takes only about 5.3 minutes"
+   ],
+   "note": "Assumptions: the rigidity, the average slip, the water depth and the 10 km distance are rounded values chosen for illustration, and the strait's depth varies a lot from north to south. The fault model gives a magnitude close to the accepted Mw 7.1. The wave-speed numbers show why some researchers find the reported 8 to 10 minute delay surprising for a wave made directly by the fault, and why a submarine landslide set off by the shaking has been proposed as part of the cause."
+  },
+  {
+   "type": "myth",
+   "claim": "Scientists know exactly which fault broke in 1908.",
+   "verdict": "Still debated",
+   "text": "More than a century later there is no agreed answer. A 2019 study in Scientific Reports used old leveling surveys from 1907 to 1909 and found the best fit on the offshore Messina-Taormina fault, a normal fault dipping about 70 degrees to the east. A 2021 study led by the University of Catania, the University of Kiel and INGV used 35 seismic reflection profiles to map a different fault along the axis of the strait, about 3 km off the Sicilian coast and up to 34.5 km long. The source of the tsunami is argued over too: some researchers blame movement of the seafloor, others a submarine landslide, and some a mix of both."
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "1693",
+     "title": "Southeastern Sicily",
+     "text": "An earthquake kills about 60,000 people in southern Sicily."
+    },
+    {
+     "when": "February 1783",
+     "title": "Calabria and Messina",
+     "text": "A sequence of earthquakes kills about 50,000 people in Calabria and wrecks Messina. The Palazzata is later rebuilt."
+    },
+    {
+     "when": "Dec 28, 1908, 5:20 a.m.",
+     "title": "The main shock",
+     "text": "More than 30 seconds of violent shaking destroy most buildings in Messina and Reggio Calabria."
+    },
+    {
+     "when": "About 5:30 a.m.",
+     "title": "The tsunami",
+     "text": "In under ten minutes the sea withdraws and then floods the low ground on both sides of the strait."
+    },
+    {
+     "when": "Dec 29, 1908",
+     "title": "First warships",
+     "text": "HMS Sutlej and Russian warships including Tsesarevich and Slava arrive and send sailors ashore."
+    },
+    {
+     "when": "Dec 30, 1908",
+     "title": "The king arrives",
+     "text": "Victor Emmanuel III reaches Messina aboard the battleship Napoli. Martial law follows."
+    },
+    {
+     "when": "Jan 3, 1909",
+     "title": "USS Scorpion",
+     "text": "The first American naval ship reaches Messina. Culgoa, Yankton, Connecticut, Illinois and Celtic follow over the next weeks."
+    },
+    {
+     "when": "Jan 1909",
+     "title": "The Florida collision",
+     "text": "An emigrant ship carrying survivors from Naples collides with the liner Republic near New York."
+    },
+    {
+     "when": "1909",
+     "title": "A national building code",
+     "text": "A Royal Decree sets the first earthquake building standards for the whole of Italy."
+    },
+    {
+     "when": "May 1909",
+     "title": "Clearing begins",
+     "text": "Large-scale removal of the rubble finally starts."
+    },
+    {
+     "when": "June 1909",
+     "title": "Last US Navy team leaves",
+     "text": "Assistant Surgeon Martin Donelson's detachment, which built housing, is ordered home."
+    },
+    {
+     "when": "2019 and 2021",
+     "title": "The fault hunt",
+     "text": "Two new studies propose different faults under the strait. The debate continues."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "What the rubble taught",
+   "paras": [
+    "The most lasting change was on paper. In 1909 Italy issued its first Royal Decree with earthquake building standards valid for the whole country, and the disaster pushed the state toward classifying regions by seismic risk. The geologist **Giuseppe Mercalli** mapped the damage and rated the worst-hit area at intensity XI on the scale that carries his name.",
+    "Messina did come back, slowly. The city lost people at first as survivors were evacuated or emigrated, and then workers arrived from elsewhere to rebuild it, so its population afterward was partly new. Seismologists still study 1908 closely. INGV calls it the most powerful earthquake in Europe of the instrumental era, and because surveyors had measured ground heights along the coast in 1907, scientists can test fault models against real before-and-after data.",
+    "The strait is still moving. INGV says Sicily and Calabria are separating by about 3.5 mm a year, the kind of slow strain that builds toward the next large earthquake on this coast."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Photos",
+     "title": "1908 Messina earthquake: photographs and prints",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/Category:1908_Messina_earthquake",
+     "note": "Includes photographs of the ruins taken in December 1908 by Luca Comerio."
+    },
+    {
+     "kind": "Photos",
+     "title": "Rovine dopo il terremoto di Messina (December 1908)",
+     "source": "Luca Comerio, via Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Comerio,_Luca_(1878-1940)_-_Rovine_dopo_il_terremoto_di_Messina_(dicembre_1908).jpg"
+    },
+    {
+     "kind": "Photos",
+     "title": "Reggio Calabria after the earthquake, panorama from the sea",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Reggio_terremoto_panorama_dal_mare.jpg"
+    },
+    {
+     "kind": "Photos",
+     "title": "Great White Fleet assists following Messina earthquake",
+     "source": "US Navy history (NHHC)",
+     "url": "https://usnhistory.navylive.dodlive.mil/Recent/Article-View/Article/2686554/great-white-fleet-assists-following-messina-earthquake"
+    },
+    {
+     "kind": "Film",
+     "title": "Rescue at Messina",
+     "source": "PBS American Experience",
+     "url": "https://www.pbs.org/wgbh/americanexperience/features/rescue-messina-earthquake",
+     "note": "Companion article to an American Experience film about the emigrant ship Florida and the liner Republic."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "At what time did the main shock strike on December 28, 1908?",
+   "options": [
+    "Just after midnight",
+    "About 5:20 a.m.",
+    "Noon",
+    "About 9:00 p.m."
+   ],
+   "a": 1,
+   "why": "It struck at about 5:20 a.m. local time, when most people were asleep indoors."
+  },
+  {
+   "q": "Why was the waterfront such a dangerous place for survivors to gather?",
+   "options": [
+    "Fires were worst there",
+    "A tsunami reached the shore within about ten minutes",
+    "Soldiers had closed it",
+    "The quays collapsed first"
+   ],
+   "a": 1,
+   "why": "The open quays felt safer than streets lined with walls, but the tsunami swept the low ground on both shores in under ten minutes."
+  },
+  {
+   "q": "What do Italy's Civil Protection Department and others give as the main reason so many buildings collapsed?",
+   "options": [
+    "Volcanic ash on the roofs",
+    "Weak foundation ground and poor building quality",
+    "Fires that had burned for days",
+    "Explosions in the harbour"
+   ],
+   "a": 1,
+   "why": "Rubble masonry on soft ground failed under more than 30 seconds of shaking."
+  },
+  {
+   "q": "Which navy's sailors were the first organised force keeping order in Messina in the first days?",
+   "options": [
+    "The French",
+    "The Japanese",
+    "The Russian",
+    "The Austrian"
+   ],
+   "a": 2,
+   "why": "Russian Baltic squadron ships, including Tsesarevich and Slava, arrived on December 29 and their sailors both dug for survivors and kept order."
+  },
+  {
+   "q": "In the engineer's corner, about how long would a tsunami take to cross 10 km of 500 m deep water?",
+   "options": [
+    "About 15 seconds",
+    "About 2.4 minutes",
+    "About 25 minutes",
+    "About 2 hours"
+   ],
+   "a": 1,
+   "why": "c = sqrt(9.81 x 500) is about 70 m/s, and 10,000 m divided by 70 m/s is about 143 s."
+  },
+  {
+   "q": "What lasting national change followed in 1909?",
+   "options": [
+    "Messina was abandoned for good",
+    "Italy's first nationwide earthquake building standards",
+    "A tsunami warning system for the Mediterranean",
+    "Calabria joined Sicily as one region"
+   ],
+   "a": 1,
+   "why": "A Royal Decree in 1909 introduced seismic building standards valid across the whole country."
+  }
+ ],
+ "sources": [
+  {
+   "title": "The earthquake and tsunami in Messina and Reggio Calabria",
+   "publisher": "Italian Civil Protection Department (Dipartimento della Protezione Civile)",
+   "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/earthquake-and-tsunami-messina-and-reggio-calabria/"
+  },
+  {
+   "title": "The fault that caused the 1908 earthquake was discovered in the seabed of the Strait of Messina (press release, 2021)",
+   "publisher": "INGV, Istituto Nazionale di Geofisica e Vulcanologia",
+   "url": "https://www.ingv.it/en/urp-press/Press-office/Press-releases/the-fault-that-caused-the-1908-earthquake-was-discovered-in-the-seabed-of-the-Strait-of-Messina"
+  },
+  {
+   "title": "Slip on a mapped normal fault for the 28th December 1908 Messina earthquake (Mw 7.1) in Italy",
+   "publisher": "Meschis et al., Scientific Reports (2019), via PubMed Central",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6482148"
+  },
+  {
+   "title": "December 28, 1908: The Tsunami of Messina",
+   "publisher": "David Bressan, Scientific American blogs",
+   "url": "https://www.scientificamerican.com/blog/history-of-geology/december-28-1908-the-tsunami-of-messina/"
+  },
+  {
+   "title": "Great White Fleet assists following Messina earthquake",
+   "publisher": "US Navy history, Naval History and Heritage Command",
+   "url": "https://usnhistory.navylive.dodlive.mil/Recent/Article-View/Article/2686554/great-white-fleet-assists-following-messina-earthquake"
+  },
+  {
+   "title": "The angels came in ships",
+   "publisher": "Ken Wright, Naval Historical Society of Australia (Naval Historical Review, 2009)",
+   "url": "https://navyhistory.au/the-angels-came-in-ships/"
+  },
+  {
+   "title": "Rescue at Messina",
+   "publisher": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/rescue-messina-earthquake"
+  },
+  {
+   "title": "Earthquake and tsunami devastate Sicily",
+   "publisher": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/earthquake-and-tsunami-devastate-sicily"
+  },
+  {
+   "title": "Earthquake hits southern Italy (December 28, 1908)",
+   "publisher": "HISTORY.com",
+   "url": "https://www.history.com/this-day-in-history/December-28/worst-european-earthquake"
+  },
+  {
+   "title": "1908 Messina earthquake and 1783 Calabria and Messina earthquake (categories, images used here)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:1908_Messina_earthquake"
+  }
+ ]
+}
