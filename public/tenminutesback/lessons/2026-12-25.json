@@ -1,0 +1,541 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "title": "Christmas on the Reef",
+ "dek": "Around midnight on Christmas Eve 1492, Columbus's flagship drifted onto a reef off northern Haiti. A Taíno chief named Guacanagarí sent his canoes to save what they could, and the wreck became the first Spanish settlement in the Americas.",
+ "yearLabel": "1492 to 1493",
+ "year": 1492,
+ "region": "Central and South America and the Caribbean",
+ "place": "Near Cap-Haïtien, northern Haiti (Hispaniola)",
+ "themes": [
+  "Influential people",
+  "Turning points",
+  "Disasters",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#1d5566",
+ "accent2": "#7a4a22",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='navidad-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='150' fill='url(#navidad-sky)'/>\n<circle class='glow' cx='330' cy='38' r='16'/>\n<g class='paper' opacity='.8'><circle cx='40' cy='26' r='1.2'/><circle cx='92' cy='14' r='1'/><circle cx='150' cy='34' r='1.3'/><circle cx='210' cy='18' r='1'/><circle cx='262' cy='44' r='1.1'/><circle cx='372' cy='80' r='1'/><circle cx='120' cy='62' r='.9'/></g>\n<path class='far' d='M0 120 C40 98 80 104 120 92 C160 80 200 96 240 100 C280 104 320 88 360 96 C380 100 392 104 400 102 V150 H0 Z'/>\n<rect class='water' y='138' width='400' height='102'/>\n<rect class='water-hi' x='20' y='160' width='50' height='2' rx='1'/><rect class='water-hi' x='130' y='212' width='70' height='2' rx='1'/><rect class='water-hi' x='250' y='226' width='60' height='2' rx='1'/><rect class='water-hi' x='60' y='196' width='40' height='2' rx='1'/>\n<path class='fg' opacity='.55' d='M196 168 C220 162 250 160 290 164 C310 166 330 170 340 174 C300 176 250 178 196 174 Z'/>\n<g transform='rotate(-11 266 160)'>\n<path class='ink' d='M214 150 H318 L306 172 H226 Z'/>\n<path class='ink' d='M210 150 L226 138 L236 150 Z'/><path class='ink' d='M300 150 L322 140 L320 150 Z'/>\n<rect class='wood' x='262' y='72' width='3' height='80'/><rect class='wood' x='236' y='94' width='2.4' height='58'/><rect class='wood' x='294' y='100' width='2' height='50'/>\n<path class='paper' opacity='.85' d='M246 82 H282 L278 120 H250 Z'/>\n<path class='paper' opacity='.7' d='M224 100 H248 L246 126 H226 Z'/>\n<path class='paper' opacity='.6' d='M296 104 L312 128 H296 Z'/>\n<rect class='acc' x='262' y='64' width='10' height='6'/>\n</g>\n<g class='smoke2' opacity='.5'><circle cx='238' cy='176' r='5'/><circle cx='300' cy='176' r='4'/></g>\n<path class='fg' d='M0 182 C30 176 70 174 110 178 C140 182 160 190 176 200 L176 240 H0 Z'/>\n<g class='wood'><path d='M118 206 C134 210 160 210 176 204 L172 212 C156 216 132 216 120 212 Z'/><path d='M160 186 C174 189 196 189 210 184 L207 191 C193 195 172 195 162 192 Z'/><path d='M70 222 C90 226 118 226 136 220 L132 229 C114 233 88 233 74 229 Z'/></g>\n<g class='ink'><circle cx='132' cy='202' r='2.2'/><rect x='130.4' y='204' width='3.2' height='5' rx='1'/><circle cx='146' cy='202' r='2.2'/><rect x='144.4' y='204' width='3.2' height='5' rx='1'/><circle cx='160' cy='201' r='2.2'/><rect x='158.4' y='203' width='3.2' height='5' rx='1'/>\n<circle cx='176' cy='182' r='2'/><rect x='174.5' y='184' width='3' height='4.6' rx='1'/><circle cx='190' cy='181' r='2'/><rect x='188.5' y='183' width='3' height='4.6' rx='1'/>\n<circle cx='88' cy='218' r='2.2'/><rect x='86.4' y='220' width='3.2' height='5' rx='1'/><circle cx='104' cy='218' r='2.2'/><rect x='102.4' y='220' width='3.2' height='5' rx='1'/><circle cx='120' cy='217' r='2.2'/><rect x='118.4' y='219' width='3.2' height='5' rx='1'/></g>\n<g class='wood'><rect x='137' y='196' width='1.4' height='14' transform='rotate(25 137 203)'/><rect x='194' y='176' width='1.2' height='12' transform='rotate(25 194 182)'/><rect x='108' y='212' width='1.4' height='14' transform='rotate(25 108 219)'/></g>\n<rect class='wood' x='30' y='140' width='3' height='44' transform='rotate(-6 30 184)'/>\n<g class='fg'><path d='M33 140 C20 132 8 136 2 142 C14 138 24 140 33 142 Z'/><path d='M33 140 C44 128 58 128 66 134 C54 134 44 138 33 142 Z'/><path d='M33 140 C28 126 34 118 40 116 C36 126 36 132 34 142 Z'/></g>\n<rect class='wood' x='84' y='150' width='3' height='32' transform='rotate(5 84 182)'/>\n<g class='fg'><path d='M86 150 C74 144 64 148 58 152 C70 150 78 151 86 153 Z'/><path d='M86 150 C96 140 108 142 114 146 C104 146 96 149 86 153 Z'/></g>\n<g><rect class='house' x='40' y='170' width='26' height='12'/><path class='roof' d='M36 171 L53 150 L70 171 Z'/><rect class='glow' x='50' y='174' width='6' height='8'/></g>\n<g><rect class='house2' x='96' y='166' width='20' height='12'/><path class='roof' d='M93 167 L106 151 L119 167 Z'/></g>\n<path class='acc' d='M10 196 L14 186 L18 194 L22 184 L26 196 Z'/><path class='glow' d='M15 196 L18 190 L21 196 Z'/>\n<path class='acc' d='M150 176 L153 168 L156 174 L159 166 L162 176 Z'/><path class='glow' d='M154 176 L156 171 L158 176 Z'/>\n</svg>",
+ "heroAlt": "Illustration: a tilted sailing ship stuck on a reef at night under the moon, while canoes full of people paddle out from a shore with palm trees, cone-roofed houses and fires.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "39",
+     "l": "men left behind at La Navidad (one account says 44)"
+    },
+    {
+     "v": "0",
+     "l": "of them still alive when Columbus came back"
+    },
+    {
+     "v": "17",
+     "l": "ships in the second fleet that found the ruins"
+    },
+    {
+     "v": "95,000 m²",
+     "l": "size of the Taíno town at En Bas Saline"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "An island of chiefdoms",
+   "paras": [
+    "In 1492 the island we now call Hispaniola, shared today by Haiti and the Dominican Republic, was home to the **Taíno**. They were farmers and sailors who grew manioc in raised mounds called conucos and paddled big dugout canoes between islands. Their society was organized into at least five hereditary chiefdoms, or cacicazgos. Each one took in somewhere between 70 and 100 communities, some of them with many hundreds of residents.",
+    "A paramount chief, the cacique, ruled each chiefdom, with regional chiefs under him. Below them sat two broad classes, the nitaínos (nobles, including religious specialists) and the naborías (commoners). Descent was probably traced through the mother's line, and women could be caciques.",
+    "The northwest of the island, roughly today's northern Haiti, belonged to a chiefdom called Marién. Its paramount chief was **Guacanagarí**. Archaeologists think his main town stood near the coast about 12 km east of modern Cap-Haïtien, at a place now called En Bas Saline. It covered about 95,000 square meters, making it one of the largest Taíno sites known in Haiti, and it was ringed by a raised earth bank about 20 meters wide."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-25/basel-woodcut-islands.jpg",
+   "caption": "A woodcut from an early printed edition of Columbus's letter about the voyage (Basel, 1493 or 1494). The artist had never seen the Caribbean, so the islands sprout European towers and the ship looks like a Mediterranean one. \"Hyspana\" is Hispaniola.",
+   "credit": "Unknown artist, Basel edition of Columbus's letter, via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:Columbus_Letter_(Basel_1493)_Illustration_2.jpg"
+  },
+  {
+   "type": "text",
+   "h": "Strangers on the coast",
+   "paras": [
+    "**Christopher Columbus**, a Genoese navigator sailing for the Spanish crown, had left Palos on August 3, 1492, with three ships. After a long stop in the Canary Islands he took his final departure from La Gomera on September 6. At two in the morning on October 12, a lookout his journal names as Rodrigo de Triana saw land in the Bahamas.",
+    "For the next two months the ships worked through the Bahamas and along Cuba, with Columbus asking everyone he met where the gold came from. By December only two of his ships were together. Martín Alonso Pinzón had taken the Pinta off on his own and would not rejoin until January. Columbus reached Hispaniola on December 6 and sailed east along its north coast with the flagship, the **Santa María**, and the little Niña.",
+    "The Santa María was a nao, a broad cargo ship built in Galicia and first called La Gallega. She was the biggest ship in the fleet and the clumsiest in shallow water. Her owner and master was **Juan de la Cosa**."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "How much the three ships could carry",
+   "unit": "tons",
+   "items": [
+    {
+     "label": "Santa María",
+     "value": 110
+    },
+    {
+     "label": "Niña",
+     "value": 60
+    },
+    {
+     "label": "Pinta",
+     "value": 60
+    }
+   ],
+   "note": "Tons here are toneladas, a measure of cargo space, as given by History.com. Sources disagree a little, and many give the Santa María as about 100 tons. No wreck or plans have been found, so every modern replica is an informed estimate."
+  },
+  {
+   "type": "text",
+   "h": "Midnight on Christmas Eve",
+   "paras": [
+    "On December 24 the ships were heading along the coast toward Guacanagarí's town. Around eleven at night Columbus went to sleep. The sailor at the tiller decided to rest too, and handed the steering to a ship's boy, something Columbus had strictly forbidden.",
+    "At midnight, the journal says, \"the current carried the ship toward one of the shoals that were there, upon which she struck.\" The boy felt the rudder scrape bottom and shouted. Columbus rushed on deck and ordered Juan de la Cosa and his men to row an anchor out astern, so the crew could winch the ship back off the reef. Instead, the boat headed for the Niña. By the time anyone came back to help, the tide had dropped and the hull had settled hard.",
+    "Soon \"she opened between the ribs,\" and water poured in. The ship sat on a reef roughly a league (about 5 to 6 km) off Picolet Point, near today's Cap-Haïtien. Nobody was killed, but the Spaniards now had only the small Niña, with no room to take everyone home."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the coast where the Santa María was lost",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='mland coast' d='M0 236 C14 228 30 214 44 206 C52 200 60 196 70 196 C78 210 86 232 100 248 C120 268 146 282 172 292 C196 300 220 300 246 296 C262 292 276 294 290 302 C300 326 316 344 334 340 C348 336 356 318 360 304 V440 H0 Z'/>\n<path class='mland coast' d='M0 236 C-4 220 0 180 6 160 C18 150 30 148 40 160 C46 176 50 190 44 206 C30 214 14 228 0 236 Z'/>\n<path class='route2' d='M118 226 C150 240 180 256 200 272'/>\n<path class='route' d='M60 120 C90 150 104 180 116 218'/>\n<circle class='zone' cx='120' cy='226' r='14'/>\n<path class='coast' fill='none' d='M96 214 C110 208 128 210 144 218 M150 222 C162 228 172 234 182 242'/>\n<text class='lbl-w' x='200' y='120' text-anchor='middle'>Atlantic Ocean</text>\n<text class='lbl-w' x='322' y='270' text-anchor='middle'>Bay of</text><text class='lbl-w' x='322' y='284' text-anchor='middle'>Caracol</text>\n<text class='lbl-p' x='60' y='280' text-anchor='middle'>CAP-HA&#207;TIEN</text>\n<text class='lbl-p' x='150' y='400' text-anchor='middle'>HAITI (HISPANIOLA)</text>\n<text class='lbl' x='176' y='346' text-anchor='middle'>Limonade</text>\n<text class='lbl' x='132' y='204' text-anchor='middle'>reefs</text>\n<text class='lbl' x='96' y='136' text-anchor='middle'>Santa Mar&#237;a's course</text>\n<g class='compass'><path d='M334 22 L340 40 L334 36 L328 40 Z'/><text class='lbl' x='334' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='16' y='30' width='50' height='3'/><text class='lbl' x='16' y='24'>5 km (approx.)</text>\n<circle class='ink' cx='60' cy='262' r='3'/>\n<g class='pin pin-acc'><circle cx='120' cy='226' r='8'/><text x='120' y='229.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='66' cy='196' r='8'/><text x='66' y='199.5' text-anchor='middle'>2</text></g>\n<g class='pin pin-acc'><circle cx='190' cy='306' r='8'/><text x='190' y='309.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='204' cy='326' r='8'/><text x='204' y='329.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='86' cy='220' r='8'/><text x='86' y='223.5' text-anchor='middle'>5</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The exact spot of the wreck is unknown, so pin 1 marks the general area described in Columbus's journal.",
+   "legend": [
+    "Approximate area of the reefs where the Santa María grounded, about midnight, December 24 to 25, 1492",
+    "Picolet Point, the headland Columbus used to fix the wreck's position",
+    "En Bas Saline: probable site of Guacanagarí's town and of La Navidad",
+    "Puerto Real, a Spanish town founded in 1503 about 2 km away",
+    "Cap-Haïtien harbour, where an anchor linked to the ship was recovered in 1955"
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're Guacanagarí",
+   "prompt": "In the middle of the night, word comes from the shore: the largest of the strangers' ships has broken open on the reef. Its crew is scrambling into boats, and its holds are full of cloth, iron tools, weapons and food you have never seen in such quantity. What do you do?",
+   "options": [
+    {
+     "label": "Send your canoes out to help them unload, and guard what comes ashore",
+     "result": "That is what the Spanish record says you did. It also says you set armed men around the goods all night."
+    },
+    {
+     "label": "Let your people take what they can from the wreck",
+     "result": "Plenty of rulers in history would have. Nothing in the surviving accounts suggests it happened."
+    },
+    {
+     "label": "Keep your distance and wait to see what the strangers do",
+     "result": "A cautious choice, and a reasonable one with armed strangers. It would have cost you any claim on their friendship."
+    }
+   ],
+   "reveal": "According to Columbus's journal, when the chief heard the news he \"shed tears and dispatched all the people of the town, with many very large canoes, to unload the ship.\" The next day he told Columbus not to grieve, \"for he would give him all he had,\" and gave the Spaniards two very large houses for their goods. We only have the Spanish side of this. Guacanagarí may have acted out of simple hospitality, but he also had rivals elsewhere on the island, and friends who carried steel blades and guns could be useful. Both can be true at once."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-25/de-bry-landing-1594.jpg",
+   "caption": "Columbus greeted by islanders bearing gifts, engraved by the workshop of Theodor de Bry in Frankfurt in 1594, a century after the events. The printed caption above the original plate names the chief who welcomed him as \"Guacanarillus,\" a Latinized Guacanagarí.",
+   "credit": "Theodor de Bry, Americae pars quarta (1594), Library of Congress, via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:Columbus_landing_on_Hispaniola,_Dec._6,_1492;_greeted_by_Arawak_Indians_LCCN2003680406.jpg"
+  },
+  {
+   "type": "text",
+   "h": "A fort built from a wreck",
+   "paras": [
+    "Columbus decided the disaster was a sign. The journal says he concluded that God \"had caused the shipwreck in order that he would make a settlement there.\" On December 26 he wrote: \"I have today ordered the construction of a fort, with a tower and a great trench.\"",
+    "The fort went up beside Guacanagarí's town, built from the Santa María's deck planks, hull timbers and nails. It was named **La Navidad**, Christmas, for the day of the wreck. It is often called the first Spanish settlement in the Americas.",
+    "The Niña could not carry everyone, and according to the journal many of the crew asked to stay. Most accounts say 39 men remained, under Diego de Arana, with orders to trade for gold and wait. Columbus sailed east in early January 1493, met the Pinta on the way, and reached Spain on March 15, 1493, with news that would change the world."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-25/basel-woodcut-fort.jpg",
+   "caption": "Another woodcut from the Basel edition of Columbus's letter, often read as the building of the fort on Hispaniola. Like the others it is pure imagination: La Navidad was a wooden stockade, not a stone castle.",
+   "credit": "Unknown artist, Basel edition of Columbus's letter, via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:Construction_of_Navidad_fort_in_Hispaniola_(1493).jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're a sailor on the Santa María",
+   "prompt": "It's early January 1493. The Admiral is about to sail home in the cramped Niña. He offers you a place in the new fort instead: a share of whatever gold is found, food from the friendly chief, and no winter crossing of the Atlantic in an overloaded boat. Do you stay or go?",
+   "options": [
+    {
+     "label": "Stay at La Navidad",
+     "result": "You would have had plenty of company. The journal says volunteers came forward without much persuading."
+    },
+    {
+     "label": "Squeeze into the Niña and go home",
+     "result": "A cramped winter crossing of the Atlantic, but a way home."
+    }
+   ],
+   "reveal": "Staying looked like the better deal. It was a fatal one. Every man left at La Navidad was dead within the year, and the ones who went home became the first Europeans to bring back a firsthand account of the Caribbean."
+  },
+  {
+   "type": "text",
+   "h": "Silence at La Navidad",
+   "paras": [
+    "Columbus came back fast. His second fleet left Cádiz on September 25, 1493, with 17 ships and somewhere between 1,200 and 1,500 men. It sighted Hispaniola on November 22 and anchored off La Navidad about five days later. The ships fired their cannon as a greeting. Nothing answered.",
+    "The next day the Spaniards found the fort burned, its stockade knocked down and its chests broken open. All 39 men were dead. Bodies turned up over the following days.",
+    "What had happened came out piece by piece, through Taíno witnesses speaking through interpreters. Some of the men had died of illness. Others had quarreled and killed each other. Several had gone off with Taíno women, by force according to later Spanish writers, and a group had pushed inland toward gold country ruled by a powerful cacique named in Spanish accounts as **Caonabo**. His warriors then attacked and burned La Navidad. Guacanagarí said his own people had fought to defend the fort and been overpowered.",
+    "Columbus accepted his account, though Spanish suspicion of Guacanagarí grew later. He gave up on the site, and founded a new town, La Isabela, farther east along the coast. Nobody alive today can say exactly what happened inside the stockade. Every version we have passed through Spanish hands."
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: how fast was the crossing?",
+   "intro": "Columbus navigated by dead reckoning: speed times time along a compass heading. He even kept two logs, a shorter falsified one for the crew so they would not panic at how far from home they were. We can check his average speed with the great-circle (haversine) formula, the same one your phone's GPS uses for straight-line distance.",
+   "lines": [
+    "Start: San Sebastián de La Gomera, φ₁ = 28.09° N, λ₁ = 17.11° W. End: San Salvador, Bahamas, φ₂ = 24.05° N, λ₂ = 74.50° W",
+    "Δφ = 24.05 − 28.09 = −4.04°, Δλ = −74.50 − (−17.11) = −57.39°",
+    "a = sin²(Δφ/2) + cos φ₁ · cos φ₂ · sin²(Δλ/2) = sin²(2.02°) + cos 28.09° · cos 24.05° · sin²(28.70°) ≈ 0.00124 + 0.8822 × 0.9132 × 0.2304 ≈ 0.1869",
+    "d = 2R · arcsin(√a) = 2 × 6,371 km × arcsin(0.4323) ≈ 2 × 6,371 × 0.4472 rad ≈ 5,700 km",
+    "In nautical miles: 5,700 km ÷ 1.852 km/nmi ≈ 3,080 nmi",
+    "Time: September 6 to 2 a.m. on October 12 ≈ 35.75 days × 24 h = 858 h",
+    "Average speed: v = d ÷ t ≈ 3,080 nmi ÷ 858 h ≈ 3.6 knots ≈ 6.6 km/h"
+   ],
+   "note": "Assumptions: Earth is a sphere of radius 6,371 km; the landfall island Guanahani is today's San Salvador (historians still debate this); departure was around midday on September 6. The real track was longer than a great circle, because Columbus held a westward course along roughly 28° N before turning southwest, so the true speed through the water was a bit higher. Even so, the answer is about a brisk walking pace, kept up day and night for five weeks."
+  },
+  {
+   "type": "text",
+   "h": "Looking for La Navidad",
+   "paras": [
+    "Neither the ship nor the fort has ever been found for certain. In 1977 a medical missionary and amateur archaeologist, **William Hodges**, located the Taíno town at En Bas Saline. Teams from the Florida Museum of Natural History, Haiti's Bureau National d'Ethnologie and the Musée de Guahabá dug there from 1983 to 1988 and again in 2003, with archaeologist **Kathleen Deagan** among the leaders. They excavated 276 square meters.",
+    "On the town's central mound they found a large burned building that radiocarbon dates show was standing in 1492. Nearly all the European objects on the site came from it, including Spanish pottery and a lead musket ball. A nearby pit held bones of pigs and black rats in layers dated to around the time of contact. Neither animal lived in the Americas before Columbus. The Florida Museum calls the burned building \"the most likely candidate\" for La Navidad, and it is careful not to claim more.",
+    "The Santa María herself may be underground. The historian María Luisa Cazorla has argued the remains could lie under about six meters of sediment on what is now dry land. Three anchors have been linked to the ship: one recovered in Cap-Haïtien harbour in 1955 by Edwin Link, one in Haiti's national museum in Port-au-Prince (found in 1796 on a plantation about 1.75 km from the sea, according to the museum's account), and one at the Columbus Lighthouse in Santo Domingo. None has been proven to come from the Santa María."
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "The wreck of the Santa María was found off Haiti in 2014.",
+   "verdict": "False",
+   "text": "In May 2014 the American explorer Barry Clifford announced that a wreck in shallow water off Cap-Haïtien was Columbus's flagship. Haiti asked UNESCO to check. A team led by Xavier Nieto Prieto examined the site in September and reported in October 2014 that the wreck was held together with copper or bronze fasteners, a technique of \"the late 17th or 18th century rather than the 15th or 16th century.\" It also lay farther from shore than Columbus's journal implies. Clifford stood by his claim, but the identification is not accepted. As one Haitian official pointed out, much of the Santa María was taken apart to build the fort anyway."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-25/juan-de-la-cosa-map-1500.jpg",
+   "wide": true,
+   "caption": "Juan de la Cosa's world chart of 1500, turned so north is up. The green coastlines on the left are among the first European drawings of the Americas, with the Caribbean islands near the center left. Many historians think this cartographer was the same Juan de la Cosa who owned the Santa María; others doubt it.",
+   "credit": "Juan de la Cosa, 1500, via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:1500_map_by_Juan_de_la_Cosa.jpg"
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "c. 1200 to 1250",
+     "title": "A town on the coast",
+     "text": "The Taíno settlement at En Bas Saline grows up, with a large building on its central mound."
+    },
+    {
+     "when": "Aug 3, 1492",
+     "title": "Leaving Spain",
+     "text": "Columbus sails from Palos with the Santa María, Pinta and Niña."
+    },
+    {
+     "when": "Sept 6, 1492",
+     "title": "Into the unknown",
+     "text": "Final departure from La Gomera in the Canary Islands."
+    },
+    {
+     "when": "Oct 12, 1492",
+     "title": "Landfall",
+     "text": "Land sighted at 2 a.m. in the Bahamas."
+    },
+    {
+     "when": "Dec 6, 1492",
+     "title": "Hispaniola",
+     "text": "Columbus reaches the island and sails east along the north coast."
+    },
+    {
+     "when": "Midnight, Dec 24 to 25",
+     "title": "The wreck",
+     "text": "With a ship's boy at the tiller, the Santa María runs onto a reef. Guacanagarí's people unload her by canoe."
+    },
+    {
+     "when": "Dec 26, 1492",
+     "title": "La Navidad",
+     "text": "Columbus orders a fort built from the wreck's timbers."
+    },
+    {
+     "when": "Early Jan 1493",
+     "title": "39 stay behind",
+     "text": "Columbus sails for Spain in the Niña."
+    },
+    {
+     "when": "Mar 15, 1493",
+     "title": "Home",
+     "text": "The Niña and Pinta are back in Spain."
+    },
+    {
+     "when": "Late Nov 1493",
+     "title": "No answer",
+     "text": "The second fleet finds La Navidad burned and every man dead."
+    },
+    {
+     "when": "1503",
+     "title": "Puerto Real",
+     "text": "Spain founds a town about 2 km from the Taíno site."
+    },
+    {
+     "when": "c. 1520 to 1530",
+     "title": "The town empties",
+     "text": "Taíno life at En Bas Saline ends as the island's Native population collapses."
+    },
+    {
+     "when": "1977 to 2003",
+     "title": "Digging",
+     "text": "Hodges finds the site; Florida Museum and Haitian teams excavate it."
+    },
+    {
+     "when": "2014",
+     "title": "A false alarm",
+     "text": "A claimed Santa María wreck is ruled out by UNESCO."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "What came after",
+   "paras": [
+    "The wreck turned a voyage of discovery into a colony. Columbus went home convinced that Hispaniola was the place to settle, and the people he met there paid for it. Within a generation the island's Native population had collapsed. The Smithsonian describes a loss of about 90 percent across the Caribbean. Bartolomé de las Casas, a Spanish priest who arrived in 1508 and later turned into a fierce critic of Spanish rule, put the island's Native population at about 60,000 by then. Estimates for 1492 vary enormously, from about 100,000 to several million, because nobody counted. Smallpox and other diseases, forced labor in gold mines and fields, violence and hunger all played a part.",
+    "Guacanagarí's own town lasted until around 1520 or 1530, by the Florida Museum's dating, alongside the Spanish town of Puerto Real. Then it was abandoned.",
+    "The Taíno did not vanish, though, even if textbooks long said they had. Spanish officials found Indigenous villages on Hispaniola in 1556, long after the census claimed none were left. Today many people in Puerto Rico, Cuba, the Dominican Republic and their diasporas identify as Taíno descendants, and in 2018 the Smithsonian opened an exhibition on that living heritage.",
+    "The first Spanish town in the Americas existed because one tired sailor broke an order on a calm night, and because the local chief chose to help. Remember that the next time you read about 1492. The people on the shore made choices too."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-25/columbus-portrait-1519.jpg",
+   "caption": "Portrait of a man by Sebastiano del Piombo, 1519, thirteen years after Columbus died. The museum's own title hedges: the sitter is only \"said to be\" Christopher Columbus.",
+   "credit": "Sebastiano del Piombo, Metropolitan Museum of Art, via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg"
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Objects",
+     "title": "En Bas Saline: excavating the probable site of La Navidad",
+     "source": "Florida Museum of Natural History",
+     "url": "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/",
+     "note": "Maps, site history and finds from the Taíno town."
+    },
+    {
+     "kind": "Photos",
+     "title": "Columbus landing in Hispaniola, de Bry engraving (1594)",
+     "source": "Royal Museums Greenwich",
+     "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-269219",
+     "note": "Zoomable print with the three ships labelled."
+    },
+    {
+     "kind": "Photos",
+     "title": "Columbus landing on Hispaniola, greeted by Arawak Indians",
+     "source": "Library of Congress",
+     "url": "https://www.loc.gov/pictures/resource/cph.3b07443/"
+    },
+    {
+     "kind": "Objects",
+     "title": "American Encounters: the Basel edition of Columbus's letter",
+     "source": "William L. Clements Library, University of Michigan",
+     "url": "https://clements.umich.edu/exhibit/american-encounters/nah-case-1/"
+    },
+    {
+     "kind": "Photos",
+     "title": "This culture, once believed extinct, is flourishing",
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/culture-once-believed-extinct-flourishing-180970101/",
+     "note": "On the Smithsonian's exhibition about Taíno heritage today."
+    },
+    {
+     "kind": "Objects",
+     "title": "Wreckage found near Haiti too recent to be the Santa María",
+     "source": "UN News",
+     "url": "https://news.un.org/en/story/2014/10/480402-wreckage-found-near-haiti-too-recent-be-columbuss-santa-maria-un"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was steering the Santa María when she struck the reef?",
+   "options": [
+    "Columbus himself",
+    "Juan de la Cosa",
+    "A ship's boy",
+    "A Taíno pilot"
+   ],
+   "a": 2,
+   "why": "The helmsman handed the tiller to a ship's boy and went to sleep, which Columbus had forbidden. The boy felt the rudder scrape and raised the alarm."
+  },
+  {
+   "q": "What did Guacanagarí do after the wreck, according to Columbus's journal?",
+   "options": [
+    "Attacked the stranded crew",
+    "Sent canoes to unload the ship and guarded the goods",
+    "Refused to meet the Spaniards",
+    "Demanded payment for help"
+   ],
+   "a": 1,
+   "why": "The journal says he wept, sent all the people of his town with large canoes to unload the ship, and posted armed men around the goods overnight."
+  },
+  {
+   "q": "What was La Navidad built from?",
+   "options": [
+    "Stone quarried nearby",
+    "Timbers and nails from the wrecked Santa María",
+    "Bricks brought from Spain",
+    "The Niña's spare sails"
+   ],
+   "a": 1,
+   "why": "The fort was built from the Santa María's planks, hull timbers and nails, and named for Christmas, the day of the wreck."
+  },
+  {
+   "q": "What did the second fleet find at La Navidad in late November 1493?",
+   "options": [
+    "A thriving trading post",
+    "The men sick but alive",
+    "The fort burned and all the men dead",
+    "The fort abandoned, the men gone to Cuba"
+   ],
+   "a": 2,
+   "why": "The stockade was burned and broken. All of the men left behind, usually counted as 39, were dead."
+  },
+  {
+   "q": "Why did UNESCO rule out the 2014 claim that the Santa María had been found?",
+   "options": [
+    "The wreck was made of steel",
+    "Its copper or bronze fasteners point to the late 1600s or 1700s",
+    "It was found in the Pacific",
+    "Divers found a ship's bell with another name"
+   ],
+   "a": 1,
+   "why": "Copper or bronze fastenings belong to a later shipbuilding technique. The wreck also lay farther from shore than Columbus's journal suggests."
+  },
+  {
+   "q": "Which find at En Bas Saline points to contact with Europeans?",
+   "options": [
+    "Pig and black rat bones",
+    "Manioc griddles",
+    "Shell beads",
+    "Stone axe heads"
+   ],
+   "a": 0,
+   "why": "Neither pigs nor black rats lived in the Americas before Columbus, so their bones in layers dated to about 1492 suggest Europeans were there."
+  }
+ ],
+ "sources": [
+  {
+   "title": "En Bas Saline, Haiti",
+   "publisher": "Florida Museum of Natural History",
+   "url": "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/"
+  },
+  {
+   "title": "En Bas Saline: Taíno archaeology",
+   "publisher": "Florida Museum of Natural History",
+   "url": "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/taino-archaeology/"
+  },
+  {
+   "title": "En Bas Saline: Taíno society",
+   "publisher": "Florida Museum of Natural History",
+   "url": "https://www.floridamuseum.ufl.edu/histarch/research/haiti/en-bas-saline/taino-society/"
+  },
+  {
+   "title": "Journal of Columbus's first voyage (Kettell translation, ed. J.-C. Duffy, from the Las Casas abstract)",
+   "publisher": "Miami University",
+   "url": "https://sites.miamioh.edu/empire/files/2026/01/1492-Journal-of-Columbuss-first-voyage-to-the-Americas.pdf"
+  },
+  {
+   "title": "Christopher Columbus: Extracts from journal",
+   "publisher": "Internet History Sourcebooks, Fordham University",
+   "url": "https://sourcebooks.web.fordham.edu/source/columbus1.asp"
+  },
+  {
+   "title": "Introduction to Christopher Columbus, Journal of the first voyage (B. W. Ife)",
+   "publisher": "Early Modern Spain, King's College London",
+   "url": "https://www.ems.kcl.ac.uk/content/pub/b001.html"
+  },
+  {
+   "title": "Wreckage found near Haiti too recent to be Columbus's Santa Maria",
+   "publisher": "UN News",
+   "url": "https://news.un.org/en/story/2014/10/480402-wreckage-found-near-haiti-too-recent-be-columbuss-santa-maria-un"
+  },
+  {
+   "title": "Shipwreck probably not Santa Maria",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/shipwreck-probably-not-santa-maria-180952974/"
+  },
+  {
+   "title": "Columbus's ships: Niña, Pinta and Santa María shipwreck archaeology",
+   "publisher": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/columbus-nina-pinta-santa-maria-shipwreck-archaeology"
+  },
+  {
+   "title": "Mystery of La Navidad: site of first Spanish settlement in Americas unknown",
+   "publisher": "Euronews",
+   "url": "https://www.euronews.com/2026/10/12/mystery-of-la-navidad-site-of-first-spanish-settlement-in-americas-unknown"
+  },
+  {
+   "title": "Christopher Columbus's ships",
+   "publisher": "History.com",
+   "url": "https://www.history.com/articles/christopher-columbus-ships"
+  },
+  {
+   "title": "La Navidad: the lost beginnings",
+   "publisher": "NEXUS1492, Leiden University",
+   "url": "https://universiteitleiden.nl/nexus1492/news/la-navidad-the-lost-beginnings"
+  },
+  {
+   "title": "Columbus's voyages",
+   "publisher": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/columbuss-voyages"
+  },
+  {
+   "title": "Christopher Columbus",
+   "publisher": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/stories/topics/christopher-columbus"
+  },
+  {
+   "title": "Columbus landing in Hispaniola (de Bry, Americae pars quarta)",
+   "publisher": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-269219"
+  },
+  {
+   "title": "Columbus landing on Hispaniola, Dec. 6, 1492; greeted by Arawak Indians",
+   "publisher": "Library of Congress",
+   "url": "https://www.loc.gov/pictures/resource/cph.3b07443/"
+  },
+  {
+   "title": "American Encounters, Case 1: Early encounters before 1600",
+   "publisher": "William L. Clements Library, University of Michigan",
+   "url": "https://clements.umich.edu/exhibit/american-encounters/nah-case-1/"
+  },
+  {
+   "title": "This culture, once believed extinct, is flourishing",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/culture-once-believed-extinct-flourishing-180970101/"
+  },
+  {
+   "title": "Bringing Taíno peoples back into history",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smithsonian-institution/bringing-taino-peoples-back-history-180967637/"
+  },
+  {
+   "title": "Christopher Columbus: His Life and His Work (C. K. Adams, 1892)",
+   "publisher": "Project Gutenberg",
+   "url": "https://gutenberg.org/files/54929/54929-h/54929-h.htm"
+  },
+  {
+   "title": "The anchor of the Santa Maria at MUPANAH",
+   "publisher": "iciHaiti",
+   "url": "https://www.icihaiti.com/en/news-41215-icihaiti-heritage-the-anchor-of-the-santa-maria-at-mupanah.html"
+  },
+  {
+   "title": "The decline of the Taínos, 1492 to 1542 (C. Stoneking, student thesis, for population estimates only)",
+   "publisher": "Western Oregon University",
+   "url": "https://teamsocialstudies.media.uconn.edu/wp-content/uploads/sites/47/2021/04/The-Decline-of-the-Tainos-1492-1542_-A-Re-Vision-1.pdf"
+  },
+  {
+   "title": "Images: Basel woodcuts, de Bry engraving, Juan de la Cosa chart, Sebastiano del Piombo portrait",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Columbus_Letter_(Basel_1493)_Illustration_2.jpg"
+  }
+ ]
+}

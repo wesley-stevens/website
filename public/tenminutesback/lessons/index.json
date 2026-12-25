@@ -2,6 +2,25 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-25",
+   "date": "2026-12-25",
+   "title": "Christmas on the Reef",
+   "dek": "Around midnight on Christmas Eve 1492, Columbus's flagship drifted onto a reef off northern Haiti. A Taíno chief named Guacanagarí sent his canoes to save what they could, and the wreck became the first Spanish settlement in the Americas.",
+   "year": 1492,
+   "yearLabel": "1492 to 1493",
+   "region": "Central and South America and the Caribbean",
+   "place": "Near Cap-Haïtien, northern Haiti (Hispaniola)",
+   "themes": [
+    "Influential people",
+    "Turning points",
+    "Disasters",
+    "Science & engineering"
+   ],
+   "minutes": 11,
+   "accent": "#1d5566",
+   "file": "lessons/2026-12-25.json"
+  },
+  {
    "id": "2026-12-24",
    "date": "2026-12-24",
    "title": "The Morning the Strait Moved",
