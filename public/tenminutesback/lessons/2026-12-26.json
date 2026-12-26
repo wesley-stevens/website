@@ -1,0 +1,475 @@
+{
+ "id": "2026-12-26",
+ "date": "2026-12-26",
+ "title": "The Night the Roofs Flew",
+ "dek": "In the early hours of Christmas Day 1974, a small, slow cyclone named Tracy battered Darwin for hours and tore most of the town apart. What engineers found in the wreckage changed how Australia builds houses.",
+ "yearLabel": "1974",
+ "year": 1974,
+ "region": "Oceania and the Pacific",
+ "place": "Darwin, Northern Territory, Australia",
+ "themes": [
+  "Science & engineering",
+  "Disasters",
+  "Influential people",
+  "Turning points"
+ ],
+ "minutes": 11,
+ "accent": "#22445e",
+ "accent2": "#8a3b2a",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='tracy-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='170' fill='url(#tracy-sky)'/>\n<g class='smoke2'><ellipse cx='80' cy='28' rx='90' ry='26'/><ellipse cx='250' cy='20' rx='110' ry='28'/><ellipse cx='380' cy='40' rx='70' ry='24'/></g>\n<g class='smoke' opacity='.85'><ellipse cx='160' cy='52' rx='80' ry='18'/><ellipse cx='330' cy='66' rx='70' ry='16'/><ellipse cx='30' cy='70' rx='50' ry='14'/></g>\n<g class='ink' opacity='.3'><rect x='20' y='60' width='1.2' height='40' transform='rotate(-35 20 60)'/><rect x='70' y='80' width='1.2' height='40' transform='rotate(-35 70 80)'/><rect x='120' y='70' width='1.2' height='40' transform='rotate(-35 120 70)'/><rect x='175' y='92' width='1.2' height='40' transform='rotate(-35 175 92)'/><rect x='230' y='78' width='1.2' height='40' transform='rotate(-35 230 78)'/><rect x='285' y='96' width='1.2' height='40' transform='rotate(-35 285 96)'/><rect x='340' y='84' width='1.2' height='40' transform='rotate(-35 340 84)'/><rect x='390' y='100' width='1.2' height='40' transform='rotate(-35 390 100)'/><rect x='50' y='130' width='1.2' height='36' transform='rotate(-35 50 130)'/><rect x='260' y='140' width='1.2' height='36' transform='rotate(-35 260 140)'/></g>\n<path class='far' d='M0 150 C60 140 120 146 180 140 C240 134 320 142 400 136 V172 H0 Z'/>\n<rect class='water' y='164' width='400' height='20'/>\n<rect class='water-hi' x='30' y='170' width='60' height='2' rx='1'/><rect class='water-hi' x='300' y='174' width='50' height='2' rx='1'/>\n<path class='fg' d='M0 180 C100 176 200 182 400 178 V240 H0 Z'/>\n<g class='wood'><rect x='196' y='150' width='5' height='50'/><rect x='254' y='150' width='5' height='50'/><rect x='312' y='150' width='5' height='50'/><rect x='200' y='176' width='112' height='3' transform='rotate(-14 256 178)'/></g>\n<rect class='house' x='188' y='112' width='136' height='40'/>\n<path class='roof' d='M182 114 L232 94 L262 98 L262 114 Z'/>\n<rect class='glow' x='200' y='124' width='14' height='12'/><rect class='ink' x='230' y='124' width='14' height='12'/><rect class='ink' x='270' y='124' width='14' height='12'/><rect class='glow' x='300' y='124' width='12' height='12'/>\n<g class='glow'><circle cx='194' cy='111' r='2'/><circle cx='206' cy='111' r='2'/><circle cx='218' cy='111' r='2'/><circle cx='230' cy='111' r='2'/><circle cx='242' cy='111' r='2'/><circle cx='254' cy='111' r='2'/></g>\n<g class='acc'><circle cx='266' cy='111' r='2'/><circle cx='278' cy='111' r='2'/><circle cx='290' cy='111' r='2'/></g>\n<g class='roof'><rect x='300' y='60' width='34' height='5' transform='rotate(-22 300 60)'/><rect x='350' y='38' width='28' height='4' transform='rotate(18 350 38)'/><rect x='240' y='54' width='24' height='4' transform='rotate(-40 240 54)'/></g>\n<g class='acc2'><rect x='272' y='82' width='26' height='4' transform='rotate(-8 272 82)'/><rect x='370' y='80' width='20' height='4' transform='rotate(30 370 80)'/></g>\n<g class='wood'><rect x='82' y='120' width='6' height='64' transform='rotate(-14 85 184)'/></g>\n<g class='ink' opacity='.85'><path d='M62 112 C80 104 100 108 120 120 C100 116 84 116 70 122 Z'/><path d='M66 118 C86 120 104 128 118 142 C100 134 86 130 72 130 Z'/><path d='M64 110 C78 96 98 92 124 98 C104 100 88 104 76 114 Z'/></g>\n<g class='ink'><circle cx='150' cy='196' r='3.2'/><rect x='147.3' y='199' width='5.4' height='12' rx='2' transform='rotate(-12 150 205)'/><circle cx='162' cy='198' r='2.6'/><rect x='159.8' y='200.6' width='4.4' height='9' rx='2' transform='rotate(-12 162 205)'/></g>\n<g class='house2' opacity='.9'><rect x='40' y='206' width='22' height='8' transform='rotate(-10 40 206)'/><rect x='330' y='210' width='26' height='7' transform='rotate(12 330 210)'/><rect x='110' y='222' width='18' height='6' transform='rotate(6 110 222)'/></g>\n</svg>",
+ "heroAlt": "Illustration: a raised timber house on posts at night in a storm, Christmas lights still glowing along the eaves as roof sheets tear away and fly through driving rain, a palm tree bent hard over and two people bracing against the wind.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "66",
+     "l": "deaths in the official count (some later sources give 71)"
+    },
+    {
+     "v": "217 km/h",
+     "l": "last gust recorded at Darwin Airport before the anemometer was wrecked"
+    },
+    {
+     "v": "70%",
+     "l": "of Darwin's homes destroyed or severely damaged"
+    },
+    {
+     "v": "35,362",
+     "l": "people evacuated by December 31, 1974"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A frontier town at Christmas",
+   "paras": [
+    "In December 1974 **Darwin** was a young, fast-growing town at the top of Australia, closer to Indonesia than to Sydney. It sits on Larrakia country, on a peninsula between a wide harbour and the Beagle Gulf. About 43,000 to 48,000 people lived there (sources vary), many of them public servants and workers who had come north in a building boom. New suburbs had spread across the flat ground to the north, full of light timber houses clad in fibro sheeting and roofed with corrugated steel. Many were lifted up on posts so the sea breeze could cool them.",
+    "Darwiners knew about cyclones. They are part of every wet season in the north, and cyclones had badly damaged the town before, in 1897 and again in 1937. But no severe cyclone had hit Darwin in many years. Three weeks earlier, forecasters had warned that **Cyclone Selma** might strike. It turned away and fizzled. The Bureau of Meteorology later wrote that this left many people with a false sense of security."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A small storm that wouldn't go away",
+   "paras": [
+    "On December 20 a tropical depression was spotted over the Arafura Sea, far north of Darwin. At 4 p.m. on December 21 the Darwin Tropical Cyclone Warning Centre issued its first alert. The system was named **Tracy**. For three days it drifted slowly southwest, strengthening as it went, and passed close to Bathurst Island on December 23 and 24. Warnings went out about every three hours.",
+    "Tracy was tiny for a cyclone. Its gale-force winds reached only about 40 to 50 km from the centre, and the eye was about 12 km across. Small cyclones are hard to forecast because they can change speed and direction quickly. Late on Christmas Eve, Tracy rounded the Tiwi Islands, turned sharply to the east-southeast and headed straight for the town.",
+    "At 12:30 p.m. on Christmas Eve the Bureau issued its first warning that named Darwin directly: very destructive winds, with gusts to 150 km/h already reported near the centre, would reach the town that night. It reached a town busy with office parties, last-minute shopping and family arrivals. Most people decided to tape their windows, tie down what they could and see what the night brought."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You live in Casuarina",
+   "prompt": "It's Christmas Eve afternoon. The radio says a cyclone could hit Darwin tonight. Three weeks ago they said the same about Selma, and nothing happened. Your house is a year-old elevated timber home with a steel roof. Your family is coming for Christmas lunch tomorrow. What do you do?",
+   "options": [
+    {
+     "label": "Fill the bath with water, tape the windows and plan to shelter in the house",
+     "result": "This is roughly what most families did. It's sensible advice for an ordinary cyclone."
+    },
+    {
+     "label": "Drive to a sturdy concrete building, like a school or a friend's older brick house",
+     "result": "Very few people did this on Christmas Eve, and roads full of flying debris made it dangerous once the wind rose."
+    },
+    {
+     "label": "Carry on with Christmas; it'll probably turn away like Selma",
+     "result": "Plenty of people felt this way, especially newcomers who had never been through a cyclone."
+    }
+   ],
+   "reveal": "Nobody in Darwin knew that the new houses in the northern suburbs had never been designed for horizontal wind loads. When the roofs began to tear off after midnight, families moved from room to room, then into bathrooms, then under beds, cars and anything heavy. In some northern suburbs more than 90 percent of houses were damaged beyond repair. The safest places turned out to be small internal rooms and well-built older or engineered buildings."
+  },
+  {
+   "type": "figure",
+   "h": "Map: Tracy's track, December 1974",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='mland coast' d='M72 70 L120 62 L168 66 L176 90 L172 130 L178 168 L150 186 L112 184 L84 170 L70 140 L64 104 Z'/>\n<path class='mland coast' d='M184 64 L230 48 L290 44 L340 50 L360 56 V160 L330 172 L290 178 L246 176 L206 170 L186 164 L182 130 L186 96 Z'/>\n<path class='mland coast' d='M0 352 L60 348 L120 344 L160 326 L184 300 L198 280 L212 296 L222 316 L236 322 L244 306 L240 292 L246 284 L252 272 L262 254 L276 238 L296 244 L312 238 L336 232 L360 236 V440 H0 Z'/>\n<path class='route' fill='none' d='M230 0 C200 40 150 60 120 40 C80 20 30 60 30 120 C30 180 60 226 120 244 C170 260 210 276 244 290 C280 306 310 330 340 380'/>\n<circle class='zone' cx='244' cy='290' r='16'/>\n<text class='lbl-w' x='60' y='24' text-anchor='middle'>Timor Sea</text>\n<text class='lbl-w' x='120' y='250' text-anchor='middle'>Beagle Gulf</text>\n<text class='lbl-w' x='296' y='208' text-anchor='middle'>Van Diemen Gulf</text>\n<text class='lbl-w' x='300' y='26' text-anchor='middle'>Arafura Sea</text>\n<text class='lbl-p' x='120' y='128' text-anchor='middle'>BATHURST I.</text>\n<text class='lbl-p' x='272' y='118' text-anchor='middle'>MELVILLE I.</text>\n<text class='lbl-p' x='150' y='400' text-anchor='middle'>NORTHERN TERRITORY</text>\n<text class='lbl' x='268' y='300'>Darwin</text>\n<g class='compass'><path d='M336 270 L342 288 L336 284 L330 288 Z'/><text class='lbl' x='336' y='264' text-anchor='middle'>N</text></g>\n<rect class='ink' x='14' y='428' width='83' height='3'/><text class='lbl' x='14' y='422'>50 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='226' cy='262' r='8'/><text x='226' y='265.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='186' cy='268' r='8'/><text x='186' y='271.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='262' cy='270' r='8'/><text x='262' y='273.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='216' cy='306' r='8'/><text x='216' y='309.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='40' cy='170' r='8'/><text x='40' y='173.5' text-anchor='middle'>5</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The dashed line is Tracy's approximate track: southwest past Bathurst Island, then a sharp turn east-southeast straight over Darwin early on Christmas Day. The shaded circle marks the area of worst damage.",
+   "legend": [
+    "Fannie Bay and Darwin Airport, where the eye crossed the coast at about 3:30 a.m. The airport anemometer failed at 3:10 a.m. after recording 217 km/h",
+    "Charles Point, site of the Radio Australia transmitter, where later reconstructions suggest gusts may have reached 300 km/h",
+    "Casuarina Beach and the northern suburbs, where the storm surge was estimated at about 4 m and house damage approached 100 percent",
+    "Darwin Harbour, where the surge reached about 1.6 m and ships and small boats were wrecked",
+    "Bathurst Island, which Tracy passed closely on December 23 and 24 before turning toward Darwin"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A night in the dark",
+   "paras": [
+    "The wind rose through the evening. By midnight the power was failing across town. At 3:10 a.m. the anemometer at Darwin Airport recorded a gust of **217 km/h**, and then flying debris destroyed it. That number is the only measured peak. The Bureau's official estimate is about 230 km/h. Later reconstructions using satellite data and damage surveys put gusts somewhere between about 226 and 280 km/h, and possibly 300 km/h at Charles Point across the harbour. The true maximum will never be known.",
+    "Tracy crossed the coast near Fannie Bay at around 3:30 a.m. The eye passed over the city at about 4 a.m. For a short time the wind dropped. Then the far side of the eyewall arrived, and the winds came back from the opposite direction, hitting already weakened houses from a new side.",
+    "Because Tracy was moving at less than 10 km/h, the town was battered for hours. Roof sheets peeled off and flew through the streets like blades, slicing into walls and into other houses. Walls fell, and some houses collapsed completely. People sheltered in bathtubs, under mattresses and inside cars. About 255 mm of rain fell in 12 hours, so survivors spent the night soaked as well as terrified. The National Museum of Australia notes that most deaths came from flying debris or from people being crushed under houses."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Diagram: how a Darwin house came apart",
+   "svg": "<svg viewBox='0 0 360 300' xmlns='http://www.w3.org/2000/svg'>\n<rect class='paper' width='360' height='300'/>\n<rect class='fg' y='250' width='360' height='50'/>\n<g class='wood'><rect x='86' y='190' width='8' height='62'/><rect x='176' y='190' width='8' height='62'/><rect x='266' y='190' width='8' height='62'/></g>\n<rect class='house' x='70' y='120' width='220' height='72'/>\n<rect class='ink' x='86' y='142' width='34' height='26' opacity='.25'/><rect class='ink' x='236' y='142' width='34' height='26' opacity='.25'/>\n<path class='roof' d='M60 122 L180 74 L300 122 Z'/>\n<path class='acc2' d='M196 82 L250 98 L246 106 L192 90 Z' transform='rotate(-18 220 92)'/>\n<g class='acc'><rect x='20' y='150' width='40' height='5'/><path d='M60 145 L74 152.5 L60 160 Z'/><rect x='20' y='170' width='40' height='5'/><path d='M60 165 L74 172.5 L60 180 Z'/></g>\n<g class='acc'><rect x='176' y='130' width='5' height='26'/><path d='M170 132 L178.5 116 L187 132 Z'/><rect x='136' y='140' width='5' height='20'/><path d='M130 142 L138.5 126 L147 142 Z'/></g>\n<g class='acc'><rect x='120' y='60' width='5' height='22' transform='rotate(-25 122 70)'/><rect x='236' y='40' width='5' height='22' transform='rotate(25 238 50)'/></g>\n<g class='house2'><rect x='300' y='40' width='22' height='6' transform='rotate(30 300 40)'/><rect x='320' y='70' width='16' height='5' transform='rotate(-20 320 70)'/></g>\n<g class='pin pin-acc'><circle cx='40' cy='130' r='9'/><text x='40' y='133.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='158' cy='176' r='9'/><text x='158' y='179.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='180' cy='48' r='9'/><text x='180' y='51.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='214' cy='112' r='9'/><text x='214' y='115.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='330' cy='100' r='9'/><text x='330' y='103.5' text-anchor='middle'>5</text></g>\n</svg>",
+   "caption": "Simplified diagram of the main failure chain engineers found after Tracy. Once one part of a house failed, the forces on everything else jumped.",
+   "legend": [
+    "Wind hits the windward wall. A window or door breaks, often from flying debris",
+    "Air rushes in and pressurises the inside of the house, pushing up on the ceiling and out on the walls",
+    "Outside, wind flowing over the roof creates suction that pulls the roof sheets upward at the same time",
+    "Hour after hour of gusting flexes the thin high-tensile steel sheets around their screws until fatigue cracks let them tear free",
+    "Loose sheets become flying debris that breaks windows in the next house downwind, starting the chain again"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Christmas morning",
+   "paras": [
+    "When daylight came, survivors walked out into a place they barely recognised. Trees were stripped bare. Whole streets were reduced to floor platforms and twisted steel. About 70 percent of the city's homes were destroyed or badly damaged, and one later study judged 94 percent of housing uninhabitable. Power, water, sewerage and telephone lines were all cut. Around 41,000 people were homeless.",
+    "The official death toll is 66. The Bureau of Meteorology counts 45 killed in the city and 21 lost at sea; the National Archives lists 53 on land and 13 at sea. Some sources give 71, which may include people who died later of their injuries. Among those who died were two sailors from the naval patrol boat HMAS *Arrow* and four family members of naval personnel in the married quarters. The National Museum records 145 people seriously injured and more than 500 with minor injuries.",
+    "For hours the rest of Australia had no idea. With power and communications cut, it took most of Christmas Day for news of the scale of the disaster to reach the southern cities, where families were sitting down to Christmas lunch."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The general and the airlift",
+   "paras": [
+    "The federal government put **Major General Alan Stretton**, head of the new Natural Disasters Organisation, in charge. An Air Force C-130 picked him up at Mount Isa on Christmas Day, and its crew landed at a blacked-out Darwin using the aircraft's own radar. Stretton found a town with no water, no sewerage and no power at the start of the hottest, wettest time of year. He set up emergency committees for food, water, health, clean-up and evacuation, and he worried most about disease.",
+    "He decided to empty the town. A state of emergency required everyone except men of working age to leave until further notice. The Navy launched its largest peacetime disaster relief operation, with 13 ships and 11 aircraft, and Navy helicopters alone carried 7,832 passengers. Civilian airliners carried more evacuees than military aircraft did. Thousands more drove out down the Stuart Highway in battered cars."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "How Darwin left: evacuations to December 31, 1974",
+   "unit": "people",
+   "items": [
+    {
+     "label": "Civilian aircraft",
+     "value": 15950
+    },
+    {
+     "label": "Road",
+     "value": 9734
+    },
+    {
+     "label": "Military aircraft",
+     "value": 9678
+    }
+   ],
+   "note": "Figures from the National Archives of Australia. Together they total 35,362 people, about three-quarters of the town. Within a week Darwin's population was down to little more than 10,000."
+  },
+  {
+   "type": "decision",
+   "h": "You're Alan Stretton",
+   "prompt": "It's December 26. Tens of thousands of people are living in wrecked houses with no clean water, no toilets and no power, and the wet season heat is building. You can't fix the water and sewerage for weeks. What's your plan?",
+   "options": [
+    {
+     "label": "Bring in water, food and tents by air and keep everyone in Darwin",
+     "result": "Families stay together and near their homes, but you'd be supplying 40,000 people by air, with a real risk of disease outbreaks in the heat."
+    },
+    {
+     "label": "Evacuate most of the population south, as fast as possible",
+     "result": "This removes the disease risk and makes the clean-up easier, but it scatters families across the country and may empty the town for good."
+    },
+    {
+     "label": "Evacuate only the injured, the sick and young children",
+     "result": "A middle path. It eases the medical load but still leaves tens of thousands without sanitation."
+    }
+   ],
+   "reveal": "Stretton chose the mass evacuation. By December 31 more than 35,000 people had gone, mostly women, children and older people, while many men stayed to clean up. Army units alone found accommodation for 18,853 evacuees in Queensland, New South Wales, South Australia and Western Australia. Families were split for months, and for six months a permit system controlled who could return. Many evacuees never came back, while new workers arrived for the rebuilding."
+  },
+  {
+   "type": "myth",
+   "claim": "Tracy struck without warning.",
+   "verdict": "False",
+   "text": "The Bureau of Meteorology issued its first cyclone alert at 4 p.m. on December 21, more than three days before landfall, and warnings followed about every three hours. The first warning naming Darwin went out at 12:30 p.m. on Christmas Eve. The problem was how people responded. Christmas, the Selma false alarm three weeks earlier and years without a direct hit meant many residents underestimated the danger. A later review found that a lack of community response to warnings was one of the town's main weaknesses."
+  },
+  {
+   "type": "text",
+   "h": "What the engineers found",
+   "paras": [
+    "In early January 1975 the engineer **George Walker** flew in from England to lead the government's detailed damage investigation. A CSIRO team led by Bob Leicester and Greg Reardon surveyed more than 2,700 buildings and compared estimated wind speeds with damage. Their findings changed Australian housing.",
+    "The first surprise was the roofs. Walker found that the tie-down systems holding many roofs to their walls had not failed. The roof sheeting itself had. Builders had switched from thick mild steel to thinner high-tensile steel, which passed the static load tests of the day. But Tracy's gusts loaded and unloaded the sheets thousands of times over several hours, and the metal around each screw cracked from fatigue, the same mechanism that breaks a paper clip you bend back and forth. Concrete roof tiles also shook loose as the fluctuating pressure vibrated their clips.",
+    "The second finding was about rules. Australia's wind code at the time applied to commercial and industrial buildings. Ordinary houses got no real structural wind design, and in Darwin's newer suburbs the rules considered only vertical roof loads, not sideways ones. The CSIRO team found that collapse came mainly from construction errors and missing details. Buildings with engineering input did much better, and in Stuart Park a few new houses with proper diagonal bracing were still standing and repairable."
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: what 217 km/h does to a roof",
+   "intro": "Wind pressure grows with the square of speed: q = ½ ρ V², where ρ is the density of air and V is the wind speed. Here's what the one measured gust meant for a typical roof.",
+   "lines": [
+    "Assume air density ρ = 1.2 kg/m³ (warm, humid tropical air at sea level)",
+    "Convert speed: V = 217 km/h ÷ 3.6 = 60.3 m/s",
+    "Dynamic pressure: q = 0.5 × 1.2 × 60.3² = 0.5 × 1.2 × 3,636 = 2,182 Pa ≈ 2.2 kPa",
+    "Assume a roof 12 m × 10 m = 120 m², and a net uplift coefficient of 1.0 (outside suction plus inside pressure once a window breaks)",
+    "Uplift force: F = 2,182 Pa × 120 m² = 261,800 N ≈ 262 kN",
+    "As a mass equivalent: 261,800 N ÷ 9.81 m/s² ≈ 26,700 kg, about 27 tonnes pulling up on the roof",
+    "Assume the steel sheets, battens and fixings weigh about 10 kg/m²: roof weight = 120 × 10 = 1,200 kg, so the wind is pulling up with about 22 times the roof's own weight",
+    "At an estimated 280 km/h gust (77.8 m/s): q = 0.5 × 1.2 × 77.8² = 3,632 Pa, which is (280 ÷ 217)² = 1.66 times the load at 217 km/h",
+    "Fatigue: assume one significant gust cycle every 3 s for 4 hours of strong wind. Cycles = (4 × 3,600 s) ÷ 3 s = 4,800 load cycles on every screw"
+   ],
+   "note": "Assumptions: the roof size, uplift coefficient, roof weight and gust rate are rounded values for illustration. Real pressure coefficients vary across a roof and are highest at edges and corners, which is where sheets usually started to peel. The point stands: the uplift dwarfs the roof's weight, so everything depends on fixings, and the thousands of repeated cycles are why fatigue testing became part of the rules."
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Early Dec 1974",
+     "title": "Selma turns away",
+     "text": "Cyclone Selma is forecast to threaten Darwin, then turns back and fades. Many residents relax."
+    },
+    {
+     "when": "Dec 20",
+     "title": "A depression forms",
+     "text": "A tropical depression is detected over the Arafura Sea, north of Darwin."
+    },
+    {
+     "when": "Dec 21, 4 p.m.",
+     "title": "First alert",
+     "text": "The Darwin Tropical Cyclone Warning Centre issues its first alert. A full warning for the Tiwi Islands follows a day later."
+    },
+    {
+     "when": "Dec 23 to 24",
+     "title": "Past Bathurst Island",
+     "text": "Tracy drifts southwest and strengthens, passing close to Bathurst Island, then turns sharply east-southeast."
+    },
+    {
+     "when": "Dec 24, 12:30 p.m.",
+     "title": "Darwin warned",
+     "text": "The first warning naming Darwin goes out on radio between Christmas programmes."
+    },
+    {
+     "when": "Dec 25, 3:10 a.m.",
+     "title": "Anemometer destroyed",
+     "text": "The airport instrument records 217 km/h, then flying debris wrecks it."
+    },
+    {
+     "when": "About 3:30 to 4 a.m.",
+     "title": "The eye",
+     "text": "Tracy crosses the coast near Fannie Bay. The eye passes over the city and the wind returns from the opposite side."
+    },
+    {
+     "when": "Dec 25 to 26",
+     "title": "Stretton arrives",
+     "text": "An Air Force C-130 lands in darkened Darwin carrying Major General Alan Stretton."
+    },
+    {
+     "when": "Dec 26 to 31",
+     "title": "The airlift",
+     "text": "Civil and military aircraft and road convoys carry 35,362 people out of Darwin."
+    },
+    {
+     "when": "Feb 28, 1975",
+     "title": "Reconstruction Commission",
+     "text": "The Darwin Reconstruction Commission is set up. It builds or repairs more than 2,500 homes by 1978."
+    },
+    {
+     "when": "Nov 1, 1977",
+     "title": "Testing station opens",
+     "text": "The James Cook Cyclone Structural Testing Station begins work in Townsville, Queensland."
+    },
+    {
+     "when": "1978 to 1979",
+     "title": "Population recovers",
+     "text": "Darwin's population returns to its pre-cyclone level (the National Museum says mid-1978, the National Archives about five years)."
+    },
+    {
+     "when": "2006 and 2011",
+     "title": "The test comes",
+     "text": "Cyclones Larry and Yasi hit Queensland. Most badly damaged homes are ones built before 1980."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Building it back stronger",
+   "paras": [
+    "The Whitlam government set up the **Darwin Reconstruction Commission** on February 28, 1975. Between 1975 and 1978 it coordinated the building or repair of more than 2,500 homes. Every new house in Darwin had to be designed for cyclone winds, with roofs tied down through the frame to the foundations, bracing against sideways loads and cladding that could take hits from debris.",
+    "The national wind code, AS 1170.2, was rewritten again and again. Metal roofing in cyclone regions now has to pass fatigue tests that load it through cycles like Tracy's gusts. The code began to account for the inside pressure when a window breaks, and later editions added requirements for windborne debris and, in 2021, a multiplier for climate change in cyclonic regions.",
+    "Engineers also needed a place to test full-size houses. In 1975 Professor **Hugh Trollope** of James Cook University proposed a small research unit, and the Cyclone Testing Station in Townsville opened on November 1, 1977, with Greg Reardon as technical director. It still tests roofs, walls and windows today. The payoff showed when Cyclones Larry (2006) and Yasi (2011) hit north Queensland: houses built to modern codes suffered far less damage than older ones. One study estimates that the post-Tracy changes could cut average damage per house by up to 85 percent if a storm like Tracy hit again.",
+    "For the people of Darwin, Tracy is still the line that divides time. Families tell stories from before and after the cyclone. A permit system kept the town closed for six months, and many evacuees started new lives in the south. Darwin today has more than 140,000 people, and every December 25 some of the older ones still listen to the wind a little more carefully."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Film",
+     "title": "Cyclone Tracy: Darwin Christmas 1974 (restored in 4K)",
+     "source": "National Film and Sound Archive of Australia",
+     "url": "https://www.nfsa.gov.au/stories/articles/city-torn-apart-cyclone-tracy-restored-4k",
+     "note": "A Film Australia documentary shot on 35 mm days after the cyclone, directed by Chris Noonan, who later made Babe."
+    },
+    {
+     "kind": "Photos",
+     "title": "Cyclone Tracy photographs on Wikimedia Commons",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/Category:Cyclone_Tracy",
+     "note": "Includes photos of wrecked houses and the satellite view of the storm."
+    },
+    {
+     "kind": "Photos",
+     "title": "Houses after Tracy",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Houses-after-tracy.jpg"
+    },
+    {
+     "kind": "Objects",
+     "title": "Defining Moments: Cyclone Tracy",
+     "source": "National Museum of Australia",
+     "url": "https://www.nma.gov.au/defining-moments/resources/cyclone-tracy"
+    },
+    {
+     "kind": "Photos",
+     "title": "Cyclone Tracy, Darwin: records and photographs",
+     "source": "National Archives of Australia",
+     "url": "https://www.naa.gov.au/help-your-research/fact-sheets/cyclone-tracy-darwin"
+    },
+    {
+     "kind": "Interactive",
+     "title": "Severe Tropical Cyclone Tracy: track and history",
+     "source": "Bureau of Meteorology",
+     "url": "https://www.bom.gov.au/cyclone/history/tracy.shtml"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was the last wind gust recorded at Darwin Airport before the instrument was destroyed?",
+   "options": [
+    "150 km/h",
+    "217 km/h",
+    "300 km/h",
+    "350 km/h"
+   ],
+   "a": 1,
+   "why": "The airport anemometer recorded 217 km/h at 3:10 a.m. and was then wrecked by flying debris. Later estimates of the true peak are higher."
+  },
+  {
+   "q": "Why did many Darwin residents underestimate the warnings on Christmas Eve?",
+   "options": [
+    "No warnings were issued at all",
+    "The radio stations had already been knocked out",
+    "Cyclone Selma had been forecast three weeks earlier and turned away",
+    "The Bureau said Tracy would miss the town"
+   ],
+   "a": 2,
+   "why": "Selma's false alarm, Christmas celebrations and years without a direct hit all made people complacent, even though warnings began on December 21."
+  },
+  {
+   "q": "What did George Walker's investigation find was the main weakness of many steel roofs?",
+   "options": [
+    "The tie-downs to the walls snapped",
+    "Thin high-tensile sheeting cracked from fatigue around its screws",
+    "The steel rusted through in the rain",
+    "Lightning melted the sheets"
+   ],
+   "a": 1,
+   "why": "The tie-downs mostly held. Thousands of gust cycles cracked the thinner high-tensile steel around the fasteners, so the sheets tore free."
+  },
+  {
+   "q": "Who led the emergency response and the evacuation of Darwin?",
+   "options": [
+    "Prime Minister Gough Whitlam",
+    "Major General Alan Stretton",
+    "Professor Hugh Trollope",
+    "Engineer George Walker"
+   ],
+   "a": 1,
+   "why": "Stretton, head of the Natural Disasters Organisation, flew in on Christmas Day and ran the relief effort and the mass evacuation."
+  },
+  {
+   "q": "About how many people were evacuated from Darwin by December 31, 1974?",
+   "options": [
+    "About 5,000",
+    "About 12,000",
+    "About 35,000",
+    "About 100,000"
+   ],
+   "a": 2,
+   "why": "The National Archives gives 35,362 people, by civilian and military aircraft and by road, about three-quarters of the town."
+  },
+  {
+   "q": "Using q = ½ρV², if wind speed rises from 217 km/h to 280 km/h, the pressure on a roof goes up by about how much?",
+   "options": [
+    "About 1.3 times",
+    "About 1.66 times",
+    "About 2.5 times",
+    "It stays the same"
+   ],
+   "a": 1,
+   "why": "Pressure scales with speed squared: (280 ÷ 217)² ≈ 1.66."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Severe Tropical Cyclone Tracy",
+   "publisher": "Bureau of Meteorology (Australia)",
+   "url": "https://www.bom.gov.au/cyclone/history/tracy.shtml"
+  },
+  {
+   "title": "Remembering cyclone Tracy: Lessons from a 'perfect storm'",
+   "publisher": "Bureau of Meteorology blog (2014)",
+   "url": "https://media.bom.gov.au/social/blog/625/remembering-cyclone-tracy-lessons-from-a-perfect-storm"
+  },
+  {
+   "title": "Cyclone Tracy, Darwin (fact sheet)",
+   "publisher": "National Archives of Australia",
+   "url": "https://www.naa.gov.au/help-your-research/fact-sheets/cyclone-tracy-darwin"
+  },
+  {
+   "title": "Recovery and rebuilding: 50th anniversary of Cyclone Tracy",
+   "publisher": "National Archives of Australia",
+   "url": "https://www.naa.gov.au/blog/50th-anniversary-cyclone-tracy/recovery-and-rebuilding"
+  },
+  {
+   "title": "Defining Moments: Cyclone Tracy",
+   "publisher": "National Museum of Australia",
+   "url": "https://www.nma.gov.au/defining-moments/resources/cyclone-tracy"
+  },
+  {
+   "title": "Remembering Cyclone Tracy 50 years on",
+   "publisher": "Australian Department of Defence",
+   "url": "https://www.defence.gov.au/news-events/news/2024-12-18/remembering-cyclone-tracy-50-years"
+  },
+  {
+   "title": "A city torn apart: Cyclone Tracy restored in 4K",
+   "publisher": "National Film and Sound Archive of Australia",
+   "url": "https://www.nfsa.gov.au/stories/articles/city-torn-apart-cyclone-tracy-restored-4k"
+  },
+  {
+   "title": "Housing performance and extreme events: lessons learnt from Cyclone Tracy for a more resilient Darwin",
+   "publisher": "CSIRO Darwin Living Lab",
+   "url": "https://research.csiro.au/darwinlivinglab/housing-performance-and-extreme-events-lessons-learnt-from-cyclone-tracy-for-a-more-resilient-darwin"
+  },
+  {
+   "title": "The Birth of the Cyclone Testing Station (G. R. Walker, 2007)",
+   "publisher": "James Cook University",
+   "url": "https://www.jcu.edu.au/cyclone-testing-station/documents/WalkerReport.pdf"
+  },
+  {
+   "title": "Cyclone Testing Station: About us",
+   "publisher": "James Cook University",
+   "url": "https://www.jcu.edu.au/cyclone-testing-station/about-us"
+  },
+  {
+   "title": "Fifty years since Cyclone Tracy: galvanizing progress in Australia's wind-resilient building design",
+   "publisher": "PreventionWeb (UNDRR), article by Moody's RMS",
+   "url": "https://www.preventionweb.net/news/fifty-years-cyclone-tracy-galvanizing-progress-australia-wind-resilient-building-design"
+  },
+  {
+   "title": "Adaptation lessons from Cyclone Tracy (Mason and Haynes, 2010)",
+   "publisher": "National Climate Change Adaptation Research Facility",
+   "url": "https://nccarf.edu.au/adaptation-lessons-cyclone-tracy"
+  },
+  {
+   "title": "Engineering aspects of Cyclone Tracy, Darwin, Australia, 1974 (R. D. Marshall, NBS BSS 86)",
+   "publisher": "US National Institute of Standards and Technology",
+   "url": "https://www.nist.gov/publications/engineering-aspects-cyclone-tracy-darwin-australia-1974"
+  },
+  {
+   "title": "Darwin, Northern Territory, January 1897 (cyclone)",
+   "publisher": "Australian Institute for Disaster Resilience",
+   "url": "https://knowledge.aidr.org.au/resources/cyclone-darwin"
+  },
+  {
+   "title": "Category: Cyclone Tracy",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Cyclone_Tracy"
+  }
+ ]
+}

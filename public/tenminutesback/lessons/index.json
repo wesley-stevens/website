@@ -2,6 +2,25 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-26",
+   "date": "2026-12-26",
+   "title": "The Night the Roofs Flew",
+   "dek": "In the early hours of Christmas Day 1974, a small, slow cyclone named Tracy battered Darwin for hours and tore most of the town apart. What engineers found in the wreckage changed how Australia builds houses.",
+   "year": 1974,
+   "yearLabel": "1974",
+   "region": "Oceania and the Pacific",
+   "place": "Darwin, Northern Territory, Australia",
+   "themes": [
+    "Science & engineering",
+    "Disasters",
+    "Influential people",
+    "Turning points"
+   ],
+   "minutes": 11,
+   "accent": "#22445e",
+   "file": "lessons/2026-12-26.json"
+  },
+  {
    "id": "2026-12-25",
    "date": "2026-12-25",
    "title": "Christmas on the Reef",
