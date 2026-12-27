@@ -1,6 +1,24 @@
 {
   "issues": [
     {
+      "id": "2026-12-27",
+      "date": "2026-12-27",
+      "weekOf": "Dec 20 to 26, 2026",
+      "title": "Storms hit the busiest holiday travel season in 20 years",
+      "dek": "Storms from Seattle to New England stranded travelers in the busiest holiday season in 20 years. Clint Eastwood died at 96, Congress sent Trump a chip crackdown he says he will sign, and stocks posted a second winning week.",
+      "accent": "#1f4e79",
+      "minutes": 32,
+      "bullets": [
+        "Storms snarl peak holiday travel",
+        "Clint Eastwood dies at 96",
+        "Chip export crackdown heads to Trump",
+        "Ukraine's Christmas truce mostly holds",
+        "Curiosity sets Mars record",
+        "Stocks up 1.8% in short week"
+      ],
+      "file": "world/2026-12-27.json"
+    },
+    {
       "id": "2026-12-20",
       "date": "2026-12-20",
       "weekOf": "Dec 13 to 19, 2026",
