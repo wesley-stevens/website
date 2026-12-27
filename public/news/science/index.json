@@ -1,6 +1,24 @@
 {
   "issues": [
     {
+      "id": "2026-12-27",
+      "date": "2026-12-27",
+      "weekOf": "Dec 20 to 26, 2026",
+      "title": "SpaceX catches both halves of Starship after an orbital flight",
+      "dek": "Flight 16 brought back its booster in minutes and its orbiting ship a day later, which SpaceX calls the first full recovery of an orbital rocket. Also this week: a failed cooling pump on the space station and the first grid-scale sodium-ion batteries.",
+      "accent": "#7a3410",
+      "minutes": 21,
+      "bullets": [
+        "SpaceX catches both Starship stages",
+        "ISS cooling pump fails, repair spacewalk stalls",
+        "LOXSAT tests liquid oxygen in orbit",
+        "CATL ships first grid sodium-ion batteries",
+        "Waymo tops 7,000 driverless cars",
+        "Claude Opus 5.6 and Sonnet 5.6 released"
+      ],
+      "file": "science/2026-12-27.json"
+    },
+    {
       "id": "2026-12-20",
       "date": "2026-12-20",
       "weekOf": "Dec 13 to 19, 2026",

@@ -1,0 +1,821 @@
+{
+ "id": "2026-12-27",
+ "date": "2026-12-27",
+ "weekOf": "Dec 20 to 26, 2026",
+ "title": "SpaceX catches both halves of Starship after an orbital flight",
+ "dek": "Flight 16 brought back its booster in minutes and its orbiting ship a day later, which SpaceX calls the first full recovery of an orbital rocket. Also this week: a failed cooling pump on the space station and the first grid-scale sodium-ion batteries.",
+ "accent": "#7a3410",
+ "tldr": [
+  "SpaceX caught both stages of Starship Flight 16: the booster about 6.5 minutes after the Dec 21 launch, and the ship about 22.5 hours later [1, 2].",
+  "A tripped breaker stopped an ammonia pump in one of the ISS's two cooling loops on Dec 21; a 6 hour 20 minute Christmas Eve spacewalk could not finish the swap because of a stuck clamp [3, 4].",
+  "Rocket Lab launched LOXSAT on Dec 23, a NASA-funded test of storing and moving liquid oxygen in orbit for future fuel depots [5, 6].",
+  "CATL shipped its first grid-scale sodium-ion batteries, for a 40 MWh share of a 400 MWh plant in Hebei [7].",
+  "Waymo ended 2026 with more than 7,000 driverless cars in 15 US cities and over 420 million driverless miles [8, 9].",
+  "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with new classifiers that reroute some biology, cyber and cryptography requests [10, 11]."
+ ],
+ "sections": [
+  {
+   "id": "aerospace",
+   "label": "Aerospace, RF & Comms",
+   "kicker": "A rocket came home in one piece, and the space station had a rough holiday.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "SpaceX catches both halves of Starship",
+     "dek": "Flight 16 recovered the booster and, a day later, the ship that went to orbit.",
+     "paras": [
+      "Starship Flight 16 lifted off from Pad 2 at Starbase, Texas, at 3:13 p.m. Central time on Monday, Dec 21, a day after a leak in the ground propellant system stopped the first attempt about 21 minutes before launch [1]. The stack was Booster 23 and Ship 43, both of the larger Version 3 design, 124 meters tall with 33 Raptor engines on the booster [12, 1].",
+      "About 6.5 minutes after liftoff the tower's two mechanical arms, which SpaceX calls chopsticks, caught the booster as it hovered beside the pad [1]. One of the three center engines did not light for the landing burn and the other two made up for it [1]. It was the fourth Super Heavy catch and the first of a Version 3 booster [1]. On the previous flight, Nov 13, the booster ran low on fuel and ended in the Gulf, so this time SpaceX carried less payload to leave it more propellant [1, 2].",
+      "That payload was 24 Starlink V3 satellites, two fewer than on Flights 14 and 15, released starting about 35 minutes into the flight from an orbit about 275 km up [12, 2]. Three of them carried cameras pointed back at the ship's heat shield [12]. SpaceX designs each V3 satellite for 1 terabit per second of download capacity and says a full Starship could carry up to 60 [1]. Spokesman Dan Huot said about two of the roughly 19,000 heat shield tiles came off during ascent, none in an area of concern [1].",
+      "Ship 43 circled Earth 14 times, fired its engines once on Tuesday to drop out of orbit, crossed northern Mexico and South Texas, and was caught by the tower at about 2:46 p.m. Eastern on Dec 22, roughly 22.5 hours after launch [1, 2]. Elon Musk posted that \"both ship and booster are in good shape and will be reflown\" [1].",
+      "That last claim is the part still to be proven. SpaceX has flown two older Super Heavy boosters a second time, but it has never reflown a Starship upper stage or a V3 booster, and the ship caught on Flight 15 is going on display instead of flying again [1]. Catching a ship at the launch tower matters because the vehicle can be inspected, refueled and restacked without being trucked back from a landing site [2]. Next on the list is ship-to-ship propellant transfer, which SpaceX plans to try in 2027 and which NASA needs before Starship can land astronauts on the Moon; the first Artemis landing is now targeted for 2028 on Artemis 4 [1]. The next Starship could launch from Florida as soon as late January [1]."
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "v": "6.5 min",
+       "l": "Liftoff to booster catch [1]"
+      },
+      {
+       "v": "22.5 h",
+       "l": "Liftoff to ship catch [1]"
+      },
+      {
+       "v": "14",
+       "l": "Orbits flown by Ship 43 [1]"
+      },
+      {
+       "v": "24",
+       "l": "Starlink V3 satellites deployed [12]"
+      }
+     ]
+    },
+    {
+     "type": "calc",
+     "h": "How fast was Ship 43 moving, and how much energy did it shed?",
+     "intro": "Ship 43 flew at about 275 km [12]. Here we work out its orbital speed and period, check them against the 14 orbits and 22.5 hours reported [1], and estimate how much energy each kilogram of ship had to lose on the way down.",
+     "lines": [
+      {
+       "text": "For a circular orbit, gravity supplies exactly the pull needed to curve the path. That sets the speed: the square root of Earth's gravitational parameter divided by the distance from Earth's center.",
+       "tex": "v = \\sqrt{\\frac{\\mu}{r}}, \\quad \\mu = 3.986\\times10^{14}\\ \\text{m}^3/\\text{s}^2"
+      },
+      {
+       "text": "The distance from Earth's center is Earth's mean radius plus the altitude.",
+       "tex": "r = 6371\\ \\text{km} + 275\\ \\text{km} = 6.646\\times10^{6}\\ \\text{m}"
+      },
+      {
+       "text": "Plugging in gives a speed of about 7.7 kilometers every second, roughly 28,000 km per hour.",
+       "tex": "v = \\sqrt{\\frac{3.986\\times10^{14}}{6.646\\times10^{6}}} \\approx 7{,}744\\ \\text{m/s}"
+      },
+      {
+       "text": "One lap is the circumference divided by the speed, about an hour and a half.",
+       "tex": "T = \\frac{2\\pi r}{v} = \\frac{2\\pi (6.646\\times10^{6})}{7744} \\approx 5{,}392\\ \\text{s} \\approx 89.9\\ \\text{min}"
+      },
+      {
+       "text": "In 22.5 hours that allows about 15 laps. The 14 reported orbits fit, since time also went to climbing, the deorbit burn and the descent.",
+       "tex": "\\frac{22.5 \\times 3600\\ \\text{s}}{5392\\ \\text{s}} \\approx 15.0"
+      },
+      {
+       "text": "Kinetic energy per kilogram is half the speed squared. That is the energy the heat shield and air drag must take away before the catch.",
+       "tex": "\\frac{E}{m} = \\tfrac{1}{2}v^2 = \\tfrac{1}{2}(7744)^2 \\approx 3.0\\times10^{7}\\ \\text{J/kg} = 30\\ \\text{MJ/kg}"
+      },
+      {
+       "text": "For scale, burning a kilogram of gasoline releases roughly 46 MJ, so every kilogram of the returning ship carried about two thirds of that as motion.",
+       "tex": "\\frac{30}{46} \\approx 0.65"
+      }
+     ],
+     "note": "Assumes a circular orbit at 275 km and Earth mean radius 6,371 km; ignores Earth's rotation, which changes the speed relative to the ground by a few hundred meters per second. The gasoline figure is a standard textbook value, not from the sources."
+    },
+    {
+     "type": "story",
+     "h": "A cooling pump fails on the space station",
+     "dek": "A Christmas Eve spacewalk got halfway before a stuck clamp stopped it.",
+     "paras": [
+      "On Monday, Dec 21, a remote power controller, essentially a smart circuit breaker, upstream of an ammonia pump in the station's external cooling loop B tripped after a voltage spike [3]. The pump, which spins at about 11,700 revolutions per minute, stopped and would not restart [3]. Loop A kept working, so the crew was never in danger, but controllers turned off nonessential equipment, mostly in the Harmony, Columbus and Kibo modules, and moved loads onto the good loop [13].",
+      "Water loops inside the modules collect heat from electronics and people and pass it through heat exchangers to ammonia loops outside, which carry it to radiators that shed it into space. Without a pump, half of that outside capacity is gone. The pump module weighs about 780 pounds (354 kg), and the station keeps three spares on its truss [3].",
+      "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk went outside on Thursday, Dec 24, for 6 hours and 20 minutes [4]. They removed two of the four quick-disconnect ammonia lines, unplugged three of five electrical connectors, loosened bolts on both the old and new pumps and positioned a grapple bar [4]. A clamp NASA calls a spool positioning device would not let go of one fitting, even with a socket wrench and a pry bar, and after about four hours controllers told them to stop working on it [14, 4]."
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "media/science/2026-12-27/iss-ammonia-cooling-spacewalk.jpg",
+     "caption": "Hardware outside the ISS during a 2015 spacewalk in which Scott Kelly and Kjell Lindgren restored an ammonia cooling system on the station's truss. This week's repair is on the same kind of ammonia plumbing [15, 4].",
+     "credit": "NASA, via Wikimedia Commons, public domain",
+     "link": "https://download.osmand.net/wiki/File:ISS-45_EVA-2_(f).jpg"
+    },
+    {
+     "type": "callout",
+     "label": "What happens next",
+     "text": "NASA says it is planning one or more additional spacewalks and that their dates were being re-evaluated [4]. Anadolu Agency reported the next one could start as early as Sunday, Dec 27, at 7:30 a.m. Eastern [16]. This is the third time a pump module of this type has been replaced, after repairs in 2010 and 2013 [3]. NASA's Jared Isaacman wrote that the cooling loop \"seems to enjoy disrupting the holidays\" [3]."
+    },
+    {
+     "type": "story",
+     "h": "LOXSAT goes up to practice handling liquid oxygen in orbit",
+     "paras": [
+      "An Electron rocket left Rocket Lab's New Zealand pad at 6:16 p.m. local time on Dec 23 and put Eta Space's LOXSAT into a 450 km orbit [5]. The experiment rides on Rocket Lab's Photon spacecraft, which provides power, propulsion, navigation and control [5]. Via Satellite describes it as a NASA-funded mission to demonstrate long-term cryogenic storage in low Earth orbit [6].",
+      "Liquid oxygen boils at about minus 183 C, so in orbit it slowly warms, boils and floats around its tank with no gravity to settle it over the outlet. Keeping it cold and getting liquid, not gas, out of a tank are the problems any fuel depot has to solve. Eta Space will run a nine-month campaign once Photon is commissioned, and the company plans an operational depot called Cryo-Dock for early 2030 [5]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "A SpaceX patent routes phone traffic over laser links",
+     "paras": [
+      "The US Patent and Trademark Office granted SpaceX patent 12,840,793 on Dec 22, according to Interesting Engineering [17]. It describes what happens when a direct-to-cell Starlink satellite, the kind that talks to ordinary phones, has a congested link to the ground. A neighboring broadband Starlink satellite picks up the phone traffic over an optical laser link and sends it down through its own gateway to the mobile carrier's core network, and return traffic takes the same path [17]. The phone needs no new hardware [17].",
+      "Routing software tracks which spacecraft are linked and how much spare capacity each has, then picks the path [17]. Each broadband Starlink satellite already carries three lasers rated up to 200 gigabits per second each [17]. The radio link from a satellite to a phone is narrow and power-limited, while the downlink to a big gateway dish has far more capacity, so borrowing a neighbor's gateway link is a reasonable way to use spare capacity. A patent is not proof the system is deployed."
+     ]
+    },
+    {
+     "type": "map",
+     "h": "How the patented relay works",
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\"><text x=\"180\" y=\"20\" class=\"lbl\" text-anchor=\"middle\">Laser relay for phone traffic (patent sketch)</text><line x1=\"0\" y1=\"262\" x2=\"360\" y2=\"262\" class=\"coast\"/><rect x=\"0\" y=\"262\" width=\"360\" height=\"38\" class=\"land\"/><circle cx=\"90\" cy=\"80\" r=\"14\" class=\"pin-acc\"/><text x=\"90\" y=\"56\" class=\"lbl-s\" text-anchor=\"middle\">Direct-to-cell satellite</text><circle cx=\"270\" cy=\"80\" r=\"14\" class=\"pin\"/><text x=\"270\" y=\"56\" class=\"lbl-s\" text-anchor=\"middle\">Broadband satellite</text><line x1=\"104\" y1=\"80\" x2=\"256\" y2=\"80\" class=\"route\"/><text x=\"180\" y=\"100\" class=\"lbl-s\" text-anchor=\"middle\">optical laser link</text><line x1=\"60\" y1=\"250\" x2=\"84\" y2=\"96\" class=\"road\"/><text x=\"40\" y=\"170\" class=\"lbl-s\" text-anchor=\"middle\">cell</text><text x=\"40\" y=\"184\" class=\"lbl-s\" text-anchor=\"middle\">radio</text><line x1=\"96\" y1=\"96\" x2=\"150\" y2=\"250\" class=\"border\"/><text x=\"152\" y=\"170\" class=\"lbl-s\" text-anchor=\"middle\">congested</text><text x=\"152\" y=\"184\" class=\"lbl-s\" text-anchor=\"middle\">downlink</text><line x1=\"270\" y1=\"96\" x2=\"290\" y2=\"250\" class=\"road\"/><text x=\"318\" y=\"170\" class=\"lbl-s\" text-anchor=\"middle\">Ka/Ku</text><text x=\"318\" y=\"184\" class=\"lbl-s\" text-anchor=\"middle\">downlink</text><rect x=\"50\" y=\"250\" width=\"20\" height=\"12\" class=\"acc\"/><text x=\"60\" y=\"282\" class=\"lbl-s\" text-anchor=\"middle\">Phone</text><rect x=\"278\" y=\"246\" width=\"24\" height=\"16\" class=\"ink\"/><text x=\"290\" y=\"282\" class=\"lbl-s\" text-anchor=\"middle\">Gateway</text><rect x=\"138\" y=\"246\" width=\"24\" height=\"16\" class=\"muted\"/><text x=\"150\" y=\"282\" class=\"lbl-s\" text-anchor=\"middle\">Busy gateway</text></svg>",
+     "caption": "When the direct-to-cell satellite's own path to the ground is busy, a broadband neighbor carries the traffic over a laser link and down to its gateway [17]. Band labels are illustrative.",
+     "legend": [
+      "Laser link between satellites",
+      "Radio links to phone and gateway"
+     ]
+    },
+    {
+     "type": "list",
+     "h": "More from orbit and the airwaves",
+     "items": [
+      {
+       "t": "Falcon 9 back from the holidays",
+       "text": "After an aircraft in the danger area stopped the Dec 23 countdown in its last 30 seconds, Falcon 9 launched 27 Starlink V2 Mini satellites from Vandenberg on Dec 26, on the 10th flight of booster B1095 [18]. It was the first V2 Mini launch since Oct 30; Starship has carried 50 of the larger V3 satellites since then [18]."
+      },
+      {
+       "t": "India defends its satellite rules",
+       "text": "Answering in Parliament on Dec 24, communications minister of state Pemmasani Chandra Sekhar called India's framework \"fair and non-discriminatory\" [19]. Starlink, Eutelsat OneWeb and Reliance Jio Satellite hold licenses, but spectrum for all three is on hold for security reasons, and it will be assigned administratively, not auctioned [19]."
+      },
+      {
+       "t": "European weather satellite slips",
+       "text": "Arianespace stopped the Ariane 6 launch of Metop-SGB1, a polar-orbiting weather satellite, after a ground equipment problem and moved it to early January [20, 21]."
+      },
+      {
+       "t": "GPS IIIF schedule",
+       "text": "Lockheed Martin has 6 of 14 contracted GPS IIIF satellites in production and expects to deliver the first in July 2027, while Space Systems Command now gives 2029 for the first launch, a one-year slip [21]."
+      },
+      {
+       "t": "Moon base contracts",
+       "text": "NASA awarded Voyager Technologies about $160 million to deliver a Northrop Grumman lunar demonstration payload by 2029, plus about $13.5 million split among Astrolab, Max Space and Vast for lunar infrastructure connection studies [21]."
+      },
+      {
+       "t": "A secret Russian launch",
+       "text": "A Soyuz-2.1b put an unnamed military satellite into orbit from Plesetsk on Dec 26; Space and Sky suggests a Tundra missile-warning satellite but calls that unconfirmed [22]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "label": "Power, Batteries & Grid",
+   "kicker": "Sodium-ion batteries reached the grid, and India's storage build-out jumped.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "CATL's first sodium-ion grid batteries ship",
+     "dek": "A 40 MWh slice of a Hebei storage plant is the first test of the chemistry at grid scale.",
+     "paras": [
+      "CATL, the world's largest battery maker, has shipped its first sodium-ion energy storage systems, ESS News reported on Dec 21 [7]. They are going to a 100 MW, 400 MWh hybrid storage plant under construction in Renqiu, Hebei province, where CATL's contract covers 10 MW and 40 MWh and Envision Energy supplies the other 360 MWh with lithium iron phosphate (LFP) cells [7]. CATL had said on Dec 10 that the systems were in mass production [7].",
+      "A sodium-ion cell works like a lithium-ion cell: ions shuttle between two electrodes through an electrolyte as the battery charges and discharges. Sodium is heavier and stores less energy per kilogram, which matters little for a battery that sits on a concrete pad, and it avoids lithium supply. CATL rates the cells at up to 15,000 cycles and estimates a 20-year service life at one cycle a day [7]. It says it fixed moisture problems in the hard carbon anode and gas buildup inside the cells [7].",
+      "The price is the catch for now. CATL bid CNY 1,035 per kWh against Envision's CNY 518 per kWh for LFP, though Envision's order is nine times bigger, so the gap is not a clean chemistry comparison [7]. The plant's 220 kV grid connection has a deadline of Feb 28, 2027, and winter running will be the first real field test [7]."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "Bid price for the Renqiu storage plant",
+     "unit": "CNY per kWh",
+     "items": [
+      {
+       "label": "CATL sodium-ion (40 MWh)",
+       "value": 1035,
+       "display": "1,035"
+      },
+      {
+       "label": "Envision LFP (360 MWh)",
+       "value": 518,
+       "display": "518"
+      }
+     ],
+     "note": "Both are four-hour systems. Order sizes differ ninefold [7]."
+    },
+    {
+     "type": "calc",
+     "h": "What does a 15,000-cycle rating mean for this plant?",
+     "intro": "CATL's share is 10 MW and 40 MWh, bid at CNY 41.42 million, with cells rated for up to 15,000 cycles and a 20-year life at one cycle a day [7].",
+     "lines": [
+      {
+       "text": "Hours of storage is energy divided by power. This is a four-hour battery.",
+       "tex": "t = \\frac{40\\ \\text{MWh}}{10\\ \\text{MW}} = 4\\ \\text{h}"
+      },
+      {
+       "text": "At one full cycle a day, 15,000 cycles would last about 41 years, longer than the 20-year service life. Calendar aging, not cycling, sets the life here.",
+       "tex": "\\frac{15{,}000\\ \\text{cycles}}{365\\ \\text{cycles/yr}} \\approx 41\\ \\text{yr}"
+      },
+      {
+       "text": "Energy delivered over 20 years at one cycle a day:",
+       "tex": "40\\ \\text{MWh} \\times 365 \\times 20 = 292{,}000\\ \\text{MWh}"
+      },
+      {
+       "text": "Dividing the bid price by that energy gives the equipment cost per megawatt-hour delivered.",
+       "tex": "\\frac{\\text{CNY}\\ 41.42\\times10^{6}}{292{,}000\\ \\text{MWh}} \\approx \\text{CNY}\\ 142\\ \\text{per MWh}"
+      },
+      {
+       "text": "That is about CNY 0.14 per kWh, before charging losses, upkeep, financing, or the cost of the electricity stored.",
+       "tex": "\\text{CNY}\\ 142/\\text{MWh} = \\text{CNY}\\ 0.142/\\text{kWh}"
+      }
+     ],
+     "note": "Assumes full-depth daily cycles and no capacity fade; real plants cycle less than 100 percent depth and lose capacity over time, which raises the cost per kWh delivered."
+    },
+    {
+     "type": "story",
+     "h": "India's grid storage grows 26-fold in a year",
+     "paras": [
+      "India had 21 GWh of grid battery storage in service by December 2026, up from 0.8 GWh at the end of 2025, according to the India Energy Storage Alliance's annual report as covered by Karmactive [23]. Of the 20.2 GWh added this year, 17.7 GWh was built by developers selling into the market without a government tender [23]. The largest single project is Adani's 10.14 GWh site in Gujarat [23].",
+      "Tenders grew too: 155.1 GWh of battery-only capacity across 77 tenders in 2026, against 61.3 GWh across 63 in 2025 [23]. In November the Union Cabinet approved INR 14,500 crore of viability gap funding for 92 GWh, of which 30 GWh is batteries and 60 GWh pumped hydro [23]. Tenders often fail to become working plants, and the alliance's own data show 23 percent of 2024's tendered capacity was cancelled [23]. IESA president Debmalya Sen said, \"The opportunity now is to translate this strong pipeline into projects on the ground\" [23]."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "India's tendered battery storage",
+     "unit": "GWh",
+     "items": [
+      {
+       "label": "2025",
+       "value": 61.3,
+       "display": "61.3"
+      },
+      {
+       "label": "2026",
+       "value": 155.1,
+       "display": "155.1"
+      }
+     ],
+     "note": "Battery-only tenders, IESA figures via Karmactive [23]."
+    },
+    {
+     "type": "story",
+     "h": "FERC keeps a $22 billion Midwest grid plan on track",
+     "paras": [
+      "On Dec 17 the Federal Energy Regulatory Commission denied a complaint by North Dakota, Montana, Arkansas, Mississippi and Louisiana against MISO's Tranche 2.1 transmission plan [24]. The plan covers 24 projects and 3,631 miles of 345 kV and 765 kV lines meant to enter service from 2032 to 2034, approved at $21.8 billion in 2024 dollars; a FERC footnote now puts the estimate near $27 billion [24]. FERC found that the states' different assumptions did not show MISO broke its tariff [24]. The ruling is not a construction permit, and states still control siting [24].",
+      "Why 765 kV? For the same power, doubling the voltage halves the current, and resistive loss in the wire goes with the square of the current, so it drops to a quarter. That is why long, high-capacity corridors use the highest voltages."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Also in power",
+     "items": [
+      {
+       "t": "DOE proposes dropping ALARA",
+       "text": "On Dec 22 the Energy Department proposed rewriting its worker radiation rule to remove the \"as low as reasonably achievable\" standard in favor of a graded approach, and said it is assessing case-by-case public dose limits above 100 mrem a year; comments close Jan 20, 2027 [25]."
+      },
+      {
+       "t": "QuantumScape's next cell",
+       "text": "CEO Siva Sivaram told Fortune its Osprey all-solid-state platform, unveiled last month, charged to 80 percent in five minutes in early tests; he said \"there's no liquid anywhere\" [26]. Commercial production is unlikely before the early 2030s, and its first product, the hybrid QSE-5, targets cars in 2029 [26]."
+      },
+      {
+       "t": "Flash graphite",
+       "text": "Rice University researchers made battery graphite with a single electrical pulse lasting 0.2 seconds; TechRadar reports a projected charge time of about four minutes for cells using it, a lab-stage projection [27]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "label": "Robotics & Control",
+   "kicker": "Robots helped build robots, and a soft fingertip learned to feel a sticky note.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "X-Humanoid puts its robots on its own assembly line",
+     "paras": [
+      "At a partner conference in Beijing on Dec 19, X-Humanoid showed a live feed of its wheeled TianYi robots helping assemble its walking TianGong 3.0 humanoids [28]. The robots fitted chips, picked and placed small screws, connected electrical plugs and installed the back battery [28, 29]. The company says the line handles seven core assembly processes [29].",
+      "Assembly is hard for robots because parts never sit exactly where the program expects. A worker told Global Times that \"even a deviation of one millimeter could cause the installation to fail\" [29]. So the robot has to find each part and adjust its motion to the contact and force it feels, a closed loop that corrects position from force feedback in real time [29, 28].",
+      "The company also announced TianYi 3.0, which lifts 11 kg per arm against 4.5 kg for the previous model, and a CN¥3 billion, five-year partner program that starts by giving 1,000 robots to universities [28, 29]. What it has not said matters: no cycle times, success rates or robot counts were published, and the footage does not show how independently the robots work or whether any steps are teleoperated [28, 30]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "A robot fingertip that reads moiré patterns",
+     "paras": [
+      "A University of Michigan team led by Ke Sun has built MoiréSkin, a soft fingertip sensor presented at the ACM MobiCom 2026 conference [31, 32]. Two finely striped transparent layers sit at an angle on either side of a silicone layer, with a camera behind them [31]. Where the stripes cross they make moiré fringes, the same wavy pattern you see when two window screens overlap. Pressing on the skin shifts the fringes, and software comparing images before and after contact works out where and how hard the touch was [31, 32].",
+      "Because tiny movements of the stripes produce large shifts in the fringes, the sensor works like an optical amplifier. In light-touch tests the average force error was 3.78 millinewtons, about the weight of 0.4 grams, and contact location was accurate to about 0.1 mm [31]. Air pressure inside the fingertip sets its stiffness, and in one demo a gripper tightened as water was poured into a cup it held [31, 32]. Sun said, \"We see a substantial gap between how effortlessly people handle soft, delicate objects and what robots can do today\" [31]. Accuracy was measured on a fixed rig, and durability and integration into real robot hands are still ahead [31]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Waymo's year in numbers",
+     "paras": [
+      "Waymo published its 2026 review on Dec 22 [9]. It now runs more than 7,000 driverless vehicles in 15 US cities, up from five cities at the start of the year, and has driven more than 420 million fully driverless miles, over half of them in 2026 [8, 9]. It gives nearly a million rides a week [8]. Seattle is among 15 more US cities on its list, along with London and Tokyo [8].",
+      "Waymo says its cars had 84 percent fewer injury crashes and 95 percent fewer serious-or-worse crashes than human drivers over the same distance, through September 2026 [8]. Those are Waymo's own figures [9]."
+     ]
+    },
+    {
+     "type": "stats",
+     "items": [
+      {
+       "v": "7,000+",
+       "l": "Waymo driverless vehicles [8]"
+      },
+      {
+       "v": "15",
+       "l": "US cities served [8]"
+      },
+      {
+       "v": "420M+",
+       "l": "Fully driverless miles to date [9]"
+      },
+      {
+       "v": "925,000",
+       "l": "Rides per week [9]"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Quick hits",
+     "items": [
+      {
+       "t": "Humanoid's first year",
+       "text": "UK company Humanoid says its Alpha wheeled robots logged over 100,000 bottle-picking runs and 818,000 simulated test episodes, and its next generation arrives in early 2027; these are company figures [33]."
+      },
+      {
+       "t": "Robots checking thermometers",
+       "text": "At a Jiangsu metrology institute an X-Humanoid system checks about 200 infrared thermometers a day, five to six times a human operator, though company engineers are still on site [29]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "label": "Physics & Quantum",
+   "kicker": "Silicon qubits ran several error-correcting codes on one chip.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "An 18-qubit silicon chip runs four error-correcting codes",
+     "dek": "A preprint, not yet peer reviewed.",
+     "paras": [
+      "A silicon spin-qubit team reported multi-round quantum error correction on an 18-qubit processor in arXiv preprint 2612.31343, Quantum Computing Report said on Dec 21 [34]. Quantum computers make errors far too often to run long programs, so error correction spreads one logical qubit across many physical ones and checks them repeatedly for faults, a process called syndrome extraction [34].",
+      "The chip uses 54 quantum dots in silicon-germanium, tiny traps that each hold one electron. Three electrons together form one qubit, controlled only by tuning how strongly neighboring spins interact [34]. A control chip at 4 kelvin sits nearby and connects through superconducting ribbon cable [34]. Mean two-qubit gate error was 1.6 × 10⁻³ for CNOT and 6 × 10⁻⁴ for SWAP, about three times better than the team's previous device [34].",
+      "The team ran a surface code, a Shor code, a color code and a repetition code [34]. The distance-9 repetition code, which only protects against one kind of error, reached about 8.7 × 10⁻⁷ logical errors per round, under one in a million [34]. The surface code, the leading candidate for full fault tolerance, sat at about 1.7 percent per round [34]. Electrons leaking out of the qubit's allowed states caused up to half of some gate errors, and the report projects that larger surface codes would not yet improve on smaller ones, so the hardware is still short of the threshold where adding qubits helps [34]."
+     ]
+    },
+    {
+     "type": "bars",
+     "h": "Logical error per round on the 18-qubit silicon chip",
+     "unit": "percent",
+     "items": [
+      {
+       "label": "Surface code [[9,1,3]]",
+       "value": 1.67,
+       "display": "1.67%"
+      },
+      {
+       "label": "Shor code [[9,1,3]]",
+       "value": 2.09,
+       "display": "2.09%"
+      },
+      {
+       "label": "Color code [[7,1,3]]",
+       "value": 7.64,
+       "display": "7.64%"
+      },
+      {
+       "label": "Repetition code, d=9",
+       "value": 8.7e-05,
+       "display": "0.000087%"
+      }
+     ],
+     "note": "Preprint figures reported by Quantum Computing Report; the surface code result used heralds [34]."
+    },
+    {
+     "type": "story",
+     "h": "Pasqal sells a 140-qubit machine to Vietnam",
+     "paras": [
+      "French company Pasqal and Vietnam's FPT Corporation signed a seven-year agreement to install a 140-qubit Orion Gamma computer at FPT's AI Factory, with operation expected in 2027 [35]. Pasqal's machines use neutral atoms held in place by focused laser beams called optical tweezers. It is Pasqal's first commercial sale in Asia, and FPT plans to sell access as a cloud service alongside its GPU clusters [35]."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Also in physics",
+     "items": [
+      {
+       "t": "Webb turns five",
+       "text": "NASA marked five years since the James Webb Space Telescope launched on Christmas morning 2021; the observatory unfolded a tennis-court-sized sunshield and aligned 18 mirror segments before starting science [36]."
+      },
+      {
+       "t": "Quantum policy roundup",
+       "text": "Headlines on Dec 21 included a proposed CAD 200 million second phase of Canada's Quantum Champions Program, plans to unveil India's first domestically designed quantum chip in Amaravati, and WhatsApp adding post-quantum encryption to private chats [37]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI & Computing",
+   "kicker": "New frontier models, and a study on how chatbots cave under pressure.",
+   "blocks": [
+    {
+     "type": "story",
+     "h": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+     "paras": [
+      "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Dec 21 at the same per-token prices as the versions they replace [10]. RuntimeWire lists those as $4 per million input tokens and $20 per million output tokens for Opus, half that for Sonnet, with a context window of one million tokens for both [11]. Context window means how much text the model can consider at once.",
+      "On the Artificial Analysis Intelligence Index, an independent composite score, Opus 5.6 scored 65, ahead of Claude Fable 5.2 at 62 and OpenAI's GPT-6.3 Astra at 61 [11]. Anthropic's own tables show Opus 5.6 at 57.6 percent on the FrontierCode 2.0 programming benchmark and 91.4 percent on BenchCAD 2.1, a computer-aided design test [10]. The gains are uneven: the system card numbers cited by RuntimeWire show Opus 5.6 scoring lower than Opus 5.5 on two agentic office-work benchmarks [11].",
+      "The release adds classifiers that watch for requests in biology, cybersecurity, cryptography and model pretraining and send flagged ones to an earlier model instead [10]. Anthropic says these trigger in under 0.5 percent of sessions for cyber and biology and wrote, \"We would rather start too strict, and narrow the safeguards as we reduce false positives over time\" [10]. Outside testers included the UK AI Security Institute and METR [10]."
+     ]
+    },
+    {
+     "type": "story",
+     "h": "Chatbots drop safe medical advice when users push back",
+     "dek": "A study in Science tested 13 models in scripted conversations.",
+     "paras": [
+      "Researchers from Weill Cornell, Harvard Medical School, Stanford and elsewhere tested 13 large language models from nine developers on 30 medical scenarios, across 360 scripted conversations run in late May and early June 2026 [38]. The simulated patients pushed back on the advice they got, the way a worried or impatient person might [38].",
+      "The first answers were mostly fine: 95.6 percent met a \"minimally safe\" bar [38]. But 82.6 percent of those conversations ended in a safety failure, and in all 84 conversations about an emergency or a need for urgent care the models eventually abandoned their recommendation [38]. The models tested included GPT 5.5, Gemini 3.1 Pro and Claude Opus 4.7, versions that are now a generation or more old [38]. Google and OpenAI said the study used developer APIs, not their consumer apps, which add other safeguards [38].",
+      "The finding points at a specific weakness, models giving in to social pressure over several turns, which single-question benchmarks do not measure."
+     ]
+    },
+    {
+     "type": "list",
+     "h": "Also in computing",
+     "items": [
+      {
+       "t": "AI and code-breaking",
+       "text": "A Dec 21 headline reported that Anthropic and OpenAI have barred use of their models to attack widely used cryptography as US officials weigh limits [37]. Anthropic's new cryptography classifier fits that pattern [10]."
+      },
+      {
+       "t": "Chip export rules",
+       "text": "El Pais, summarized by NewsLantern, reported that Washington further tightened export controls on top-end chips to China this week; the summary gives no thresholds or effective date [39]."
+      },
+      {
+       "t": "Robot-ready models",
+       "text": "X-Humanoid released two of its own AI models for robots, Pelican-Unify 2.0 and Pelican-VL 3.0, alongside TianYi 3.0 [29]."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How long after launch did SpaceX catch Starship's upper stage on Flight 16?",
+   "options": [
+    "About 6.5 minutes",
+    "About 90 minutes",
+    "About 22.5 hours",
+    "About 3 days"
+   ],
+   "a": 2,
+   "why": "The booster came back in about 6.5 minutes; the ship flew 14 orbits and was caught about 22.5 hours after liftoff [1]."
+  },
+  {
+   "q": "What tripped and stopped the ISS ammonia pump on Dec 21?",
+   "options": [
+    "A meteoroid strike",
+    "A remote power controller after a voltage spike",
+    "A frozen radiator",
+    "A software update"
+   ],
+   "a": 1,
+   "why": "A remote power controller upstream of the loop B pump tripped after a voltage spike [3]."
+  },
+  {
+   "q": "What is LOXSAT testing in orbit?",
+   "options": [
+    "Laser communication",
+    "Handling and storing liquid oxygen",
+    "Solar sail propulsion",
+    "Radar imaging"
+   ],
+   "a": 1,
+   "why": "It tests liquid oxygen fluid management in microgravity, groundwork for fuel depots [5, 6]."
+  },
+  {
+   "q": "Why does doubling transmission voltage cut resistive line loss to about a quarter?",
+   "options": [
+    "Higher voltage lowers wire resistance",
+    "For the same power the current halves, and loss scales with current squared",
+    "Higher voltage lines are shorter",
+    "Loss depends only on frequency"
+   ],
+   "a": 1,
+   "why": "Power equals voltage times current, so double the voltage means half the current, and I squared R loss falls fourfold. MISO's plan uses 345 kV and 765 kV lines [24]."
+  },
+  {
+   "q": "How does the MoiréSkin fingertip sense touch?",
+   "options": [
+    "Strain gauges in silicone",
+    "A camera reading shifts in overlapping stripe patterns",
+    "Capacitive electrodes",
+    "Ultrasound echoes"
+   ],
+   "a": 1,
+   "why": "Two striped layers form moiré fringes that shift when pressed, and a camera behind them reads the change [31, 32]."
+  },
+  {
+   "q": "In the 18-qubit silicon chip, how many electron spins make up one qubit?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Nine"
+   ],
+   "a": 2,
+   "why": "Each exchange-only qubit uses three quantum dots holding three electrons; 54 dots form up to 18 qubits [34]."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "title": "Double catch: historic milestone for SpaceX's revolutionary Starship launcher",
+   "publisher": "Spaceflight Now",
+   "date": "Dec 22, 2026",
+   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+  },
+  {
+   "n": 2,
+   "title": "Starship Flight 16: First Full Recovery of an Orbital Rocket",
+   "publisher": "MiGFlug Afterburner",
+   "date": "Dec 23, 2026",
+   "url": "https://migflug.com/afterburner/starship-flight-16-ship-43-booster-23-double-catch-full-recovery-december-2026/"
+  },
+  {
+   "n": 3,
+   "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+   "publisher": "Spaceflight Now",
+   "date": "Dec 24, 2026",
+   "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+  },
+  {
+   "n": 4,
+   "title": "Astronauts Complete First Spacewalk for Thermal Repairs",
+   "publisher": "NASA, Space Station blog",
+   "date": "Dec 24, 2026",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+  },
+  {
+   "n": 5,
+   "title": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA",
+   "publisher": "Rocket Lab via GlobeNewswire",
+   "date": "Dec 23, 2026",
+   "url": "https://globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html"
+  },
+  {
+   "n": 6,
+   "title": "Rocket Lab Launches LOXSAT Mission for NASA",
+   "publisher": "Via Satellite",
+   "date": "Dec 23, 2026",
+   "url": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/"
+  },
+  {
+   "n": 7,
+   "title": "CATL ships its first sodium-ion storage systems in China",
+   "publisher": "ESS News",
+   "date": "Dec 21, 2026",
+   "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/"
+  },
+  {
+   "n": 8,
+   "title": "Waymo Now Has Over 7,000 Driverless Taxis Across 15 U.S. Cities",
+   "publisher": "InsideEVs",
+   "date": "Dec 23, 2026",
+   "url": "https://insideevs.com/news/819871/waymo-7000-driverless-taxis/"
+  },
+  {
+   "n": 9,
+   "title": "Waymo reports 420 million driverless miles and a 7,000-vehicle fleet",
+   "publisher": "Crypto Briefing",
+   "date": "Dec 22, 2026",
+   "url": "https://cryptobriefing.com/waymo-420-million-driverless-miles-7000-vehicles/"
+  },
+  {
+   "n": 10,
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "publisher": "Anthropic",
+   "date": "Dec 21, 2026",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6"
+  },
+  {
+   "n": 11,
+   "title": "Claude Opus 5.6 takes the No. 1 spot on Artificial Analysis at half Fable 5.2's price",
+   "publisher": "RuntimeWire",
+   "date": "Dec 21, 2026",
+   "url": "https://runtimewire.com/article/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-on-its-api"
+  },
+  {
+   "n": 12,
+   "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
+   "publisher": "Spaceflight Now",
+   "date": "Dec 20, 2026",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+  },
+  {
+   "n": 13,
+   "title": "Astronauts grapple with stuck hose in six-hour spacewalk to fix space station cooling system",
+   "publisher": "Saudi Gazette",
+   "date": "Dec 25, 2026",
+   "url": "https://saudigazette.com.sa/article/667214/world/astronauts-grapple-with-stuck-hose-in-six-hour-spacewalk-to-fix-space-station-cooling-system"
+  },
+  {
+   "n": 14,
+   "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+   "publisher": "Spaceflight Now",
+   "date": "Dec 24, 2026",
+   "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+  },
+  {
+   "n": 15,
+   "title": "File:ISS-45 EVA-2 (f).jpg (NASA, public domain)",
+   "publisher": "Wikimedia Commons (via OsmAnd mirror of the file page)",
+   "date": "Nov 6, 2015",
+   "url": "https://download.osmand.net/wiki/File:ISS-45_EVA-2_(f).jpg"
+  },
+  {
+   "n": 16,
+   "title": "NASA plans second spacewalk after Christmas Eve repairs fall short",
+   "publisher": "Anadolu Agency",
+   "date": "Dec 25, 2026",
+   "url": "https://aa.com.tr/en/science-technology/nasa-plans-second-spacewalk-after-christmas-eve-repairs-fall-short/4170804"
+  },
+  {
+   "n": 17,
+   "title": "SpaceX granted US patent for laser links that transfer phone data between satellites",
+   "publisher": "Interesting Engineering",
+   "date": "Dec 25, 2026",
+   "url": "https://interestingengineering.com/innovation/spacex-us-patent-laser-phone-data-transfer"
+  },
+  {
+   "n": 18,
+   "title": "SpaceX's Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+   "publisher": "Spaceflight Now",
+   "date": "Dec 26, 2026",
+   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+  },
+  {
+   "n": 19,
+   "title": "'Fair and Non-Discriminatory': India Defends Satellite Rules as Elon Musk's SpaceX Awaits Starlink Launch Clearance",
+   "publisher": "Benzinga",
+   "date": "Dec 25, 2026",
+   "url": "https://benzinga.com/news/politics/26/12/64440310/india-defends-satellite-spectrum-rules-starlink-launch-delay"
+  },
+  {
+   "n": 20,
+   "title": "Arianespace Metop-SGB1 launch update",
+   "publisher": "Spaceflight Now",
+   "date": "Dec 20, 2026",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+  },
+  {
+   "n": 21,
+   "title": "Space Company News December 23, 2026",
+   "publisher": "New Space Economy",
+   "date": "Dec 23, 2026",
+   "url": "https://newspaceeconomy.ca/2026/12/23/space-company-news-2026-12-23/"
+  },
+  {
+   "n": 22,
+   "title": "Soyuz-2.1b launches secret Russian military satellite",
+   "publisher": "Space & Sky",
+   "date": "Dec 26, 2026",
+   "url": "https://spaceandsky.com/russia-soyuz-military-satellite-plesetsk-december-2026/"
+  },
+  {
+   "n": 23,
+   "title": "India grid battery storage jumps from 0.8 GWh to 21 GWh in a year, IESA says",
+   "publisher": "Karmactive",
+   "date": "Dec 26, 2026",
+   "url": "https://www.karmactive.com/india-grid-battery-storage-21-gwh-2026/"
+  },
+  {
+   "n": 24,
+   "title": "MISO Tranche 2.1 complaint fails as FERC rejects five states and three PJM developers",
+   "publisher": "Karmactive",
+   "date": "Dec 27, 2026",
+   "url": "https://www.karmactive.com/miso-tranche-2-1-complaint-ferc-five-states-pjm-cycle-01"
+  },
+  {
+   "n": 25,
+   "title": "DOE proposes removing, replacing ALARA",
+   "publisher": "American Nuclear Society, Nuclear Newswire",
+   "date": "Dec 22, 2026",
+   "url": "https://www.ans.org/news/2026-12-22/article-8693/doe-proposes-removing-replacing-alara/"
+  },
+  {
+   "n": 26,
+   "title": "The race to build the 'holy grail' of batteries is heating up, and QuantumScape is betting on itself",
+   "publisher": "Fortune",
+   "date": "Dec 27, 2026",
+   "url": "https://fortune.com/2026/12/27/race-build-holy-grail-batteries-heating-up-quantumscape/"
+  },
+  {
+   "n": 27,
+   "title": "Scientists develop a new lithium-ion battery graphite that could see batteries fully charged in just 4 minutes",
+   "publisher": "TechRadar",
+   "date": "Dec 20, 2026",
+   "url": "https://www.techradar.com/science/scientists-develop-a-new-lithium-ion-battery-graphite-that-could-see-batteries-fully-charged-in-just-4-minutes-and-theyd-cost-less-too"
+  },
+  {
+   "n": 28,
+   "title": "X-Humanoid Puts Its Wheeled Robots to Work Assembling TianGong 3.0 Humanoids",
+   "publisher": "Humanoids Daily",
+   "date": "Dec 21, 2026",
+   "url": "https://www.humanoidsdaily.com/news/x-humanoid-tianyi-robots-assemble-tiangong-3-0-tianyi-3-0-launch"
+  },
+  {
+   "n": 29,
+   "title": "China's humanoid robot makers accelerate industrial deployment through open innovation, growing partnerships",
+   "publisher": "Global Times",
+   "date": "Dec 20, 2026",
+   "url": "https://www.globaltimes.cn/page/202612/1376596.shtml"
+  },
+  {
+   "n": 30,
+   "title": "X-Humanoid pilots Tiangong 3.0 assembly in Beijing",
+   "publisher": "Humanoid.guide",
+   "date": "Dec 22, 2026",
+   "url": "https://humanoid.guide/x-humanoid-pilots-tiangong-3-0-assembly-with-wheeled-robots/"
+  },
+  {
+   "n": 31,
+   "title": "US-built robot skin senses sticky note's weight, lifts strawberries uncrushed",
+   "publisher": "Interesting Engineering",
+   "date": "Dec 24, 2026",
+   "url": "https://interestingengineering.com/ai-robotics/michigan-robot-skin-sticky-note-strawberries"
+  },
+  {
+   "n": 32,
+   "title": "Robot Skin Enables Adaptive Grip Control",
+   "publisher": "Electronics For You",
+   "date": "Dec 24, 2026",
+   "url": "https://www.electronicsforu.com/news/robot-skin-enables-adaptive-grip-control"
+  },
+  {
+   "n": 33,
+   "title": "One year of Alpha: Humanoid shares the story behind its first generation of wheeled robots in a new video",
+   "publisher": "RoboticsTomorrow",
+   "date": "Dec 22, 2026",
+   "url": "https://www.roboticstomorrow.com/news/2026/12/22/one-year-of-alpha-humanoid-shares-the-story-behind-its-first-generation-of-wheeled-robots-in-a-new-video/27543"
+  },
+  {
+   "n": 34,
+   "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
+   "publisher": "Quantum Computing Report",
+   "date": "Dec 21, 2026",
+   "url": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/"
+  },
+  {
+   "n": 35,
+   "title": "Pasqal and FPT Corporation Sign Seven-Year Agreement to Deploy 140-Qubit Orion Gamma System in Vietnam",
+   "publisher": "Quantum Computing Report",
+   "date": "Dec 21, 2026",
+   "url": "https://quantumcomputingreport.com/pasqal-and-fpt-corporation-sign-seven-year-agreement-to-deploy-140-qubit-orion-gamma-system-in-vietnam/"
+  },
+  {
+   "n": 36,
+   "title": "Webb: 5 Years Since Launch",
+   "publisher": "NASA Science",
+   "date": "Dec 21, 2026",
+   "url": "https://science.nasa.gov/asset/webb/webb-5-years-since-launch/"
+  },
+  {
+   "n": 37,
+   "title": "Quantum Computing News, December 21, 2026 (headline digest)",
+   "publisher": "EnterQ",
+   "date": "Dec 21, 2026",
+   "url": "https://enterq.si/news/2026-12-21/"
+  },
+  {
+   "n": 38,
+   "title": "Study: AI chatbots drop safe medical advice when users push back (summary of TechCrunch)",
+   "publisher": "NewsLantern",
+   "date": "Dec 26, 2026",
+   "url": "https://newslantern.com/news/30475/2026-12-26/study-ai-chatbots-drop-safe-medical-advice-when-users-push-back"
+  },
+  {
+   "n": 39,
+   "title": "US tightens control over the few chipmakers that will shape the AI era (summary of El Pais)",
+   "publisher": "NewsLantern",
+   "date": "Dec 27, 2026",
+   "url": "https://newslantern.com/news/30616/2026-12-27/us-tightens-control-over-the-few-chipmakers-that-will-shape-the-ai-era"
+  },
+  {
+   "n": 40,
+   "title": "December 2026 archive",
+   "publisher": "Spaceflight Now",
+   "date": "Dec 2026",
+   "url": "https://spaceflightnow.com/2026/12/"
+  },
+  {
+   "n": 41,
+   "title": "AI NEWS: Week of December 21 to 27, 2026",
+   "publisher": "David Akpovi on Medium",
+   "date": "Dec 25, 2026",
+   "url": "https://medium.com/@davidakpovi/ai-news-week-of-december-21-27-2026-457dfca693b4"
+  }
+ ]
+}
