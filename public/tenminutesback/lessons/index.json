@@ -2,6 +2,24 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-27",
+   "date": "2026-12-27",
+   "title": "The Wave With No Parent",
+   "dek": "On a winter night in January 1700, a fault off the Pacific Northwest slipped along about 1,000 km of coast. Coastal nations kept the memory in their stories. In Japan, officials wrote down a tsunami that came with no earthquake, and three centuries later those notes helped date the quake to the hour.",
+   "year": 1700,
+   "yearLabel": "1700",
+   "region": "North America",
+   "place": "Cascadia coast, from Vancouver Island to northern California, and the Pacific coast of Japan",
+   "themes": [
+    "Disasters",
+    "Science & engineering",
+    "Influential people"
+   ],
+   "minutes": 11,
+   "accent": "#1f4e5f",
+   "file": "lessons/2026-12-27.json"
+  },
+  {
    "id": "2026-12-26",
    "date": "2026-12-26",
    "title": "The Night the Roofs Flew",

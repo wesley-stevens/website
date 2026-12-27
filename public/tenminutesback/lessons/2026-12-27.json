@@ -1,0 +1,534 @@
+{
+ "id": "2026-12-27",
+ "date": "2026-12-27",
+ "title": "The Wave With No Parent",
+ "dek": "On a winter night in January 1700, a fault off the Pacific Northwest slipped along about 1,000 km of coast. Coastal nations kept the memory in their stories. In Japan, officials wrote down a tsunami that came with no earthquake, and three centuries later those notes helped date the quake to the hour.",
+ "yearLabel": "1700",
+ "year": 1700,
+ "region": "North America",
+ "place": "Cascadia coast, from Vancouver Island to northern California, and the Pacific coast of Japan",
+ "themes": [
+  "Disasters",
+  "Science & engineering",
+  "Influential people"
+ ],
+ "minutes": 11,
+ "accent": "#1f4e5f",
+ "accent2": "#7a4a2a",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='cas1700-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='240' fill='url(#cas1700-sky)'/>\n<circle class='glow' cx='330' cy='40' r='16'/>\n<g class='paper' opacity='.8'><circle cx='40' cy='30' r='1.2'/><circle cx='92' cy='18' r='1'/><circle cx='150' cy='44' r='1.2'/><circle cx='210' cy='22' r='1'/><circle cx='262' cy='58' r='1'/><circle cx='372' cy='86' r='1.2'/><circle cx='118' cy='70' r='1'/></g>\n<path class='far' d='M150 132 C190 96 230 86 270 92 C310 98 350 80 400 70 V150 H150 Z'/>\n<g class='fg'><path d='M200 128 L212 88 L224 128 Z'/><path d='M222 126 L236 78 L250 126 Z'/><path d='M248 124 L262 82 L276 124 Z'/><path d='M276 122 L292 70 L308 122 Z'/><path d='M306 120 L320 80 L334 120 Z'/><path d='M332 118 L348 64 L364 118 Z'/><path d='M362 116 L378 72 L394 116 Z'/></g>\n<path class='fg' d='M150 240 C130 210 126 186 150 166 C200 140 280 124 400 118 V240 Z'/>\n<path class='paper' opacity='.35' d='M146 172 C200 158 260 150 400 146 V154 C270 158 200 166 140 182 Z'/>\n<g><rect class='house' x='200' y='132' width='54' height='22'/><path class='roof' d='M196 134 L227 124 L258 134 Z'/><rect class='wood' x='222' y='142' width='9' height='12'/><rect class='glow' x='206' y='140' width='6' height='4'/></g>\n<g><rect class='house2' x='270' y='126' width='60' height='24'/><path class='roof' d='M266 128 L300 117 L334 128 Z'/><rect class='wood' x='295' y='136' width='10' height='14'/><rect class='glow' x='277' y='134' width='6' height='4'/><rect class='glow' x='316' y='134' width='6' height='4'/></g>\n<g class='wood'><path d='M160 172 L196 166 L192 170 L164 176 Z'/><path d='M150 182 L188 175 L184 180 L154 186 Z'/></g>\n<g class='ink'><circle cx='344' cy='112' r='2.4'/><rect x='342.2' y='114.4' width='3.6' height='7' rx='1'/><circle cx='354' cy='106' r='2.2'/><rect x='352.3' y='108.2' width='3.4' height='6.6' rx='1'/><circle cx='366' cy='100' r='2.4'/><rect x='364.2' y='102.4' width='3.6' height='7' rx='1'/></g>\n<path class='water' d='M0 120 C40 118 70 112 96 98 C120 84 150 92 156 110 C140 104 126 108 124 122 C150 140 140 170 120 200 C110 214 120 240 120 240 H0 Z'/>\n<path class='water-hi' d='M96 98 C120 84 150 92 156 110 C146 102 128 100 112 110 C104 114 100 108 96 98 Z'/>\n<rect class='water-hi' x='20' y='150' width='50' height='2' rx='1'/><rect class='water-hi' x='40' y='182' width='60' height='2' rx='1'/><rect class='water-hi' x='10' y='212' width='70' height='2' rx='1'/>\n<g class='smoke2' opacity='.6'><circle cx='132' cy='112' r='5'/><circle cx='142' cy='104' r='4'/><circle cx='150' cy='112' r='3'/></g>\n</svg>",
+ "heroAlt": "Illustration: a winter night on a forested coast, with cedar plank houses on the beach, a few people climbing toward the trees, and a huge wave curling in from the sea.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "8.7 to 9.2",
+     "l": "estimated magnitude"
+    },
+    {
+     "v": "~1,000 km",
+     "l": "length of fault that ruptured"
+    },
+    {
+     "v": "1 to 2 m",
+     "l": "how far the coast suddenly dropped"
+    },
+    {
+     "v": "~9 to 10 h",
+     "l": "for the tsunami to cross the Pacific to Japan"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A winter night on the outer coast",
+   "paras": [
+    "In January 1700 the Pacific coast from Vancouver Island to northern California was home to dozens of Indigenous nations. The **Nuu-chah-nulth** lived along the west side of Vancouver Island, the **Makah** at the tip of the Olympic Peninsula, and many other peoples down the coasts of what are now Washington, Oregon and California. Winter was the season for living in big cedar plank houses near the shore, close to the canoes and the stored food from summer and autumn.",
+    "Nobody on that coast knew the ground under them was loaded like a spring. Out to sea, around 80 km offshore, the **Juan de Fuca plate** slides under the North American plate at roughly 4 cm a year. The two plates are stuck together above a depth of about 30 km, so instead of sliding smoothly the edge of North America gets dragged down and squeezed. Geologists call this boundary the **Cascadia subduction zone**. It runs about 1,000 km, from northern Vancouver Island to Cape Mendocino in California.",
+    "In the evening of January 26, 1700, the stuck section let go."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the fault that broke in 1700",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='zone' d='M24 11 L57 50 L89 88 L124 122 L140 161 L143 210 L144 260 L148 314 L151 360 L148 406 L165 404 L170 354 L160 312 L172 268 L177 210 L173 168 L169 142 L157 100 L135 78 L105 54 L78 36 Z'/>\n<path class='mland coast' d='M364 -19 L81 -19 L86 0 L122 15 L148 31 L170 50 L189 59 L200 71 L209 78 L216 96 L220 115 L219 128 L217 142 L205 151 L204 142 L209 130 L212 119 L209 111 L197 110 L178 109 L157 100 L159 115 L165 130 L169 142 L171 148 L172 157 L173 168 L174 182 L177 195 L177 210 L176 230 L173 245 L172 268 L169 287 L165 302 L160 312 L165 329 L169 344 L170 354 L173 371 L171 386 L165 404 L176 421 L182 448 L364 448 Z'/>\n<path class='mland coast' d='M57 8 L68 27 L78 36 L92 44 L105 54 L116 65 L124 71 L135 78 L146 84 L157 92 L167 96 L186 103 L194 98 L189 86 L178 71 L162 59 L143 42 L135 31 L111 19 L84 10 Z'/>\n<path class='route' fill='none' d='M24 11 L57 50 L89 88 L124 122 L140 161 L143 210 L144 260 L148 314 L151 360 L148 406'/>\n<path class='route2' fill='none' d='M118 200 C80 214 40 236 6 252'/>\n<text class='lbl' x='8' y='272'>to Japan, about 7,200 km</text>\n<text class='lbl-w' x='40' y='330'>PACIFIC</text><text class='lbl-w' x='40' y='344'>OCEAN</text>\n<text class='lbl-w' transform='rotate(-62 46 190)' x='46' y='190' text-anchor='middle'>Juan de Fuca Plate</text>\n<text class='lbl' x='290' y='300' text-anchor='middle'>North American</text><text class='lbl' x='290' y='313' text-anchor='middle'>Plate</text>\n<text class='lbl' transform='rotate(-48 92 102)' x='92' y='102' text-anchor='middle'>Vancouver Island</text>\n<circle class='ink' cx='221' cy='130' r='3'/>\n<text class='lbl-p' x='228' y='128'>SEATTLE</text>\n<circle class='ink' cx='211' cy='210' r='3'/>\n<text class='lbl-p' x='218' y='214'>PORTLAND</text>\n<text class='lbl' x='186' y='408'>Cape Mendocino</text>\n<text class='lbl' x='210' y='170'>WASHINGTON</text><text class='lbl' x='214' y='285'>OREGON</text><text class='lbl' x='206' y='392'>CALIFORNIA</text>\n<text class='lbl' x='252' y='36'>BRITISH COLUMBIA</text>\n<g class='compass'><path d='M336 52 L342 70 L336 66 L330 70 Z'/><text class='lbl' x='336' y='46' text-anchor='middle'>N</text></g>\n<rect class='ink' x='250' y='424' width='69' height='3'/><text class='lbl' x='250' y='418'>200 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='146' cy='84' r='8'/><text x='146' y='87.7' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='184' cy='85' r='8'/><text x='184' y='88.4' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='159' cy='101' r='8'/><text x='159' y='104.1' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='171' cy='148' r='8'/><text x='171' y='151.9' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='188' cy='155' r='8'/><text x='188' y='158.5' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='174' cy='182' r='8'/><text x='174' y='185.2' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='165' cy='404' r='8'/><text x='165' y='407.5' text-anchor='middle'>7</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The dashed line is where the Juan de Fuca plate dives under North America; the shaded band is roughly the part of the plate boundary that slipped in 1700. The dotted line points toward Japan.",
+   "legend": [
+    "Pachena Bay, where a Huu-ay-aht winter village was destroyed by the tsunami",
+    "Cowichan territory, where shaking collapsed houses and set off landslides",
+    "Neah Bay, home of the Makah",
+    "Copalis River ghost forest, where tree rings dated the quake",
+    "Ocosta Elementary School near Westport, North America's first tsunami refuge",
+    "Mouth of the Columbia River, the southern end of the ghost-forest sampling",
+    "Cape Mendocino, the southern end of the subduction zone"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Around nine o'clock",
+   "paras": [
+    "At about 9 p.m. the fault ruptured along most or all of its length. Seismologists now put the size at magnitude 8.7 to 9.2, in the same class as Alaska in 1964 or Japan in 2011. In a few minutes the outer coast dropped by 1 to 2 m, so land that had been above the tides was suddenly below them.",
+    "Stories collected among the **Cowichan** people of Vancouver Island describe shaking so violent that people could not stand, and so long that it made them sick. Houses fell down. Hillsides slid.",
+    "Then the sea came. On a coast this close to the fault, the first waves can arrive within 15 to 30 minutes. At **Pachena Bay** on the west coast of Vancouver Island, the winter village of the Pachena Bay people, ancestors of today's Huu-ay-aht First Nations, was destroyed with no survivors. Canadian and American seismologists who studied the oral histories found that low settlements, under about 75 feet (23 m) above sea level, had no survivors.",
+    "Many nations tell versions of a story about **Thunderbird and Whale**. In one, Thunderbird drives its talons into Whale's back and the two fight until Whale drags Thunderbird down into the ocean. The ground shakes, the water pulls back, and a great flood follows. Researchers read these stories as memories of shaking and ocean surges, passed down for generations."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-27/friendly-cove-nootka-1792.jpg",
+   "caption": "Friendly Cove (Yuquot) in Nootka Sound, on the west coast of Vancouver Island, sketched in 1792 by a member of George Vancouver's expedition. Plank-house villages like this sat on beaches facing the open Pacific, the places most exposed to a Cascadia tsunami.",
+   "credit": "Engraved by Heath after W. Alexander, from a sketch by H. Humphrys, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Vancouver-friendly-cove.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You live in a winter village on the beach",
+   "prompt": "It is a cold, dark night. The ground has been heaving for minutes; you couldn't stay on your feet and part of the house has come down. Now it has stopped. Your family's canoes and dried food are right here on the beach. What do you do?",
+   "options": [
+    {
+     "label": "Stay and save the canoes and the winter food",
+     "result": "Without food the family could starve before spring, so this is a hard choice. On this coast, though, the tsunami could arrive within minutes."
+    },
+    {
+     "label": "Climb straight up into the forest behind the village",
+     "result": "This is the choice that kept people alive. High ground was the only real protection."
+    },
+    {
+     "label": "Wait in the house to see if it starts again",
+     "result": "Low-lying villages close to the water had no survivors in the oral histories."
+    }
+   ],
+   "reveal": "The stories that survived carry the lesson in them: when the ground shakes hard and long, go uphill at once and don't wait. Washington and Oregon emergency planners give the same advice today. Drop, cover and hold on while it shakes, then walk to high ground as soon as it stops, without waiting for an official warning, because the waves can arrive before any siren."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-27/webber-man-of-nootka-sound-1778.jpg",
+   "caption": "A man of Nootka Sound, painted by John Webber during James Cook's visit in 1778, two generations after the earthquake. His grandparents' generation could have lived through it.",
+   "credit": "John Webber, 1778, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Man_of_Nootka_Sound.jpg"
+  },
+  {
+   "type": "text",
+   "h": "A wave with no parent",
+   "paras": [
+    "The tsunami did not stop at the coast. It spread across the whole North Pacific, and about nine to ten hours later, around midnight local time, it reached Japan. Along about 1,000 km of Japan's Pacific coast the sea rose and flooded villages, fields and harbours. Nobody in Japan had felt an earthquake. Japanese tsunamis normally followed a local quake, so this one had no obvious cause.",
+    "Japan in the **Genroku era** (1688 to 1704) was a country of careful record keepers, and people wrote down what happened. At **Kuwagasaki**, a fishing town next to Miyako in the domain of Morioka, the waves crested at about 3 m and washed away 13 houses, and a fire that broke out during the flooding burned about 20 more. Magistrates in Miyako reported it, and scribes at Morioka castle copied it into the domain's official records. At **Miho**, a village headman counted the waves. At **Tanabe**, far to the southwest, the mayor recorded flooded rice paddies and wheat fields and a government storehouse under water. Off **Nakaminato**, a ship carrying about 30 tons of rice to Edo (today's Tokyo) was wrecked in the rough seas, and two sailors died, though a storm seems to have done most of the damage there.",
+    "A merchant's notebook noted the strange fact that the tsunami had come with no earthquake. Three centuries later, a Japanese book about the event called it the orphan tsunami of the Genroku era: a wave with no known parent."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-27/hiroshige-mutsu-matsushima-1853.jpg",
+   "caption": "Matsushima in Mutsu Province, from Hiroshige's series of famous places in the provinces of Japan (1853). This is the northeast Pacific coast of Honshu. The towns that recorded the 1700 tsunami, like Kuwagasaki and Otsuchi, lie on the rocky Sanriku coast to the north.",
+   "credit": "Utagawa Hiroshige, 1853, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Hiroshige_Mutsu_Matsushima.jpg"
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: how fast does a tsunami cross an ocean?",
+   "intro": "In the open ocean a tsunami's wavelength (hundreds of kilometres) is far longer than the water is deep, so it behaves as a shallow-water wave. Its speed depends only on gravity and depth: v = √(g·h).",
+   "lines": [
+    "Assume g = 9.81 m/s² and an average depth along the path of h ≈ 5,000 m (the deep North Pacific is mostly 5 to 6 km deep)",
+    "v = √(9.81 × 5,000) = √49,050 ≈ 221 m/s ≈ 797 km/h, about the speed of a jet airliner",
+    "Great-circle distance from the Washington coast (46.9° N, 124.1° W) to Miyako (39.6° N, 142.0° E): d ≈ 7,200 km = 7.2 × 10⁶ m",
+    "t = d ÷ v = 7.2 × 10⁶ ÷ 221 ≈ 32,600 s ≈ 9.0 hours",
+    "If the average depth were only 4,000 m: v = √(9.81 × 4,000) ≈ 198 m/s, so t ≈ 7.2 × 10⁶ ÷ 198 ≈ 36,400 s ≈ 10.1 hours"
+   ],
+   "note": "Assumptions: a single average depth, a straight great-circle path, and no slowing near the coasts, where the water gets shallow and the wave slows down and grows taller. The result matches the travel time seismologists used: about 9 hours (Pacific Northwest Seismic Network), or roughly ten (Discover's 1996 account). Working backward from the arrival times in Japan is how they put the earthquake at about 9 p.m. Pacific time on January 26."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-27/sanriku-tsunami-print-1896.jpg",
+   "caption": "A print published after the Meiji Sanriku tsunami of June 1896, which struck the same northeast coast of Japan that recorded the 1700 waves. Almost 22,000 people died, most of them in the tsunami. It shows what a tsunami arriving at night does to people indoors.",
+   "credit": "Unknown artist, 1896, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Print_illustrating_the_tsunami_that_followed_the_7.2_magnitude_Meiji_Sanriku_earthquake_of_1896_(13720269294).jpg"
+  },
+  {
+   "type": "text",
+   "h": "Reading the mud",
+   "paras": [
+    "For most of the 20th century the Pacific Northwest had no written record of a giant earthquake, and scientists argued about whether Cascadia could make one at all. Some thought the biggest possible quake there was about magnitude 8. The answer came from the ground itself.",
+    "In 1987 **Brian Atwater**, a geologist with the U.S. Geological Survey, published evidence from tidal marshes in westernmost Washington. Digging into the banks of estuaries, he found old meadow soils buried under tidal mud at least six times in the past 7,000 years. Each time, the land seemed to have dropped suddenly by 0.5 to 2 m. On top of several of the buried soils lay sheets of sand that only a tsunami could have carried in. University of Washington geologists Jody Bourgeois and Mary Ann Reinhart later traced one sand sheet as much as half a mile inland.",
+    "There was a second clue standing in plain sight. Along rivers like the Copalis, gray stumps of **western red cedar** rise out of the marsh: ghost forests, killed when the land dropped and salt water flooded their roots. Radiocarbon dating put the death of the trees, and the most recent quake, somewhere between about 1695 and 1710. That was close, but not exact."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-27/coast-survey-chart-1855.jpg",
+   "caption": "A U.S. Coast Survey chart of the Washington and Oregon coast from 1855, with profile drawings of the shoreline. The tidal bays and river mouths along this outer coast are where geologists later found buried soils and ghost forests.",
+   "credit": "U.S. Coast Survey, 1855, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:1855_U.S._Coast_Survey_Chart_or_Map_of_Washington_and_Oregon_-_Geographicus_-_WashingonOregon3-uscs-1855.jpg"
+  },
+  {
+   "type": "text",
+   "h": "Three clocks that agree",
+   "paras": [
+    "In January 1996, **Kenji Satake** of the Geological Survey of Japan and colleagues published a paper in *Nature*. They had gone through Japanese tsunami records and found several from 1700 with no local cause. Working back from arrival times, they estimated the earthquake struck at about 9 p.m. local time on January 26, 1700. Their models showed that a magnitude 8 quake would have raised the sea in Japan by no more than about a foot. The records described waves several times bigger, which needed a magnitude 9 rupturing the whole length of the zone.",
+    "The next year, tree-ring scientist **David Yamaguchi**, with Atwater and others, dated the ghost cedars. Six trees along about 60 miles of the Washington coast, between the Copalis and Columbia rivers, had grown their last ring in the 1699 season and were dead by the spring of 1700.",
+    "The third clock was the stories. In 2005 a team led by University of Washington research scientist **Ruth Ludwin**, including Robert Dennis of the Huu-ay-aht First Nations and Janine Bowechop of the Makah Museum, studied nine Indigenous accounts recorded between 1860 and 1964 that likely describe the 1700 earthquake. They pointed to a winter night, a few generations back. Two told of a grandparent who had met a survivor. Japanese paperwork, dead trees and oral history all pointed to the same night.",
+    "That same year Atwater, Satake and four Japanese and American colleagues published *The Orphan Tsunami of 1700*, a USGS book that translates and explains each Japanese account. It is free to read online."
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "The next Cascadia megaquake is overdue.",
+   "verdict": "Misleading",
+   "text": "Geologists count at least 19 great Cascadia earthquakes in the last 10,000 years, an average of about one every 500 years. The gaps vary a lot, though. Natural Resources Canada gives a range of roughly 250 to 850 years. At 326 years since 1700, Cascadia is within that range. The USGS puts the chance of a magnitude 9 in the next 50 years at about 10 to 15 percent. Faults don't run on schedules, so the better way to say it is that the next one could come in any year, and the region needs to be ready."
+  },
+  {
+   "type": "bars",
+   "h": "Chance of a damaging earthquake in the next 50 years",
+   "unit": "%",
+   "items": [
+    {
+     "label": "Deep quake under Puget Sound, M6.5+",
+     "value": 85
+    },
+    {
+     "label": "Southern Cascadia, M8+",
+     "value": 30
+    },
+    {
+     "label": "Puget Sound shallow crustal quake, M6.5+",
+     "value": 17
+    },
+    {
+     "label": "Full Cascadia rupture, M9 (time-dependent model)",
+     "value": 15
+    },
+    {
+     "label": "Full Cascadia rupture, M9 (long-term average)",
+     "value": 10
+    },
+    {
+     "label": "Seattle Fault",
+     "value": 5
+    }
+   ],
+   "note": "From the USGS fact sheet Earthquake Probabilities and Hazards in the U.S. Pacific Northwest (2025). The two M9 bars use different models: one assumes quakes come at a steady average rate, the other takes into account the time since 1700."
+  },
+  {
+   "type": "text",
+   "h": "Living on the fault",
+   "paras": [
+    "Seattle, Portland and Vancouver grew up before anyone knew 1700 had happened. For the next full rupture, planners expect tsunami waves as high as 9 to 12 m on parts of the outer coast, arriving within 15 to 30 minutes.",
+    "Some answers come from engineering. In April 2013 voters in the Ocosta School District near Westport, Washington, approved a $13.8 million bond, 69.78 percent in favour, to replace an elementary school that sat in the tsunami zone. The new building's roof doubles as a refuge, raised above the expected waves on pilings driven 50 feet into the ground, with four 8-foot-wide staircases, one at each corner, and supplies for a few days. Ground was broken in January 2016 for what the state called the first tsunami vertical evacuation structure in North America. The principal said the whole school could get onto the roof in about four and a half minutes, and the refuge added roughly 10 to 20 percent to the building's cost.",
+    "Other answers are electrical. **ShakeAlert**, the West Coast's earthquake early warning system run by the USGS with university partners, went live in Washington on May 4, 2021. It uses a network of seismometers, about 230 in Washington and 155 in Oregon. When four or more of them pick up the fast, weak first waves of a quake, computers estimate its size and location and push alerts to phones before the slower, damaging waves arrive. That can mean a few seconds of warning, or tens of seconds. For a Cascadia rupture that starts far away, it could be more than a minute: enough time to stop a train, open fire station doors, or get under a desk."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a voter in Ocosta, 2013",
+   "prompt": "Your kids' elementary school sits on low ground near the ocean. One option on the table is a cheaper earth berm about 11 feet high near the school. The other is a $13.8 million bond to build a new school whose roof is a tsunami refuge, paid off over 20 years through your property taxes. What do you vote for?",
+   "options": [
+    {
+     "label": "The bond for the new school with a refuge",
+     "result": "This is what 69.78 percent of voters chose."
+    },
+    {
+     "label": "The cheaper berm",
+     "result": "A berm had been suggested during planning. The district chose the school design instead."
+    },
+    {
+     "label": "Neither: the risk is too far off",
+     "result": "A reasonable-sounding position, and a common one, given a 10 to 15 percent chance in 50 years. The vote went the other way."
+    }
+   ],
+   "reveal": "The bond passed in April 2013, and construction began in January 2016. People who worked on the planning effort, called Project Safe Haven, at the University of Washington and the state emergency management division, hoped it would become a model for other coastal towns. The building serves the students every day and the surrounding community when the ground shakes."
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Before 1700",
+     "title": "At least 19 great quakes",
+     "text": "Over about 10,000 years the Cascadia subduction zone produces at least 19 earthquakes of magnitude 8 or more."
+    },
+    {
+     "when": "Jan 26, 1700, about 9 p.m.",
+     "title": "The fault ruptures",
+     "text": "About 1,000 km of the plate boundary slips. The coast drops 1 to 2 m and a tsunami hits within minutes."
+    },
+    {
+     "when": "That night",
+     "title": "Villages lost",
+     "text": "The winter village at Pachena Bay is destroyed. Cowichan houses collapse on Vancouver Island."
+    },
+    {
+     "when": "Around midnight, Jan 27 to 28 (Japan time)",
+     "title": "The orphan tsunami",
+     "text": "Waves flood about 1,000 km of Japan's Pacific coast with no felt earthquake. Officials and headmen write it down."
+    },
+    {
+     "when": "1778",
+     "title": "Cook at Nootka Sound",
+     "text": "John Webber paints Nuu-chah-nulth people during James Cook's month-long stay at Nootka Sound."
+    },
+    {
+     "when": "1860 to 1964",
+     "title": "Stories recorded",
+     "text": "Nine Indigenous accounts that likely describe the 1700 quake are written down by ethnographers and community members."
+    },
+    {
+     "when": "1987",
+     "title": "Buried marshes",
+     "text": "Brian Atwater reports at least six sudden drops of the Washington coast in 7,000 years."
+    },
+    {
+     "when": "January 1996",
+     "title": "The Japanese clue",
+     "text": "Satake and colleagues use Japanese records to put the quake at about 9 p.m. on January 26, 1700, and at about magnitude 9."
+    },
+    {
+     "when": "1997",
+     "title": "Tree rings",
+     "text": "Yamaguchi's team shows ghost-forest cedars died between the 1699 growing season and spring 1700."
+    },
+    {
+     "when": "2005",
+     "title": "Stories and a book",
+     "text": "Ludwin's team publishes its study of Native accounts. The USGS publishes The Orphan Tsunami of 1700."
+    },
+    {
+     "when": "January 2016",
+     "title": "A refuge for a school",
+     "text": "Ground is broken at Ocosta for North America's first tsunami vertical evacuation structure."
+    },
+    {
+     "when": "May 4, 2021",
+     "title": "ShakeAlert in Washington",
+     "text": "Earthquake early warnings start reaching phones across the state, completing the West Coast system."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Why it matters",
+   "paras": [
+    "The 1700 earthquake changed how the Pacific Northwest builds. Once it was clear that Cascadia makes magnitude 9 quakes, building codes, bridge retrofits, school plans and tsunami evacuation maps in Washington, Oregon and British Columbia all had to be rethought.",
+    "It also changed how scientists treat oral history. For a long time Indigenous accounts of floods and shaking were filed away as myth. The 1700 case showed that they can carry real, datable information for hundreds of years, and that the people who kept them knew things the newcomers didn't. If you live in Seattle, the lesson is practical: when the ground shakes hard for a long time, the coast's oldest advice still holds. Get to high ground."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Video",
+     "title": "Scientists Solve the Mystery of a 300-Year-Old Megaquake",
+     "source": "PBS, Overview (2024)",
+     "url": "https://www.pbs.org/video/scientists-solve-the-mystery-of-a-300-year-old-megaquake-g7mnga",
+     "note": "About 13 minutes on tree rings, buried soils and the Japanese records."
+    },
+    {
+     "kind": "Video",
+     "title": "Stronger Than the Waves",
+     "source": "NOAA Ocean Today",
+     "url": "https://oceantoday.noaa.gov/fullmoon-strongerthanwaves/",
+     "note": "A short film about the tsunami refuge at Ocosta Elementary."
+    },
+    {
+     "kind": "Photos",
+     "title": "Ghost forest at Copalis, Washington",
+     "source": "U.S. Geological Survey",
+     "url": "https://www.usgs.gov/media/images/copalis-washington-drowned-forest",
+     "note": "Brian Atwater's photo of the cedars killed in the winter of 1699 to 1700."
+    },
+    {
+     "kind": "Objects",
+     "title": "The Orphan Tsunami of 1700 (full book)",
+     "source": "U.S. Geological Survey Professional Paper 1707",
+     "url": "https://pubs.usgs.gov/publication/pp1707",
+     "note": "Free to read, with translations and images of the Japanese documents."
+    },
+    {
+     "kind": "Interactive",
+     "title": "Tales from the Ghost Forests",
+     "source": "KQED Science",
+     "url": "https://www.kqed.org/quest/25809/tales-from-the-ghost-forests"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Japanese writers find the January 1700 tsunami so strange?",
+   "options": [
+    "It came in summer",
+    "Nobody in Japan felt an earthquake before it",
+    "It flowed backward up rivers",
+    "It only hit one village"
+   ],
+   "a": 1,
+   "why": "Tsunamis in Japan usually followed a local earthquake. This one arrived with no shaking, so it had no known cause: an orphan."
+  },
+  {
+   "q": "Which two plates meet at the Cascadia subduction zone?",
+   "options": [
+    "Pacific and Philippine Sea",
+    "Juan de Fuca and North American",
+    "Nazca and South American",
+    "Cocos and Caribbean"
+   ],
+   "a": 1,
+   "why": "The Juan de Fuca plate slides under the North American plate at about 4 cm a year."
+  },
+  {
+   "q": "What killed the cedars in the ghost forests?",
+   "options": [
+    "A forest fire",
+    "Beetles",
+    "The land dropped and salt water flooded their roots",
+    "A drought"
+   ],
+   "a": 2,
+   "why": "The coast dropped by 1 to 2 m in the earthquake, putting the forest into the tidal zone."
+  },
+  {
+   "q": "Using v = √(g·h) with h = 5,000 m, roughly how fast does a tsunami cross the deep Pacific?",
+   "options": [
+    "About 20 km/h",
+    "About 80 km/h",
+    "About 800 km/h",
+    "About 8,000 km/h"
+   ],
+   "a": 2,
+   "why": "√(9.81 × 5,000) ≈ 221 m/s, which is about 797 km/h, close to a jet airliner."
+  },
+  {
+   "q": "What did tree rings show about when the cedars died?",
+   "options": [
+    "Their last ring formed in 1699, and they were dead by spring 1700",
+    "They died around 1650",
+    "They died in 1812",
+    "They died slowly over 50 years"
+   ],
+   "a": 0,
+   "why": "Yamaguchi's 1997 study found six trees had grown their last ring in the 1699 season."
+  },
+  {
+   "q": "How does ShakeAlert give warning before strong shaking?",
+   "options": [
+    "It predicts earthquakes days ahead",
+    "It detects the fast first waves and alerts phones before the slower damaging waves arrive",
+    "It measures animal behaviour",
+    "It watches for tsunami waves offshore"
+   ],
+   "a": 1,
+   "why": "When four or more seismometers detect a quake, computers estimate it and send alerts in seconds, ahead of the stronger shaking."
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Orphan Tsunami of 1700: Japanese Clues to a Parent Earthquake in North America (Professional Paper 1707)",
+   "publisher": "U.S. Geological Survey and University of Washington Press (Atwater, Musumi-Rokkaku, Satake, Tsuji, Ueda, Yamaguchi)",
+   "url": "https://pubs.usgs.gov/publication/pp1707"
+  },
+  {
+   "title": "The Orphan Tsunami of 1700, Part 2 (Japanese accounts)",
+   "publisher": "U.S. Geological Survey",
+   "url": "https://pubs.usgs.gov/pp/pp1707/pp1707_part2.pdf"
+  },
+  {
+   "title": "Time and size of a giant earthquake in Cascadia inferred from Japanese tsunami records of January 1700",
+   "publisher": "Nature 379, 246 to 249 (1996), Satake, Shimazaki, Tsuji and others",
+   "url": "https://www.nature.com/articles/379246a0"
+  },
+  {
+   "title": "Evidence for great Holocene earthquakes along the outer coast of Washington State",
+   "publisher": "Science (1987), Brian F. Atwater, via U.S. Geological Survey",
+   "url": "https://www.usgs.gov/publications/evidence-great-holocene-earthquakes-along-outer-coast-washington-state"
+  },
+  {
+   "title": "1700 Cascadia Subduction Zone Earthquake",
+   "publisher": "Pacific Northwest Seismic Network",
+   "url": "https://pnsn.org/education/pnw-earthquakes/notable/1700-cascadia"
+  },
+  {
+   "title": "Cascadia Subduction Zone Megathrust",
+   "publisher": "Pacific Northwest Seismic Network",
+   "url": "https://pnsn.org/education/pnw-earthquakes/sources/cascadia"
+  },
+  {
+   "title": "The M9 Cascadia Megathrust Earthquake of January 26, 1700",
+   "publisher": "Earthquakes Canada, Natural Resources Canada",
+   "url": "https://earthquakescanada.nrcan.gc.ca/historic-historique/events/17000126-en.php"
+  },
+  {
+   "title": "The Mystery of the Missing Village",
+   "publisher": "Natural Resources Canada",
+   "url": "https://www.nrcan.gc.ca/simply-science/20504"
+  },
+  {
+   "title": "Tree-ring study enables researchers to link massive American earthquake to Japanese tsunami in January 1700",
+   "publisher": "University of Washington News (1997)",
+   "url": "https://www.washington.edu/news/1997/10/29/tree-ring-study-enables-researchers-to-link-massive-american-earthquake-to-japanese-tsunami-in-january-1700/"
+  },
+  {
+   "title": "Scientists learn more about January 1700 quake, deadly tsunami",
+   "publisher": "University of Washington News (2003)",
+   "url": "https://www.washington.edu/news/2003/11/06/scientists-learn-more-about-january-1700-quake-deadly-tsunami/"
+  },
+  {
+   "title": "Native lore tells the tale: There's been a whole lotta shakin' goin' on",
+   "publisher": "University of Washington News (2005)",
+   "url": "https://www.washington.edu/news/2005/07/11/native-lore-tells-the-tale-theres-been-a-whole-lotta-shakin-goin-on/"
+  },
+  {
+   "title": "Dating the 1700 Cascadia Earthquake: Great Coastal Earthquakes in Native Stories (Ludwin et al., 2005)",
+   "publisher": "Pacific Northwest Seismic Network",
+   "url": "https://pnsn.org/outreach/native-american-stories/dating-the-1700-cascadia-earthquake"
+  },
+  {
+   "title": "Earthquake Probabilities and Hazards in the U.S. Pacific Northwest (Fact Sheet 2025-3050)",
+   "publisher": "U.S. Geological Survey",
+   "url": "https://pubs.usgs.gov/publication/fs20253050/full"
+  },
+  {
+   "title": "Cascadia Subduction Zone",
+   "publisher": "NOAA JetStream",
+   "url": "https://www.noaa.gov/jetstream/tsunamis/tsunami-locations/jetstream-max-cascadia-subduction-zone"
+  },
+  {
+   "title": "Nation's first tsunami vertical evacuation center breaks ground",
+   "publisher": "Washington Military Department, Emergency Management Division",
+   "url": "https://www.mil.wa.gov/news/nations-first-tsunami-vertical-evacuation-center-breaks-ground"
+  },
+  {
+   "title": "Stronger Than the Waves",
+   "publisher": "NOAA Ocean Today",
+   "url": "https://oceantoday.noaa.gov/fullmoon-strongerthanwaves/"
+  },
+  {
+   "title": "Earthquake early warnings launch in Washington, completing West Coast-wide ShakeAlert system",
+   "publisher": "University of Washington News (2021)",
+   "url": "https://www.washington.edu/news/2021/05/03/earthquake-early-warnings-launch-in-washington-completing-west-coast-wide-shakealert-system"
+  },
+  {
+   "title": "ShakeAlert warning times for earthquakes in the Pacific Northwest",
+   "publisher": "Pacific Northwest Seismic Network",
+   "url": "https://pnsn.org/blog/shakealert-warning-times-for-earthquakes-in-the-pacific-northwest"
+  },
+  {
+   "title": "From the Archive: The Tsunami of 1700",
+   "publisher": "Discover Magazine (Tim Appenzeller, 1996)",
+   "url": "https://www.discovermagazine.com/from-the-archive-the-tsunami-of-1700-15726"
+  },
+  {
+   "title": "Thunderbird and the Orphan Tsunami: Cascadia 1700",
+   "publisher": "Scientific American blogs",
+   "url": "https://www.scientificamerican.com/blog/rosetta-stones/thunderbird-and-the-orphan-tsunami-cascadia-1700/"
+  },
+  {
+   "title": "Copalis, Washington drowned forest",
+   "publisher": "U.S. Geological Survey",
+   "url": "https://www.usgs.gov/media/images/copalis-washington-drowned-forest"
+  },
+  {
+   "title": "Images: Friendly Cove; Man of Nootka Sound; Hiroshige, Mutsu Matsushima; 1896 Sanriku tsunami print; 1855 U.S. Coast Survey chart",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Vancouver-friendly-cove.jpg"
+  }
+ ]
+}
