@@ -2,6 +2,25 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-28",
+   "date": "2026-12-28",
+   "title": "Thirty-Three Francs in the Dark",
+   "dek": "On December 28, 1895, a few dozen Parisians paid a franc each to sit in a café basement and watch ten films of about 50 seconds. A box from a Lyon photography factory had turned moving pictures into something a whole room could see.",
+   "year": 1895,
+   "yearLabel": "1895",
+   "region": "Europe",
+   "place": "Grand Café, boulevard des Capucines, Paris, and the Lumière factory in Lyon, France",
+   "themes": [
+    "Science & engineering",
+    "Influential people",
+    "Turning points",
+    "Disasters"
+   ],
+   "minutes": 11,
+   "accent": "#7a2a2e",
+   "file": "lessons/2026-12-28.json"
+  },
+  {
    "id": "2026-12-27",
    "date": "2026-12-27",
    "title": "The Wave With No Parent",

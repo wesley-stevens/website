@@ -1,0 +1,508 @@
+{
+ "id": "2026-12-28",
+ "date": "2026-12-28",
+ "title": "Thirty-Three Francs in the Dark",
+ "dek": "On December 28, 1895, a few dozen Parisians paid a franc each to sit in a café basement and watch ten films of about 50 seconds. A box from a Lyon photography factory had turned moving pictures into something a whole room could see.",
+ "yearLabel": "1895",
+ "year": 1895,
+ "region": "Europe",
+ "place": "Grand Café, boulevard des Capucines, Paris, and the Lumière factory in Lyon, France",
+ "themes": [
+  "Science & engineering",
+  "Influential people",
+  "Turning points",
+  "Disasters"
+ ],
+ "minutes": 11,
+ "accent": "#7a2a2e",
+ "accent2": "#2f4a5c",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='lumiere-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='240' fill='url(#lumiere-sky)'/>\n<rect class='house2' x='0' y='0' width='400' height='240' opacity='.55'/>\n<path class='acc' d='M0 0 H70 C60 60 66 130 58 190 H0 Z'/>\n<path class='acc2' d='M0 0 H40 C34 70 40 140 30 190 H0 Z' opacity='.7'/>\n<path class='acc' d='M400 0 H330 C340 60 334 130 342 190 H400 Z'/>\n<path class='acc2' d='M400 0 H360 C366 70 360 140 370 190 H400 Z' opacity='.7'/>\n<rect class='ink' x='96' y='22' width='208' height='124' rx='2'/>\n<rect class='paper' x='102' y='28' width='196' height='112'/>\n<path class='glow' d='M380 214 L102 28 L298 28 L298 140 L102 140 Z' opacity='.14'/>\n<path class='far' d='M102 112 L298 92 L298 140 L102 140 Z' opacity='.55'/>\n<path class='fg' d='M102 118 L298 100 L298 104 L102 122 Z' opacity='.5'/>\n<g class='ink' opacity='.85'><rect x='200' y='70' width='40' height='30'/><rect x='194' y='62' width='52' height='9'/><rect x='232' y='50' width='8' height='14'/><circle cx='208' cy='104' r='6'/><circle cx='232' cy='104' r='6'/><rect x='240' y='78' width='50' height='22'/></g>\n<g class='smoke' opacity='.9'><circle cx='236' cy='42' r='8'/><circle cx='226' cy='34' r='10'/><circle cx='212' cy='30' r='9'/></g>\n<g class='ink' opacity='.8'><rect x='130' y='96' width='3' height='16'/><circle cx='131.5' cy='93' r='2.6'/><rect x='146' y='94' width='3' height='16'/><circle cx='147.5' cy='91' r='2.6'/><rect x='160' y='95' width='3' height='15'/><circle cx='161.5' cy='92' r='2.4'/></g>\n<rect class='wood' x='0' y='190' width='400' height='50'/>\n<g class='ink'>\n<circle cx='40' cy='184' r='13'/><path d='M22 240 C22 206 58 206 58 240 Z'/>\n<circle cx='92' cy='180' r='12'/><path d='M74 240 C74 202 110 202 110 240 Z'/>\n<circle cx='144' cy='186' r='13'/><path d='M126 240 C126 208 162 208 162 240 Z'/>\n<rect class='ink' x='130' y='164' width='28' height='12' rx='2'/><rect x='136' y='150' width='16' height='16'/>\n<circle cx='198' cy='182' r='12'/><path d='M180 240 C180 204 216 204 216 240 Z'/>\n<circle cx='250' cy='185' r='13'/><path d='M232 240 C232 207 268 207 268 240 Z'/>\n<path d='M236 178 C240 164 262 164 266 178 Z'/>\n<circle cx='302' cy='181' r='12'/><path d='M284 240 C284 203 320 203 320 240 Z'/>\n</g>\n<rect class='wood' x='350' y='206' width='44' height='26' rx='3'/>\n<rect class='ink' x='358' y='196' width='26' height='18' rx='2'/>\n<circle class='glow' cx='358' cy='204' r='5'/>\n<rect class='ink' x='384' y='200' width='3' height='12'/>\n</svg>",
+ "heroAlt": "Illustration: an audience in silhouette, seen from behind, watching a steam train arrive on a screen between red curtains, with a beam of light from a small projector at the back of the room.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "33",
+     "l": "paying spectators at the first show, by the Institut Lumière's count"
+    },
+    {
+     "v": "1 franc",
+     "l": "price of a ticket"
+    },
+    {
+     "v": "16",
+     "l": "pictures per second"
+    },
+    {
+     "v": "2,500",
+     "l": "francs a day taken at the door by mid-January 1896"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A basement off the boulevard",
+   "paras": [
+    "On the evening of Saturday, December 28, 1895, a few dozen people walked down the stairs of the **Grand Café** at 14 boulevard des Capucines in Paris. The room below was called the Salon Indien, a former billiards room with chairs set out in rows. A white screen hung at one end. At the other end stood a small wooden box on a stand, with a crank on its side and a lamp behind it.",
+    "Each person paid one franc. The Institut Lumière in Lyon counts 33 spectators that night; other accounts say about 30 or 35. The lights went down and the box began to whir. For about fifteen minutes the audience watched ten short films, each lasting around 50 seconds, with a pause in between while the operator changed the reel. There was no sound and no colour. There was a factory gate in Lyon with workers streaming out, Auguste Lumière feeding his baby daughter, a gardener soaked by his own hose when a boy steps on it.",
+    "The takings that first night did not even cover the rent for the room and the hired staff. Within days, though, queues ran along the boulevard. By mid-January 1896 the shows were bringing in about 2,500 francs a day. Most film historians treat this evening as the moment projected movies became a business, something strangers would pay to sit in the dark and watch together."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-28/brispot-poster-1896.jpg",
+   "caption": "A poster for the Cinématographe Lumière, drawn by Henri Brispot in 1896. It shows a crowd of every class, a policeman keeping order, a priest, a child and women in the latest hats, all pushing to get in the door.",
+   "credit": "Henri Brispot, lithograph by F. Appel, Paris, 1896, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_(1896)_poster,_by_Henri_Brispot.jpg"
+  },
+  {
+   "type": "text",
+   "h": "A photography family from Lyon",
+   "paras": [
+    "The machine came from **Auguste Lumière** (born 1862) and his younger brother **Louis Lumière** (born 1864). Their father, **Antoine Lumière**, was a portrait painter turned photographer who had built a factory for photographic plates in Monplaisir, on the east side of Lyon. By 1894 it employed about 300 people, and by the 1890s it was making around 15 million plates a year, one of the largest photographic businesses in Europe.",
+    "In 1894 Antoine saw Thomas Edison's **Kinetoscope** on show in Paris. It was a cabinet with a peephole. One person at a time bent over it and watched a short loop of film lit from inside. Edison's camera, the Kinetograph, depended on electric power and, by one account, weighed more than 500 kg. Antoine went home and pushed his sons to build something better: a machine that could throw moving pictures onto a wall for a whole room.",
+    "Louis worked out the key part. According to the American Physical Society's account, the idea came to him during a sleepless night, and it came from the sewing machine. A sewing machine moves cloth forward in short jerks, holding it still while the needle goes in. Louis designed a pair of claws that dropped into holes punched in the side of the film, pulled it down one frame, then pulled back out while the frame sat still and was exposed. The brothers filed their French patent on **February 13, 1895**. The engineer **Jules Carpentier** refined the design and manufactured it."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: from the factory to the boulevard",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M0 0 H200 L196 22 C170 34 140 44 120 70 C104 88 80 92 60 100 C40 104 30 120 46 132 C30 140 16 146 4 150 L0 150 Z'/>\n<path class='mwater coast' d='M0 150 L4 150 C30 166 70 176 90 210 C96 240 92 290 88 330 C84 362 76 388 68 404 L0 410 Z'/>\n<path class='mwater coast' d='M150 440 C170 420 200 418 216 410 C232 398 250 390 268 388 C296 386 318 382 344 360 L360 352 V440 Z'/>\n<path class='coast' fill='none' opacity='.6' d='M200 0 L196 22 L250 40 L290 70 L346 110 L332 170 L300 236 L328 300 L344 360 M68 404 L120 420 L150 440'/>\n<path class='route' d='M246 262 C236 210 212 160 192 112'/>\n<path class='route2' d='M262 384 C262 340 256 300 248 268'/>\n<text class='lbl-w' x='40' y='60'>English Channel</text>\n<text class='lbl-w' transform='rotate(-84 40 290)' x='40' y='290' text-anchor='middle'>Atlantic Ocean</text>\n<text class='lbl-w' x='300' y='420' text-anchor='middle'>Mediterranean Sea</text>\n<text class='lbl-p' x='186' y='96' text-anchor='middle'>PARIS</text>\n<text class='lbl-p' x='212' y='272' text-anchor='middle'>LYON</text>\n<text class='lbl' x='228' y='404' text-anchor='middle'>La Ciotat</text>\n<text class='lbl' x='170' y='230' text-anchor='middle'>FRANCE</text>\n<text class='lbl' x='310' y='196' text-anchor='middle'>Switzerland</text>\n<g class='compass'><path d='M336 22 L342 40 L336 36 L330 40 Z'/><text class='lbl' x='336' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='240' y='150' width='40' height='3'/><text class='lbl' x='240' y='144'>100 km (approx.)</text>\n<g class='pin pin-acc'><circle cx='196' cy='112' r='8'/><text x='196' y='115.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='176' cy='122' r='8'/><text x='176' y='125.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='248' cy='262' r='8'/><text x='248' y='265.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='262' cy='384' r='8'/><text x='262' y='387.5' text-anchor='middle'>4</text></g>\n</svg>",
+   "caption": "Simplified map of France, roughly to scale. The dashed line follows the machine and the first films from the Lyon factory to Paris. The dotted line links Lyon to La Ciotat, on the Mediterranean, where the famous train film was shot.",
+   "legend": [
+    "Grand Café, 14 boulevard des Capucines: the first paid show, December 28, 1895",
+    "Rue Jean-Goujon: the Bazar de la Charité, where a projector lamp started a deadly fire on May 4, 1897",
+    "The Lumière factory at Monplaisir, Lyon, filmed on March 22, 1895. One shed, the Hangar du Premier Film, still stands",
+    "La Ciotat station, near Marseille, setting of L'Arrivée d'un train"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "One box, three jobs",
+   "paras": [
+    "The Cinématographe was small. The Smithsonian's surviving example measures about 33 by 19 by 12.5 cm, and contemporary descriptions put its weight at around 5 kg. It ran on a hand crank, so it needed no electricity, which most rooms in 1895 did not have. And the same box did three jobs. It was the camera. Run in contact with a fresh strip, it printed positive copies. With a lamp behind it, it became the projector.",
+    "That made it a tool for travelling. An operator could carry it onto a street, a dock or a railway platform, film whatever was happening, and then use the same machine to show the results to a local audience. The Lumières' first subject was their own factory. On March 22, 1895 they showed *La Sortie de l'usine Lumière à Lyon*, workers leaving the factory gate at the end of a shift, to a meeting of the Société d'encouragement pour l'industrie nationale in Paris. Three versions of that film survive, shot at different times; you can tell them apart by the horse carriage (one horse, two horses, or none) and by the clothes, which change with the season.",
+    "The men and women walking toward the camera were the family's own employees, heading home after work. Most of their names are lost. They are the cast of the first film the Lumières showed outside the family."
+   ]
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: what a 50-second reel asks of a hand crank",
+   "intro": "ACMI's catalogue gives the factory film as about 17 m of 35 mm film, about 800 frames, shown at 16 frames per second. From those three numbers you can work out what the claw mechanism had to do.",
+   "lines": [
+    "Running time: t = frames ÷ frame rate = 800 ÷ 16 fps = 50 s",
+    "Length of film per frame: d = 17 m ÷ 800 = 0.02125 m ≈ 21 mm",
+    "Average film speed through the gate: v = 17 m ÷ 50 s = 0.34 m/s",
+    "Time per frame: T = 1 ÷ 16 = 0.0625 s = 62.5 ms",
+    "Assume the claw pulls the film down during 1/3 of each cycle (the shutter is closed then) and the frame sits still for the other 2/3: pull-down time = 62.5 ÷ 3 ≈ 21 ms",
+    "Average speed during the pull-down: v_pull = 21 mm ÷ 21 ms ≈ 1.0 m/s, about three times the average speed",
+    "If the film speeds up for half the pull-down and slows for the other half (a triangle speed profile), the peak speed is 2 × 1.0 = 2.0 m/s and the acceleration is a = 2.0 m/s ÷ 0.0105 s ≈ 190 m/s², around 19 g",
+    "Crank: the operator turned it at a steady rate so that each turn moved a fixed number of frames. Any wobble in the hand shows up directly as a change in frame rate."
+   ],
+   "note": "Assumptions: the 1/3 pull-down fraction and the triangle profile are illustrative, not measured from a Lumière machine. Sources also differ on the speed: ACMI says 16 fps, the BFI says about 15 fps, and ACMI's own running time varies between 45 and 60 seconds. The point holds anyway: a small, gentle claw had to jerk delicate celluloid many times a second without tearing the perforations, and 16 fps used far less film than Edison's 46 or more."
+  },
+  {
+   "type": "decision",
+   "h": "You're Antoine Lumière",
+   "prompt": "It's late 1895. Your sons have shown their machine to scientists and photographers, and it has been praised. They aren't keen on a public show. You think ordinary Parisians would pay to see it. What do you do?",
+   "options": [
+    {
+     "label": "Keep it for scientific societies and photography congresses",
+     "result": "That was closer to what Auguste and Louis wanted. It protects the brand but earns little."
+    },
+    {
+     "label": "Rent a room on a busy boulevard and charge a franc a head",
+     "result": "This is what Antoine did, against his sons' wishes, with the help of Clément Maurice."
+    }
+   ],
+   "reveal": "The Science and Media Museum says Antoine decided to launch the Cinématographe in Paris on December 28, 1895, against his sons' wishes. The first night lost money. Soon the room was running twenty shows a day, from 10 in the morning until 1:30 at night, and the family began training operators to take the machine abroad."
+  },
+  {
+   "type": "text",
+   "h": "Who really came first?",
+   "paras": [
+    "The Lumières were not alone, and the December 28 show was probably not the very first time anyone paid to see moving pictures. In 1888 **Louis Le Prince** filmed a few seconds of people walking in a garden in Leeds. Edison's Kinetoscope parlours opened in 1894. In New York, the Latham family's Eidoloscope projected a boxing film for paying customers in May 1895. In Berlin, the brothers **Max and Emil Skladanowsky** showed short films with their Bioskop at the Wintergarten music hall in November 1895, weeks before the Paris show. In 1893 Léon Bouly had even patented a machine he called the Cinématographe; he couldn't pay the fees, the patent lapsed, and the Lumières used the name.",
+    "So why does December 28 get the credit? The Lumière machine worked better and was easier to carry than its rivals, the films were sharp, and the family had the money and the factory to make machines and film stock in quantity. Most of all, the show didn't stop. It ran day after day in the middle of Paris and then spread around the world, while several rival systems faded after a few weeks."
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "When the Lumières showed a train pulling into a station, the audience panicked and ran for the exits.",
+   "verdict": "No evidence it happened",
+   "text": "The film historian Martin Loiperdinger looked for it and found nothing: no police reports and no newspaper accounts of a stampede, in Paris or anywhere else. *L'Arrivée d'un train en gare de La Ciotat* was not even in the December 28 programme; it joined the shows in 1896. The image on the screen was about two metres wide, grey, flickering and silent. Journalists who saw the programme described amazement and said nothing about a stampede. Loiperdinger argues the panic story became a 'founding myth' of cinema, told to make a point about how real film looked, and sometimes to poke fun at supposedly naive audiences."
+  },
+  {
+   "type": "text",
+   "h": "Operators to every continent",
+   "paras": [
+    "The Lumières didn't sell their machine at first. They trained their own operators and sent them out with it. **Gabriel Veyre** went to Central America. **Félix Mesguich** filmed in North Africa. **Charles Moisson** filmed the coronation of Tsar Nicholas II in Moscow in May 1896. Others went to Japan, the Holy Land and beyond. Each operator showed the Paris films and shot new local scenes, and the catalogue grew to more than 1,400 films between 1895 and 1905.",
+    "On July 7, 1896, the operator **Marius Sestier** gave the first projected film show in India at Watson's Hotel in Bombay (now Mumbai). Tickets cost one rupee. The programme of six films included the factory workers and the arriving train. Within a week the shows moved to the larger Novelty Theatre.",
+    "For audiences from Moscow to Bombay, these were the first moving pictures they had ever seen, and the first films of places most of them would never visit. Louis Lumière is often quoted as calling cinema 'an invention without a future'. National Geographic only says he 'was said to' have remarked it, and the family business plainly kept investing in film for a decade."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-28/watsons-hotel-bombay.jpg",
+   "caption": "Watson's Hotel on the Esplanade in Bombay, photographed in the 19th century. Marius Sestier gave India's first projected film show here on July 7, 1896. The building survives as Esplanade Mansion.",
+   "credit": "Unknown photographer, 19th century, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Watson%27s_Hotel,_Bombay_in_the_19th_century.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're the projectionist",
+   "prompt": "It's 4:15 p.m. on May 4, 1897, at a charity bazaar on rue Jean-Goujon in Paris. Your projector stands in a canvas tent in the courtyard. The lamp runs on ether vapour, and it has gone out. It's dark in your corner. You need to refill the lamp so the next show can start. What do you do?",
+   "options": [
+    {
+     "label": "Strike a match so you can see what you're doing",
+     "result": "This is what happened. The match lit the ether vapour."
+    },
+    {
+     "label": "Carry the lamp outside into daylight to refill it",
+     "result": "Slower, and the audience would grumble, but there would be no flame near the ether."
+    },
+    {
+     "label": "Cancel the show until an electric lamp can be found",
+     "result": "Many venues had no electricity at all in 1897, which is why ether and oxygen lamps were used."
+    }
+   ],
+   "reveal": "Ether gives off a heavy, highly flammable vapour that pools in a closed space. When the match was struck, the vapour caught, and the flames spread to the tarred canvas and the wooden stalls of the bazaar. Accounts differ on whether the projectionist or his assistant held the match."
+  },
+  {
+   "type": "text",
+   "h": "The fire at the Bazar de la Charité",
+   "paras": [
+    "The **Bazar de la Charité** was a yearly charity sale run by aristocratic Catholic charities. In 1897 it was held in a long wooden hall on rue Jean-Goujon, with between 1,200 and 1,500 people inside. A film show was one of the attractions, in a tent in the courtyard next door.",
+    "The fire took minutes. The building had two revolving doors onto the street and one small service door, and people were crushed trying to get out. Most of the dead were women: noblewomen who ran the stalls, their daughters, servants, nuns and a few men, including a 14-year-old page. The Duchess of Alençon, sister of Empress Elisabeth of Austria, was among the dead. About 250 people survived with serious burns. The exact toll was never fixed. The Catholic news site Aleteia gives between 120 and 132 dead, the newspaper Le Matin counted 131, and the George Eastman Museum puts it at 180.",
+    "Cinema was almost two years old. Overnight, the new entertainment was linked in the public mind with fire. Film at the time was printed on cellulose nitrate, a plastic chemically close to gunpowder. The Eastman Museum blames the open flame for this fire. Even so, the disaster led to tight rules on handling and storing film, and projectors had to be shut inside fireproof booths. Aleteia writes that all of France's safety rules for buildings open to the public grew out of this disaster. A chapel, Notre-Dame-de-Consolation, now stands on the site."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-28/petit-journal-bazar-1897.jpg",
+   "caption": "The front page of Le Petit Journal's illustrated supplement, May 16, 1897: \"Fire at the Bazar de la Charité: the disaster.\" Illustrated papers like this sold the horror to readers across France.",
+   "credit": "Le Petit Journal, Supplement illustré, 1897, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_-_Bazar_de_la_Charit%C3%A9.jpg"
+  },
+  {
+   "type": "bars",
+   "h": "How many died at the Bazar de la Charité?",
+   "unit": "deaths",
+   "items": [
+    {
+     "label": "Aleteia, low estimate",
+     "value": 120
+    },
+    {
+     "label": "Le Matin, 1897 count",
+     "value": 131
+    },
+    {
+     "label": "Aleteia, high estimate",
+     "value": 132
+    },
+    {
+     "label": "George Eastman Museum",
+     "value": 180
+    }
+   ],
+   "note": "The exact number was never established. Several victims were never identified, and some of the badly burned died later. Most accounts put the toll between 120 and 135."
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "1888",
+     "title": "A garden in Leeds",
+     "text": "Louis Le Prince films a few seconds of people walking in a garden in Leeds, seven years before the Lumière factory film."
+    },
+    {
+     "when": "1894",
+     "title": "The peephole",
+     "text": "Edison's Kinetoscope is shown in Paris. Antoine Lumière sees it and urges his sons to build a projector."
+    },
+    {
+     "when": "Feb 13, 1895",
+     "title": "The patent",
+     "text": "Auguste and Louis file French patent 245.032 for a combined camera and projector."
+    },
+    {
+     "when": "Mar 22, 1895",
+     "title": "The factory gate",
+     "text": "The brothers show their film of workers leaving the Lyon factory to an industry society in Paris."
+    },
+    {
+     "when": "May 1895",
+     "title": "Boxing in New York",
+     "text": "The Lathams' Eidoloscope projects a boxing film for paying customers on Broadway."
+    },
+    {
+     "when": "Nov 1895",
+     "title": "Berlin",
+     "text": "Max and Emil Skladanowsky show short films with their Bioskop at the Wintergarten."
+    },
+    {
+     "when": "Dec 28, 1895",
+     "title": "The Grand Café",
+     "text": "About 33 people pay a franc each to see ten short films in the Salon Indien."
+    },
+    {
+     "when": "Jan 1896",
+     "title": "Queues",
+     "text": "Lines run down the boulevard des Capucines. The room takes about 2,500 francs a day."
+    },
+    {
+     "when": "May 1896",
+     "title": "A coronation on film",
+     "text": "Charles Moisson films the crowning of Nicholas II in Moscow."
+    },
+    {
+     "when": "Jul 7, 1896",
+     "title": "Bombay",
+     "text": "Marius Sestier shows six Lumière films at Watson's Hotel, the first projected film show in India."
+    },
+    {
+     "when": "May 4, 1897",
+     "title": "Fire",
+     "text": "A projector's ether lamp starts the Bazar de la Charité fire in Paris. Between 120 and 180 people die."
+    },
+    {
+     "when": "1895 to 1905",
+     "title": "1,400 films",
+     "text": "Lumière operators build a catalogue of more than 1,400 short films from around the world."
+    },
+    {
+     "when": "1907",
+     "title": "Colour",
+     "text": "The Lumières launch the Autochrome, the first practical colour photography process, made with dyed potato starch grains."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "What the box left behind",
+   "paras": [
+    "The brothers moved on. In 1907 they launched the **Autochrome**, a glass plate coated with tiny grains of potato starch dyed red, green and blue, which became the main way to take colour photographs for about 30 years. As other companies built studios and made longer films with stories, the Lumières turned back to photography.",
+    "Their basic design lasted. The claw that pulls film down one frame at a time and holds it still was copied into almost every film camera and projector of the next century. So was the format: 35 mm film with a picture about 4 by 3, a shape films kept for decades.",
+    "The Lumière films still look modern in one way. Most are single shots of ordinary life: people at work, at lunch, on a platform, at a gate. They were shot for audiences who had never seen their own world move on a wall. One building of the old factory in Lyon survives as the Hangar du Premier Film, a cinema run by the Institut Lumière on what is now called rue du Premier-Film."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Photos",
+     "title": "The Lumière Cinématographe",
+     "source": "La Cinémathèque française on Google Arts & Culture",
+     "url": "https://artsandculture.google.com/story/zgWBKU2_7WzRLA",
+     "note": "Photos of the camera, its mechanism and early film strips."
+    },
+    {
+     "kind": "Objects",
+     "title": "Lumière Cinématographe camera, printer and projector, 1895",
+     "source": "Smithsonian National Museum of American History",
+     "url": "https://www.si.edu/object/nmah_759313"
+    },
+    {
+     "kind": "Objects",
+     "title": "Musée Lumière, in the family villa in Lyon",
+     "source": "Institut Lumière",
+     "url": "https://www.institut-lumiere.org/musee/pr%C3%A9sentation/presentation-english.html",
+     "note": "Machines, Autochromes and the films, in the house next to the old factory."
+    },
+    {
+     "kind": "Photos",
+     "title": "Hangar du Premier Film",
+     "source": "Ville de Lyon",
+     "url": "https://www.lyon.fr/lieu/contemporaine-19eme-20eme/hangar-du-premier-film-et-cinema-de-linstitut-lumiere",
+     "note": "The surviving factory shed, now a cinema. In French."
+    },
+    {
+     "kind": "Film",
+     "title": "Workers Leaving the Lumière Factory",
+     "source": "ACMI, Melbourne",
+     "url": "https://www.acmi.net.au/works/5476--workers-leaving-the-lumiere-factory",
+     "note": "Catalogue notes on the three versions of the film."
+    },
+    {
+     "kind": "Video",
+     "title": "Did a silent film about a train really cause audiences to stampede?",
+     "source": "Atlas Obscura",
+     "url": "https://www.atlasobscura.com/articles/did-a-silent-film-about-a-train-really-cause-audiences-to-stampede"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where was the December 28, 1895 show held?",
+   "options": [
+    "The Paris Opera",
+    "A basement room of the Grand Café on the boulevard des Capucines",
+    "The Lumière factory in Lyon",
+    "A music hall in Berlin"
+   ],
+   "a": 1,
+   "why": "It was in the Salon Indien, a former billiards room in the basement of the Grand Café at 14 boulevard des Capucines. The Berlin music hall was where the Skladanowsky brothers showed films in November 1895."
+  },
+  {
+   "q": "What everyday machine inspired Louis Lumière's film mechanism?",
+   "options": [
+    "A typewriter",
+    "A steam engine",
+    "A sewing machine",
+    "A telegraph key"
+   ],
+   "a": 2,
+   "why": "A sewing machine moves cloth in short steps and holds it still while the needle works. Louis's claws pulled the film down one frame and held it still for exposure."
+  },
+  {
+   "q": "Which of these could the Cinématographe NOT do?",
+   "options": [
+    "Record film",
+    "Print copies of film",
+    "Project film",
+    "Record sound"
+   ],
+   "a": 3,
+   "why": "The one box was a camera, a printer and a projector. Films had no recorded sound until decades later."
+  },
+  {
+   "q": "What does the evidence say about the train film causing a panic?",
+   "options": [
+    "Police reports describe injuries",
+    "There is no contemporary evidence of a panic",
+    "The film was banned after the panic",
+    "It happened only in Bombay"
+   ],
+   "a": 1,
+   "why": "Martin Loiperdinger found no police or newspaper reports of a panic anywhere. The train film wasn't even in the December 28 programme."
+  },
+  {
+   "q": "What started the Bazar de la Charité fire in 1897?",
+   "options": [
+    "An electrical short circuit",
+    "A match struck near the projector's ether lamp",
+    "Nitrate film bursting into flame by itself",
+    "A gas leak in the kitchen"
+   ],
+   "a": 1,
+   "why": "The ether lamp had gone out, and a match struck in the dark booth lit the vapour. The Eastman Museum blames the open flame rather than the film."
+  },
+  {
+   "q": "Where did Marius Sestier give India's first film show in July 1896?",
+   "options": [
+    "Calcutta",
+    "Madras",
+    "Watson's Hotel, Bombay",
+    "Delhi"
+   ],
+   "a": 2,
+   "why": "He showed six Lumière films at Watson's Hotel in Bombay on July 7, 1896, for one rupee a ticket, then moved to the Novelty Theatre."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Lights! Camera! Action! How the Lumière brothers invented the movies",
+   "publisher": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/creation-of-the-motion-picture-lumiere-brothers"
+  },
+  {
+   "title": "The Lumière brothers, pioneers of cinema and colour photography",
+   "publisher": "National Science and Media Museum",
+   "url": "https://blog.scienceandmediamuseum.org.uk/the-lumiere-brothers-pioneers-of-cinema-and-colour-photography"
+  },
+  {
+   "title": "This Month in Physics History: the Lumière brothers",
+   "publisher": "American Physical Society",
+   "url": "https://www.aps.org/apsnews/2018/03/this-month-in-physics-history"
+  },
+  {
+   "title": "Scientist of the Day: the Lumière brothers",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/the-lumiere-brothers/"
+  },
+  {
+   "title": "Lumière, Auguste and Louis",
+   "publisher": "Encyclopedia.com",
+   "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lumiere-auguste-and-louis"
+  },
+  {
+   "title": "First commercial projection of motion pictures",
+   "publisher": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/first-commercial-projection-motion-pictures"
+  },
+  {
+   "title": "Patent for the Lumière brothers' cinematograph",
+   "publisher": "German Patent and Trade Mark Office (DPMA)",
+   "url": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/lumieres-cinematograph"
+  },
+  {
+   "title": "In the beginning: cinema's murky origin story",
+   "publisher": "BFI, Sight and Sound",
+   "url": "https://www.bfi.org.uk/sight-and-sound/features/origins-cinema-early-inventors-pioneers"
+  },
+  {
+   "title": "The Lumière Cinématographe",
+   "publisher": "La Cinémathèque française, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/story/zgWBKU2_7WzRLA"
+  },
+  {
+   "title": "Musée Lumière presentation",
+   "publisher": "Institut Lumière",
+   "url": "https://www.institut-lumiere.org/musee/pr%C3%A9sentation/presentation-english.html"
+  },
+  {
+   "title": "Lumière Cinématographe camera, printer and projector, 1895",
+   "publisher": "Smithsonian Institution",
+   "url": "https://www.si.edu/object/nmah_759313"
+  },
+  {
+   "title": "Workers Leaving the Lumière Factory",
+   "publisher": "ACMI",
+   "url": "https://www.acmi.net.au/works/5476--workers-leaving-the-lumiere-factory"
+  },
+  {
+   "title": "Hangar du premier film et Cinéma de l'Institut Lumière",
+   "publisher": "Ville de Lyon",
+   "url": "https://www.lyon.fr/lieu/contemporaine-19eme-20eme/hangar-du-premier-film-et-cinema-de-linstitut-lumiere"
+  },
+  {
+   "title": "Lumière's Arrival of the Train: Cinema's Founding Myth (The Moving Image, 2004)",
+   "publisher": "Martin Loiperdinger, Project MUSE",
+   "url": "https://muse.jhu.edu/article/171125/summary"
+  },
+  {
+   "title": "Did a silent film about a train really cause audiences to stampede?",
+   "publisher": "Atlas Obscura",
+   "url": "https://www.atlasobscura.com/articles/did-a-silent-film-about-a-train-really-cause-audiences-to-stampede"
+  },
+  {
+   "title": "Nitrate film: the beginning",
+   "publisher": "George Eastman Museum",
+   "url": "https://www.eastman.org/blog/nitrate-film-beginning"
+  },
+  {
+   "title": "Notre-Dame-de-Consolation, les flammes et les larmes du Bazar de la Charité",
+   "publisher": "Aleteia",
+   "url": "https://fr.aleteia.org/2023/05/03/notre-dame-de-consolation-les-flammes-et-les-larmes-du-bazar-de-la-charite/"
+  },
+  {
+   "title": "The Bonfire of Destiny, a Parisian disaster on Netflix",
+   "publisher": "France-Amérique",
+   "url": "https://france-amerique.com/the-bonfire-of-destiny-a-parisian-disaster-on-netflix/"
+  },
+  {
+   "title": "The surviving witness (Watson's Hotel, Mumbai)",
+   "publisher": "Outlook Traveller",
+   "url": "https://www.outlooktraveller.com/stay/the-surviving-witness"
+  },
+  {
+   "title": "Wikimedia Commons (poster, newspaper page and Lumière films)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Fr%C3%A8res_Lumi%C3%A8re"
+  }
+ ]
+}
