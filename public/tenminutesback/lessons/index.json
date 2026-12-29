@@ -2,6 +2,24 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-29",
+   "date": "2026-12-29",
+   "title": "The Admiral and the Giraffe",
+   "dek": "Between 1405 and 1433, a eunuch captured as a boy led seven of the largest fleets the world had seen across the Indian Ocean. Then China stopped sending them.",
+   "year": 1405,
+   "yearLabel": "1405 to 1433",
+   "region": "East Asia",
+   "place": "Nanjing, China, and ports from Java to the Swahili coast",
+   "themes": [
+    "Influential people",
+    "Science & engineering",
+    "Turning points"
+   ],
+   "minutes": 11,
+   "accent": "#9b2d20",
+   "file": "lessons/2026-12-29.json"
+  },
+  {
    "id": "2026-12-28",
    "date": "2026-12-28",
    "title": "Thirty-Three Francs in the Dark",

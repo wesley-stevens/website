@@ -1,0 +1,540 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "title": "The Admiral and the Giraffe",
+ "dek": "Between 1405 and 1433, a eunuch captured as a boy led seven of the largest fleets the world had seen across the Indian Ocean. Then China stopped sending them.",
+ "yearLabel": "1405 to 1433",
+ "year": 1405,
+ "region": "East Asia",
+ "place": "Nanjing, China, and ports from Java to the Swahili coast",
+ "themes": [
+  "Influential people",
+  "Science & engineering",
+  "Turning points"
+ ],
+ "minutes": 11,
+ "accent": "#9b2d20",
+ "accent2": "#1f5c6b",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='zh-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='160' fill='url(#zh-sky)'/>\n<circle class='glow' cx='320' cy='112' r='30' opacity='.85'/>\n<g class='smoke2' opacity='.7'><ellipse cx='90' cy='46' rx='46' ry='9'/><ellipse cx='130' cy='38' rx='30' ry='7'/><ellipse cx='290' cy='60' rx='40' ry='7'/></g>\n<path class='far' d='M0 140 C40 132 70 136 110 130 C150 124 180 134 210 140 C230 146 250 152 270 156 H0 Z'/>\n<rect class='water' y='156' width='400' height='84'/>\n<g class='far' transform='translate(40 150) scale(0.38)'><path d='M-40 0 H40 L30 12 H-30 Z'/><path d='M-22 -2 V-60 L-2 -56 L-4 -4 Z'/><path d='M6 -2 V-74 L28 -70 L26 -4 Z'/></g>\n<g class='far' transform='translate(150 152) scale(0.32)'><path d='M-40 0 H40 L30 12 H-30 Z'/><path d='M-22 -2 V-60 L-2 -56 L-4 -4 Z'/><path d='M6 -2 V-74 L28 -70 L26 -4 Z'/></g>\n<g class='far' transform='translate(250 151) scale(0.3)'><path d='M-40 0 H40 L30 12 H-30 Z'/><path d='M-22 -2 V-60 L-2 -56 L-4 -4 Z'/><path d='M6 -2 V-74 L28 -70 L26 -4 Z'/></g>\n<g class='far' transform='translate(370 153) scale(0.34)'><path d='M-40 0 H40 L30 12 H-30 Z'/><path d='M-22 -2 V-60 L-2 -56 L-4 -4 Z'/><path d='M6 -2 V-74 L28 -70 L26 -4 Z'/></g>\n<g class='water-hi'><rect x='20' y='182' width='70' height='2' rx='1'/><rect x='280' y='176' width='60' height='2' rx='1'/><rect x='300' y='206' width='80' height='2' rx='1'/><rect x='40' y='214' width='50' height='2' rx='1'/><rect x='150' y='224' width='90' height='2' rx='1'/></g>\n<path class='wood' d='M92 168 L104 196 C150 204 250 204 300 194 L322 160 L300 166 H112 Z'/>\n<path class='ink' d='M104 196 C150 204 250 204 300 194 L296 200 C250 210 150 210 108 204 Z'/>\n<path class='acc2' d='M112 166 H300 L306 172 H108 Z'/>\n<rect class='house' x='262' y='146' width='40' height='20'/><path class='roof' d='M256 148 H308 L302 140 H262 Z'/><rect class='house2' x='112' y='152' width='26' height='14'/><path class='roof' d='M108 154 H142 L138 148 H112 Z'/>\n<g class='glow'><rect x='268' y='152' width='6' height='6'/><rect x='280' y='152' width='6' height='6'/><rect x='292' y='152' width='6' height='6'/></g>\n<g class='ink'><circle cx='130' cy='182' r='3'/><circle cx='160' cy='184' r='3'/><circle cx='190' cy='185' r='3'/><circle cx='220' cy='185' r='3'/><circle cx='250' cy='184' r='3'/></g>\n<path class='ink' d='M316 164 L330 140 L333 142 L320 166 Z'/>\n<rect class='ink' x='122.8' y='54' width='2.4' height='112'/>\n<path class='acc' d='M122 60 L148.36 64 L152.36 144 L122 144 Z'/>\n<path class='ink' opacity='.45' d='M122 74.0 L149.1 74.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M122 88.0 L149.8 88.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M122 102.0 L150.5 102.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M122 116.0 L151.2 116.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M122 130.0 L151.9 130.6' stroke-width='1' fill='none'/>\n<rect class='ink' x='162.8' y='36' width='2.4' height='130'/>\n<path class='acc' d='M162 42 L193.57999999999998 46 L197.57999999999998 144 L162 144 Z'/>\n<path class='ink' opacity='.45' d='M162 59.0 L194.3 59.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M162 76.0 L195.0 76.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M162 93.0 L195.7 93.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M162 110.0 L196.4 110.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M162 127.0 L197.1 127.6' stroke-width='1' fill='none'/>\n<rect class='ink' x='204.8' y='24' width='2.4' height='142'/>\n<path class='acc' d='M204 30 L240.22 34 L244.22 148 L204 148 Z'/>\n<path class='ink' opacity='.45' d='M204 49.7 L240.9 50.3' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M204 69.3 L241.6 69.9' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M204 89.0 L242.3 89.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M204 108.7 L243.0 109.3' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M204 128.3 L243.7 128.9' stroke-width='1' fill='none'/>\n<rect class='ink' x='246.8' y='40' width='2.4' height='126'/>\n<path class='acc' d='M246 46 L277.0 50 L281.0 146 L246 146 Z'/>\n<path class='ink' opacity='.45' d='M246 62.7 L277.7 63.3' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M246 79.3 L278.4 79.9' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M246 96.0 L279.1 96.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M246 112.7 L279.8 113.3' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M246 129.3 L280.5 129.9' stroke-width='1' fill='none'/>\n<rect class='ink' x='284.8' y='64' width='2.4' height='102'/>\n<path class='acc' d='M284 70 L308.62 74 L312.62 148 L284 148 Z'/>\n<path class='ink' opacity='.45' d='M284 83.0 L309.3 83.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M284 96.0 L310.0 96.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M284 109.0 L310.7 109.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M284 122.0 L311.4 122.6' stroke-width='1' fill='none'/>\n<path class='ink' opacity='.45' d='M284 135.0 L312.1 135.6' stroke-width='1' fill='none'/>\n<path class='acc2' d='M204 24 L222 28 L204 32 Z'/>\n<path class='fg' d='M0 214 C60 204 110 222 160 230 C220 238 300 226 400 230 V240 H0 Z' opacity='.55'/>\n</svg>",
+ "heroAlt": "Illustration: a large Chinese junk with five red battened sails on a teal sea at dawn, with smaller ships of the fleet on the horizon.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "7",
+     "l": "voyages between 1405 and 1433"
+    },
+    {
+     "v": "27,800",
+     "l": "men on the first voyage, by the Ming count"
+    },
+    {
+     "v": "62",
+     "l": "large treasure ships in the first fleet"
+    },
+    {
+     "v": "30+",
+     "l": "countries visited, by Zheng He's own 1431 count"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A captive boy from Yunnan",
+   "paras": [
+    "Zheng He was born around 1371 in Kunyang, in the southwestern Chinese province of Yunnan. His name then was **Ma He**. His family were Muslims, and his father had made the pilgrimage to Mecca. Yunnan was one of the last parts of China still held for the Mongols, whose Yuan dynasty had lost the rest of the country a few years earlier.",
+    "When armies of the new Ming dynasty conquered Yunnan in the early 1380s, Ma He's father was killed. The boy was about ten or eleven. Like many boys captured in the campaign, he was castrated and taken into service as a eunuch, one of the servants who ran the households of the imperial family.",
+    "He was given to **Zhu Di**, a son of the Ming founder, who governed the northern frontier from Beijing as the Prince of Yan. Ma He grew up in the prince's household and in his army, and became one of his most trusted men. When Zhu Di rebelled against his nephew, the young Jianwen Emperor, Ma He fought for him, including at a battle near Beijing called Zhenglunba. In 1402 Zhu Di captured the capital, Nanjing, and took the throne as the **Yongle Emperor**. He gave his eunuch a new surname, Zheng, after that battle."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A fleet the size of a city",
+   "paras": [
+    "Yongle had seized power from a relative, and much of his reign looks like an effort to prove that heaven approved of him. He moved the capital to Beijing, sent armies against the Mongols and into Vietnam, and paid for huge building projects. In 1405 he added something no earlier ruler had tried at this scale: a permanent fleet that would sail across the Indian Ocean, show off the power of the Ming, and invite foreign rulers to send envoys and tribute. Some historians think he also wanted news of his nephew, who may have escaped when Nanjing fell.",
+    "He put Zheng He in command. The first fleet left Nanjing in July 1405 and sailed down the Yangtze to Liujiagang, near modern Shanghai. Ming records count 62 large treasure ships and about 27,800 men. Other accounts say 255 or 317 ships once the smaller vessels are included, and the historian Edward Dreyer argued that the 317 figure counts some ships twice. Even the lowest count makes it the largest fleet the world had seen.",
+    "The treasure ships, called *baochuan*, sailed with horse transports, supply ships, water tankers, troop ships and warships. On board were soldiers and sailors, around 600 officials, and interpreters such as **Ma Huan**, who joined the fourth voyage at 23 and later wrote a book about the places he saw. The holds carried silk and porcelain to give away and trade. On the way home they carried spices, exotic animals and foreign ambassadors."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-29/tianfei-scripture-fleet-1420.jpg",
+   "caption": "Ships of the treasure fleet in the frontispiece of a Buddhist scripture about the sea goddess Tianfei, printed around 1420. The goddess and her attendants ride the clouds above a line of many-masted ships. It is one of the few pictures of the fleet made in Zheng He's lifetime.",
+   "wide": true,
+   "credit": "Unknown Ming printmaker, via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:First_picture_of_%22Book_of_the_Celestial_Supreme_Lord_Narrating_the_Experiences_of_the_Heavenly_Queen%E2%80%99s_Salvation_from_Sufferings%22.jpg"
+  },
+  {
+   "type": "figure",
+   "h": "Map: where the fleets went, 1405 to 1433",
+   "svg": "<svg viewBox='0 0 360 248' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='248'/>\n<path class='mwater coast' d='M0.0 248.0 L4.0 240.0 L18.0 228.0 L17.6 212.0 L13.2 196.0 L14.8 184.0 L16.4 180.8 L22.4 174.4 L30.0 166.0 L37.2 160.0 L47.2 150.0 L54.0 138.0 L60.0 126.4 L60.8 120.8 L52.0 123.2 L36.0 126.4 L29.2 121.6 L29.6 117.2 L24.0 108.0 L13.6 105.6 L4.8 89.6 L0.0 80.0 L0.0 58.0 L6.0 68.0 L10.0 74.0 L12.8 82.0 L20.0 92.0 L26.4 104.0 L29.2 116.8 L36.0 116.8 L48.0 112.0 L64.0 104.0 L76.0 98.0 L87.2 92.0 L95.2 78.0 L90.0 73.2 L81.6 68.8 L81.2 62.8 L72.0 71.2 L62.0 70.0 L62.4 64.8 L60.8 63.6 L56.8 62.8 L50.0 56.0 L48.0 48.0 L57.2 50.8 L60.0 56.0 L72.0 61.6 L80.0 59.6 L85.2 65.2 L102.4 67.2 L122.4 66.4 L126.0 72.8 L131.2 78.0 L132.0 78.8 L138.0 84.8 L146.4 82.0 L147.2 92.0 L150.0 104.0 L155.2 116.4 L159.2 123.0 L161.2 130.0 L166.0 135.6 L168.8 132.4 L173.2 126.8 L175.6 120.0 L177.2 115.6 L176.8 106.0 L185.2 101.6 L195.6 90.8 L203.6 84.0 L209.2 80.8 L216.0 80.4 L223.2 78.8 L225.2 84.8 L232.8 96.0 L233.2 104.0 L238.0 104.8 L246.4 102.0 L247.2 112.0 L250.4 128.0 L249.2 136.0 L257.2 146.4 L261.2 156.4 L265.2 159.2 L270.0 162.8 L272.8 162.4 L269.6 151.2 L264.8 143.2 L257.6 138.8 L252.8 126.0 L256.0 114.0 L260.0 117.2 L266.4 120.0 L270.0 125.6 L275.2 133.6 L282.0 129.6 L284.4 126.4 L291.6 122.8 L292.8 118.0 L292.8 112.8 L291.2 106.8 L286.0 101.6 L281.6 94.0 L278.8 92.0 L282.4 85.6 L288.0 82.0 L294.8 82.0 L297.6 86.4 L300.0 82.4 L310.0 79.2 L316.0 77.2 L324.0 73.6 L330.4 69.6 L334.0 64.0 L336.8 58.8 L343.6 48.4 L340.8 44.8 L343.6 42.4 L339.6 37.6 L337.2 30.8 L332.8 28.0 L337.2 23.6 L346.0 18.4 L344.0 8.0 L352.0 8.0 L356.0 17.2 L361.2 24.0 L361.2 30.0 L360.0 30.8 L360.0 248.0 Z'/>\n<path class='mland coast' d='M176.8 128.8 L180.8 134.0 L183.6 140.0 L182.4 143.2 L178.4 144.4 L176.0 142.0 L175.2 136.0 L175.6 131.2 Z'/>\n<path class='mland coast' d='M237.2 145.6 L246.0 147.2 L250.8 152.8 L258.0 160.0 L270.8 172.0 L279.6 191.2 L274.4 191.6 L265.2 184.0 L257.6 172.0 L250.8 161.2 L242.0 153.2 L236.8 147.2 Z'/>\n<path class='mland coast' d='M276.8 195.2 L283.2 192.0 L290.0 194.4 L297.6 195.6 L306.8 195.6 L313.6 199.2 L314.4 202.8 L304.0 201.2 L290.0 199.2 L281.6 197.6 L277.2 195.6 Z'/>\n<path class='mland coast' d='M292.0 162.0 L294.4 160.0 L300.0 160.4 L308.0 155.2 L312.8 149.6 L318.0 146.0 L323.2 140.0 L326.8 144.0 L332.8 147.2 L328.8 150.8 L326.4 156.0 L331.6 164.0 L326.0 168.0 L322.0 178.0 L320.0 183.6 L314.0 182.4 L308.0 180.8 L297.6 180.0 L296.0 174.0 L292.4 169.2 Z'/>\n<path class='mland coast' d='M333.6 190.0 L334.0 182.0 L331.2 178.4 L335.2 168.0 L336.8 165.6 L342.0 163.6 L354.0 162.4 L356.4 161.6 L348.8 166.4 L342.0 166.0 L342.0 172.0 L349.2 171.6 L341.2 175.6 L346.0 186.0 L340.0 186.4 L337.6 190.4 Z'/>\n<path class='mland coast' d='M336.0 94.0 L344.8 94.0 L346.0 100.0 L344.0 104.0 L342.4 108.0 L344.0 112.0 L348.0 112.8 L352.0 118.0 L346.0 116.8 L340.0 112.8 L338.4 110.0 L337.2 104.0 Z'/>\n<path class='mland coast' d='M344.0 140.0 L344.8 135.6 L350.0 133.6 L358.0 128.8 L360.0 134.4 L360.0 140.0 L357.2 145.2 L352.0 142.4 L346.4 139.2 Z'/>\n<path class='mland coast' d='M324.8 134.4 L334.4 124.0 L333.2 122.8 L324.0 132.8 Z'/>\n<path class='mland coast' d='M340.0 67.2 L343.6 68.0 L340.8 80.0 L339.2 80.0 L336.4 76.0 L337.6 70.0 Z'/>\n<path class='mland coast' d='M290.8 91.2 L296.0 87.6 L300.0 89.6 L294.8 95.2 L290.4 94.0 Z'/>\n<path class='mland coast' d='M53.2 216.0 L57.6 230.0 L53.6 239.2 L51.2 248.0 L32.0 248.0 L33.2 236.0 L41.2 231.2 L47.2 226.0 Z'/>\n<path class='mland coast' d='M69.2 117.6 L74.0 117.6 L73.2 118.8 L69.6 118.8 Z'/>\n<path class='mwater' fill='none' stroke-width='1.6' d='M341.2 41.6 L337.2 39.6 L333.6 39.2 L331.2 39.8'/>\n<path class='route' fill='none' d='M331.2 39.8 L337.2 39.6 L341.2 41.6 L344.0 46.0 L338.4 62.0 L334.0 64.2 L326.0 77.6 L304.0 94.0 L296.0 112.0 L293.6 112.8 L290.0 130.0 L280.0 152.0 L278.0 172.0 L284.0 189.6 L306.8 193.6 L288.0 188.0 L278.4 178.4 L275.0 179.9 L282.0 172.0 L274.0 163.6 L265.0 159.2 L254.0 150.0 L244.4 146.4 L232.0 144.0 L196.0 146.4 L176.8 145.6 L166.0 139.2 L160.0 130.0 L159.1 123.0'/>\n<path class='route2' fill='none' d='M159.1 123.0 L136.0 100.0 L104.0 74.0 L85.2 64.0 L81.8 59.6'/>\n<path class='route2' fill='none' d='M159.1 123.0 L120.0 118.0 L76.0 114.4 L44.0 117.6 L36.0 116.8 L30.4 117.6 L18.0 100.0 L12.8 82.0'/>\n<path class='route2' fill='none' d='M176.8 145.6 L150.0 152.0 L96.0 158.0 L56.0 160.0 L37.4 159.8 L26.0 170.0 L16.4 180.8'/>\n<text class='lbl-w' x='144.0' y='200.0' text-anchor='middle'>Indian Ocean</text>\n<text class='lbl-w' x='208.0' y='112.0' text-anchor='middle'>Bay of</text>\n<text class='lbl-w' x='208.0' y='121.6' text-anchor='middle'>Bengal</text>\n<text class='lbl-w' x='316.0' y='85.6' text-anchor='middle'>South</text>\n<text class='lbl-w' x='316.0' y='95.2' text-anchor='middle'>China Sea</text>\n<text class='lbl-w' x='108.0' y='108.0' text-anchor='middle'>Arabian Sea</text>\n<text class='lbl-p' x='280.0' y='48.0' text-anchor='middle'>CHINA</text>\n<text class='lbl-p' x='168.0' y='80.0' text-anchor='middle'>INDIA</text>\n<text class='lbl-p' x='52.0' y='78.0' text-anchor='middle'>ARABIA</text>\n<text class='lbl-p' x='26.0' y='140.0' text-anchor='middle'>AFRICA</text>\n<text class='lbl' x='326.0' y='32.0' text-anchor='middle'>Nanjing</text>\n<text class='lbl' x='152.8' y='129.6' text-anchor='end'>Calicut</text>\n<text class='lbl' x='84.0' y='48.0' text-anchor='middle'>Hormuz</text>\n<text class='lbl' x='4.0' y='194.0' text-anchor='start'>Malindi</text>\n<circle class='ink' cx='331.2' cy='39.8' r='2.6'/>\n<circle class='ink' cx='159.1' cy='123.0' r='2.6'/>\n<circle class='ink' cx='81.8' cy='59.6' r='2.6'/>\n<circle class='ink' cx='16.4' cy='180.8' r='2.6'/>\n<g class='pin'><circle cx='341.2' cy='41.6' r='6.5'/><text x='341.2' y='44.6' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='334.0' cy='64.2' r='6.5'/><text x='334.0' y='67.2' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='292.8' cy='112.8' r='6.5'/><text x='292.8' y='115.8' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='275.0' cy='179.9' r='6.5'/><text x='275.0' y='182.9' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='306.8' cy='196.8' r='6.5'/><text x='306.8' y='199.8' text-anchor='middle'>5</text></g>\n<g class='pin'><circle cx='265.0' cy='159.2' r='6.5'/><text x='265.0' y='162.2' text-anchor='middle'>6</text></g>\n<g class='pin'><circle cx='244.4' cy='147.2' r='6.5'/><text x='244.4' y='150.2' text-anchor='middle'>7</text></g>\n<g class='pin pin-acc'><circle cx='176.8' cy='143.9' r='6.5'/><text x='176.8' y='146.9' text-anchor='middle'>8</text></g>\n<g class='pin'><circle cx='223.2' cy='78.8' r='6.5'/><text x='223.2' y='81.8' text-anchor='middle'>9</text></g>\n<g class='pin'><circle cx='36.0' cy='116.8' r='6.5'/><text x='36.0' y='119.8' text-anchor='middle'>10</text></g>\n<g class='pin'><circle cx='12.8' cy='82.0' r='6.5'/><text x='12.8' y='85.0' text-anchor='middle'>11</text></g>\n<g class='pin'><circle cx='37.4' cy='159.8' r='6.5'/><text x='37.4' y='162.8' text-anchor='middle'>12</text></g>\n<g class='compass'><path d='M340 196 L345 211 L340 208 L335 211 Z'/><text class='lbl' x='340' y='192' text-anchor='middle'>N</text></g>\n<rect class='ink' x='12' y='234' width='36.0' height='3'/><text class='lbl' x='12' y='229'>1,000 km (approx.)</text>\n</svg>",
+   "caption": "Simplified map, roughly to scale near the equator. The dashed line is the main route used on every voyage; dotted lines are the longer branches sailed by the fourth to seventh fleets, often by detached squadrons.",
+   "legend": [
+    "Liujiagang, near modern Shanghai, where fleets gathered after leaving Nanjing",
+    "Changle, on the Fujian coast, where fleets waited for the winter monsoon",
+    "Champa (central Vietnam), usually the first foreign stop",
+    "Palembang, Sumatra, where the pirate Chen Zuyi was defeated in 1407",
+    "Java, then ruled by the Majapahit kingdom",
+    "Malacca, a young port that became the fleet's main base in the straits",
+    "Samudera (Pasai), northern Sumatra, the jumping-off point for the open-ocean crossing",
+    "Galle, Sri Lanka, where the three-language inscription was found in 1911",
+    "Bengal, whose king sent the first giraffe to China in 1414",
+    "Aden, at the mouth of the Red Sea",
+    "Jeddah, the port for Mecca",
+    "Mogadishu, on the Somali coast"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Seven voyages on the monsoon",
+   "paras": [
+    "The fleets moved with the monsoon. Northeast winds in winter pushed them south and west, and southwest winds in summer brought them home, so each voyage took about two years. The first three went through Southeast Asia to Sri Lanka and on to **Calicut**, the great pepper port on India's southwest coast. On the way home from the first, in 1407, Zheng He fought the pirate **Chen Zuyi**, whose ships had been raiding traffic near Palembang. Chen was captured and taken to Nanjing.",
+    "The fourth voyage, which left in 1413, went past India to **Hormuz** at the mouth of the Persian Gulf. Later fleets split into squadrons. Some reached Aden and Jeddah in the Red Sea, and one party went on to Mecca. Others crossed the open ocean to the Swahili coast of East Africa, to Mogadishu, Malindi and Mombasa. Navigators used the compass, star sightings and written sailing directions. A later copy of their route chart survives in a 1621 military encyclopedia, the *Wubei zhi*.",
+    "Ming writers described the voyages as friendly embassies, and most stops were peaceful. The fleet still carried thousands of soldiers, and it used them."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-29/mao-kun-map-ceylon-africa.jpg",
+   "caption": "A page of the Mao Kun map, the fleet's route chart as printed in the Wubei zhi. Sri Lanka is at upper right and the East African coast runs along the bottom, with Malindi (麻林地) at lower right. Lines of text give compass bearings and sailing times.",
+   "credit": "Mao Yuanyi, Wubei zhi (preface 1621), via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:Mao_Kun_map_-_Ceylon,_Africa.png"
+  },
+  {
+   "type": "decision",
+   "h": "You're Zheng He in Sri Lanka",
+   "prompt": "It's 1410 or 1411, on your way home from Calicut. You've landed with part of your force, and the ruler of a kingdom in Sri Lanka, called Alagakkonara in the Chinese records, has turned hostile. His troops are threatening your men and your ships. Your orders are to win friends for the emperor. What do you do?",
+   "options": [
+    {
+     "label": "Pull back to the ships and sail on",
+     "result": "The fleet would be safe, but the emperor's envoy would have been humiliated in one of the busiest ports on the route."
+    },
+    {
+     "label": "Negotiate and offer more gifts",
+     "result": "Gifts were the usual tool of the voyages. Here, by the Chinese accounts, the ruler meant to plunder the fleet, so more gifts might simply have been taken."
+    },
+    {
+     "label": "Strike at the ruler's capital",
+     "result": "This is what Zheng He did."
+    }
+   ],
+   "reveal": "Zheng He's troops moved against the ruler's capital and captured him alive. They were taken to Nanjing in 1411. Yongle let them go home after the king promised tribute. Other rulers along the route now knew the fleet would fight when it chose to."
+  },
+  {
+   "type": "text",
+   "h": "A stone in three languages",
+   "paras": [
+    "In 1911 a British engineer named H. F. Tomalin was working on a drain in Galle, on the south coast of Sri Lanka, when he found a carved stone slab in a culvert. It turned out to be a tablet set up by Zheng He and dated February 15, 1409. It's written in three languages. The Chinese text gives thanks to the Buddha. The Tamil text honors a Hindu god, and the Persian text praises Allah. Each lists rich offerings to a mountain shrine.",
+    "The stone, now in the Colombo National Museum, says a lot about the world the fleet sailed into. The Indian Ocean was full of Buddhists, Hindus and Muslims trading with each other, and the Chinese envoys knew it. The Muslim boy from Yunnan, now an imperial admiral, made offerings in all three traditions.",
+    "For rulers around the ocean, the tribute system had real benefits. A ruler who sent envoys to China received titles, gifts and access to Chinese trade, and could hope for Ming protection from his neighbors. Malacca, a new port on the straits, became the fleet's main base there. Envoys from Malindi, on the Kenyan coast, traveled to Bengal to meet the Chinese, and later sailed all the way to China."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A unicorn in Nanjing",
+   "paras": [
+    "In 1414 the fleet was in Bengal when envoys from Malindi presented a gift to the Bengali king: a giraffe. The king passed it on to the Chinese, and it arrived at Yongle's court. The next year Malindi sent another giraffe, together with a zebra and an oryx.",
+    "To the court the giraffe looked like a *qilin*, a gentle creature from Chinese legend that was said to appear when a wise ruler was on the throne. It had skin-covered horns, a deer-like body and cloven hooves, which fit the descriptions well. For an emperor who had taken power by force, a qilin walking into his palace was very good publicity. The court painter **Shen Du** painted it and wrote a poem celebrating it. The historian Sally Church points out that Yongle himself played the omen down in public, in keeping with the Confucian view that good government mattered more than signs from heaven. Nobody recorded what happened to the giraffes in the end."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-29/tribute-giraffe.jpg",
+   "caption": "The tribute giraffe and its keeper, with the court artist Shen Du's poem of praise written above. This is a later copy of the original court painting. Its title calls the animal a qilin.",
+   "credit": "After Shen Du, via Wikimedia Commons, public domain (by age)",
+   "link": "https://commons.wikimedia.org/wiki/File:ShenDuGiraffePainting.jpg"
+  },
+  {
+   "type": "bars",
+   "h": "How long was a treasure ship? It depends who you ask",
+   "unit": "metres",
+   "items": [
+    {
+     "label": "History of Ming claim (444 chi), common conversion",
+     "value": 127
+    },
+    {
+     "label": "Joseph Needham's reading",
+     "value": 135
+    },
+    {
+     "label": "Xin Yuan'ou, naval engineer (upper estimate)",
+     "value": 76
+    },
+    {
+     "label": "Sally Church (largest possible)",
+     "value": 75
+    },
+    {
+     "label": "Richard Barker's reconstruction",
+     "value": 70
+    },
+    {
+     "label": "Hsu Yun-ts'iao, from a Ming shipyard manual",
+     "value": 51
+    }
+   ],
+   "note": "The 44 zhang (444 chi) length first appears in a novel from 1597 and was copied into the official History of Ming, finished in 1739. None of the three eyewitness accounts gives ship sizes. A chi was roughly 0.26 to 0.31 m depending on time and place."
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-29/wubei-zhi-route-chart-loc.jpg",
+   "caption": "Two pages of the route chart in the Library of Congress copy of the Wubei zhi. Dotted lines mark sailing courses across the Arabian Sea, each labeled with a compass bearing. Aden (阿丹) is at lower right.",
+   "credit": "Mao Yuanyi, Library of Congress Geography and Map Division, via Wikimedia Commons, public domain",
+   "link": "https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-19.jpg"
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: could a 127 m wooden ship work?",
+   "intro": "The History of Ming says the largest treasure ships were 44 zhang 4 chi long and 18 zhang wide. One zhang is 10 chi. Ming chi lengths varied, so take the range 0.26 m (Fujian builders) to 0.31 m (the common chi).",
+   "lines": [
+    "Length: 44 zhang 4 chi = 444 chi. L = 444 × 0.26 m ≈ 115 m, up to L = 444 × 0.31 m ≈ 138 m",
+    "Beam: 18 zhang = 180 chi. B = 180 × 0.26 m ≈ 47 m, up to B = 180 × 0.31 m ≈ 56 m",
+    "Length to beam ratio: L/B = 444 ÷ 180 ≈ 2.5. Richard Barker's 70.1 m × 19.8 m reconstruction gives 70.1 ÷ 19.8 ≈ 3.5, a much slimmer hull",
+    "Check against the shipyard: the largest basin excavated at Nanjing's Treasure Shipyard (2003 to 2004) is at most 41 m wide. Even the smallest claimed beam, 47 m, is wider than the basin",
+    "Scaling: a ship scaled up from length L₁ to L₂ with the same shape has volume, and so displacement, scaled by (L₂/L₁)³",
+    "From Barker's 70.1 m ship at 3,100 t to 127 m: (127 ÷ 70.1)³ ≈ 1.81³ ≈ 5.9, so Δ ≈ 5.9 × 3,100 t ≈ 18,000 t",
+    "That sits inside Xin Yuan'ou's estimate of 15,000 to 20,000 t for the claimed ship, and well above the roughly 7,000 t he gives as a practical limit for wooden ocean-going hulls"
+   ],
+   "note": "Assumptions: chi values from 0.26 to 0.31 m; the claimed ship has the same hull shape as Barker's, which it doesn't (it is far wider), so the 18,000 t figure is only a rough order of magnitude. Wood is weak in bending, and the longer and heavier a wooden hull, the more it sags and leaks. Several engineers and historians who have studied the question put the real ships at about 50 to 75 m, still huge for their time. A large rudder post about 11 m long found at a Nanjing shipyard in 1957 is the main evidence for bigger ships, though scaling a ship's length from its rudder depends on guessed proportions."
+  },
+  {
+   "type": "myth",
+   "claim": "In 1421 a Chinese fleet from Zheng He's voyages sailed around the world and discovered America.",
+   "verdict": "No evidence supports it",
+   "text": "This is the argument of Gavin Menzies, a retired British submarine officer, in his 2002 bestseller *1421*. Historians rejected it. Robert Finlay, reviewing the book in the *Journal of World History*, wrote that it rests on circular reasoning, distorted sources and careless research, and that there is no evidence of Chinese fleets in the Americas. Geoff Wade of the National University of Singapore called the claim rubbish. The real Chinese records place the sixth fleet, which sailed in 1421 and 1422, in the Indian Ocean, and the furthest any fleet is known to have gone is the East African coast."
+  },
+  {
+   "type": "text",
+   "h": "The last voyage",
+   "paras": [
+    "Yongle died in August 1424 while campaigning against the Mongols. Within weeks his son, the **Hongxi Emperor**, ordered the treasure voyages stopped. Zheng He was put in charge of the garrison at Nanjing, where he oversaw building work, including the famous Porcelain Pagoda."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're the new emperor in 1424",
+   "prompt": "Your father has just died. The treasury is strained by wars against the Mongols, the move to Beijing and the rebuilding of the northern defenses. Your senior officials, trained in Confucian learning, dislike the eunuchs who run the fleets and say the voyages bring back giraffes instead of revenue. The admirals say the fleets keep the sea lanes open and the world respectful. What do you do?",
+   "options": [
+    {
+     "label": "Keep the fleets sailing",
+     "result": "The ports of the Indian Ocean would keep seeing Chinese ships, and the eunuch admirals would keep their power at court."
+    },
+    {
+     "label": "Stop the voyages and spend on the north",
+     "result": "This is what Hongxi chose. The Mongols were the threat his officials could see from Beijing."
+    }
+   ],
+   "reveal": "Hongxi died the next year. His son, the **Xuande Emperor**, revived the fleet one last time. In January 1431 more than a hundred large ships left Nanjing. Before sailing, Zheng He, now about 60, set up inscriptions at Liujiagang and Changle thanking the sea goddess Tianfei for past protection. One says the fleets had crossed 'more than one hundred thousand li of immense water spaces' (in Ming-Yang Su's translation)."
+  },
+  {
+   "type": "text",
+   "h": "Why the ships stopped",
+   "paras": [
+    "Zheng He died in 1433, during or just after the seventh voyage. Several sources say he died at Calicut on the way home and may have been buried at sea, with a memorial tomb near Nanjing. His deputy brought the fleet back to China in July 1433. No treasure fleet ever sailed again.",
+    "Historians still argue about why. The cost was real, though one estimate puts it at a small fraction of the empire's income. The bigger reasons seem to have been political. The capital was now Beijing, far from the sea and close to the Mongols, and money went to armies and walls on the northern frontier. Scholar-officials resented the power the voyages gave to eunuchs and to the military. In the 1430s the court banned the building of ocean-going ships, and over the following decades records of the voyages were destroyed or lost. The great ships were left unrepaired."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "What came after",
+   "paras": [
+    "Chinese merchants and migrants kept sailing to Southeast Asia, often against the law, and built communities there. In those communities Zheng He became a legend and, in some places, a figure of worship. Temples and statues honor him in Semarang on Java and in Malacca.",
+    "In 1498, sixty-five years after Zheng He's last visit, Vasco da Gama reached Calicut with four small Portuguese ships. The ocean the Portuguese entered was the same busy, multi-faith trading world the Chinese fleets had sailed through. This time the newcomers stayed, and they came to take control of trade by force.",
+    "Today China often presents Zheng He as a symbol of peaceful contact with the world. Some historians, including Geoff Wade, argue the voyages were also a show of armed power meant to bring the ocean's ports under Ming authority. The Sri Lankan ruler taken to Nanjing and the inscription offering gifts to three faiths are both part of the same story."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "c. 1371",
+     "title": "Ma He is born",
+     "text": "Born into a Muslim family in Kunyang, Yunnan, a region still held for the Mongols."
+    },
+    {
+     "when": "Early 1380s",
+     "title": "Captured",
+     "text": "Ming armies conquer Yunnan. The boy is captured, castrated and sent to serve Zhu Di, Prince of Yan."
+    },
+    {
+     "when": "1402",
+     "title": "Zhu Di takes the throne",
+     "text": "After a three-year civil war, Zhu Di captures Nanjing and becomes the Yongle Emperor. Ma He is renamed Zheng He."
+    },
+    {
+     "when": "July 1405",
+     "title": "First voyage",
+     "text": "About 27,800 men leave Nanjing. The fleet reaches Calicut."
+    },
+    {
+     "when": "1407",
+     "title": "Chen Zuyi defeated",
+     "text": "On the way home the fleet destroys the pirate fleet at Palembang and takes its leader to Nanjing."
+    },
+    {
+     "when": "Feb 15, 1409",
+     "title": "The Galle tablet",
+     "text": "Date carved on the three-language inscription later set up in Sri Lanka."
+    },
+    {
+     "when": "1411",
+     "title": "A king taken to China",
+     "text": "The Sri Lankan ruler Alagakkonara, captured after attacking the fleet, is brought to Nanjing and later released."
+    },
+    {
+     "when": "1413 to 1415",
+     "title": "Hormuz and a giraffe",
+     "text": "The fourth voyage reaches the Persian Gulf. In 1414 a giraffe, a gift from Malindi via Bengal, arrives at court."
+    },
+    {
+     "when": "1417 to 1419",
+     "title": "East Africa",
+     "text": "The fifth voyage reaches the Swahili coast and brings home envoys and animals."
+    },
+    {
+     "when": "1421 to 1422",
+     "title": "Sixth voyage",
+     "text": "The fleet splits into squadrons across the Indian Ocean. Beijing becomes the main capital."
+    },
+    {
+     "when": "Sept 1424",
+     "title": "Voyages halted",
+     "text": "Yongle dies in August. The Hongxi Emperor orders the voyages stopped."
+    },
+    {
+     "when": "Jan 1431",
+     "title": "Seventh voyage",
+     "text": "The Xuande Emperor sends out more than a hundred large ships. Zheng He sets up his farewell inscriptions."
+    },
+    {
+     "when": "1433",
+     "title": "Zheng He dies",
+     "text": "He dies during or just after the voyage, probably near Calicut. The fleet returns in July."
+    },
+    {
+     "when": "1430s onward",
+     "title": "The ban",
+     "text": "The court bans building ocean-going ships. The treasure fleet is never rebuilt."
+    }
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Video",
+     "title": "Great Voyages: Zheng He (lecture, 48 min)",
+     "source": "Penn Museum",
+     "url": "https://penn.museum/collections/videos/video/93",
+     "note": "Curator Adam Smith on the seven voyages, from the museum's 2013 Great Voyages series."
+    },
+    {
+     "kind": "Objects",
+     "title": "Wu bei zhi, with the route chart from Nanjing to the Persian Gulf",
+     "source": "Library of Congress",
+     "url": "https://www.loc.gov/item/2004633695/",
+     "note": "An early Qing printing of the 1621 military encyclopedia. Juan 240 holds the navigation chart of Zheng He's route."
+    },
+    {
+     "kind": "Objects",
+     "title": "Tribute Giraffe with Attendant",
+     "source": "Philadelphia Museum of Art",
+     "url": "https://www.philamuseum.org/objects/181783",
+     "note": "A 16th-century version of the giraffe painting linked to Shen Du."
+    },
+    {
+     "kind": "Objects",
+     "title": "Giraffe with Two Keepers",
+     "source": "The Metropolitan Museum of Art",
+     "url": "https://metmuseum.org/art/collection/search/51649",
+     "note": "A later Qing copy of the same tribute giraffe image."
+    },
+    {
+     "kind": "Photos",
+     "title": "Giraffe Tribute to Emperor Yongle",
+     "source": "World History Encyclopedia",
+     "url": "https://www.worldhistory.org/image/10024/giraffe-tribute-to-emperor-yongle/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was Zheng He's name before the Yongle Emperor renamed him?",
+   "options": [
+    "Ma Huan",
+    "Ma He",
+    "Zhu Di",
+    "Chen Zuyi"
+   ],
+   "a": 1,
+   "why": "He was born Ma He into a Muslim family in Yunnan. Ma Huan was an interpreter on the fleet, Zhu Di was the emperor, and Chen Zuyi was the pirate the fleet defeated."
+  },
+  {
+   "q": "Why did each voyage take about two years?",
+   "options": [
+    "The ships stopped to be rebuilt at every port",
+    "The fleets waited for the monsoon winds to change direction",
+    "The emperor required a year at Calicut",
+    "The ships could only sail at night"
+   ],
+   "a": 1,
+   "why": "Winter winds carried the fleets south and west, and summer winds brought them home, so a round trip had to fit the seasons."
+  },
+  {
+   "q": "How did the first giraffe reach the Chinese court in 1414?",
+   "options": [
+    "Zheng He caught it in Somalia",
+    "It was a gift from Malindi envoys passed on by the king of Bengal",
+    "It was bought in Hormuz",
+    "It came overland from Persia"
+   ],
+   "a": 1,
+   "why": "Envoys from Malindi gave it to the king of Bengal, who passed it on to the Chinese. Malindi sent a second giraffe in 1415."
+  },
+  {
+   "q": "Which three languages are on the Galle inscription?",
+   "options": [
+    "Chinese, Arabic and Sinhala",
+    "Chinese, Tamil and Persian",
+    "Chinese, Malay and Arabic",
+    "Chinese, Sanskrit and Persian"
+   ],
+   "a": 1,
+   "why": "Chinese, Tamil and Persian, with offerings in the names of the Buddha, a Hindu god and Allah."
+  },
+  {
+   "q": "Which emperor stopped the voyages in 1424?",
+   "options": [
+    "Yongle",
+    "Hongxi",
+    "Xuande",
+    "Jianwen"
+   ],
+   "a": 1,
+   "why": "Hongxi halted them weeks after Yongle died. His son Xuande sent out the seventh and final voyage in 1431."
+  },
+  {
+   "q": "What evidence from the Nanjing Treasure Shipyard makes the 127 m ship claim hard to believe?",
+   "options": [
+    "No wood was found there",
+    "Its largest basin is at most 41 m wide, narrower than the claimed beam",
+    "It was built after the voyages ended",
+    "It was too far from the river"
+   ],
+   "a": 1,
+   "why": "The claimed beam of 18 zhang is about 47 to 56 m, but the biggest basin excavated in 2003 to 2004 is at most 41 m wide."
+  }
+ ],
+ "sources": [
+  {
+   "title": "China's greatest naval explorer sailed his treasure fleets as far as East Africa",
+   "publisher": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/china-zheng-he-naval-explorer-sailed-treasure-fleet-east-africa"
+  },
+  {
+   "title": "The Seven Voyages of Zheng He",
+   "publisher": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he"
+  },
+  {
+   "title": "Zheng He, the Great Eunuch Admiral",
+   "publisher": "JSTOR Daily",
+   "url": "https://daily.jstor.org/zheng-he-the-great-eunuch-admiral/"
+  },
+  {
+   "title": "Admiral Zheng He's Voyages to the West Oceans (Yang Wei, Education About Asia, 2014)",
+   "publisher": "Association for Asian Studies",
+   "url": "https://www.asianstudies.org/wp-content/uploads/admiral-zheng-hes-voyages-to-the-west-oceans.pdf"
+  },
+  {
+   "title": "Inscriptions of Zheng He, 1431",
+   "publisher": "Oregon State University Open Educational Resources",
+   "url": "https://open.oregonstate.education/middleearlymodernages/chapter/inscriptions-of-zheng-he/"
+  },
+  {
+   "title": "Trilingual Inscription (Tribhasha Sellipiya)",
+   "publisher": "National Library and Documentation Services Board, Sri Lanka",
+   "url": "https://www.natlib.lk/NLDSB/2026/04/17/trilingual-inscription-tribhasha-sellipiya/"
+  },
+  {
+   "title": "The giraffes that sailed to medieval China",
+   "publisher": "Science News",
+   "url": "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china"
+  },
+  {
+   "title": "The Peculiar Story of Giraffes in 1400s China",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/peculiar-story-giraffes-medieval-china-180963737/"
+  },
+  {
+   "title": "Giraffe with Two Keepers",
+   "publisher": "The Metropolitan Museum of Art",
+   "url": "https://metmuseum.org/art/collection/search/51649"
+  },
+  {
+   "title": "Tribute Giraffe with Attendant",
+   "publisher": "Philadelphia Museum of Art",
+   "url": "https://www.philamuseum.org/objects/181783"
+  },
+  {
+   "title": "How Not to (Re)Write World History: Gavin Menzies and the Chinese Discovery of America (Robert Finlay)",
+   "publisher": "Journal of World History, Project MUSE",
+   "url": "https://muse.jhu.edu/article/170881/"
+  },
+  {
+   "title": "Is Gavin Menzies Right or Wrong?",
+   "publisher": "History News Network",
+   "url": "https://www.historynewsnetwork.org/article/1308"
+  },
+  {
+   "title": "Did China find America?",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2005/5/6/did-china-find-america"
+  },
+  {
+   "title": "Wu bei zhi (Mao Yuanyi)",
+   "publisher": "Library of Congress, Geography and Map Division",
+   "url": "https://www.loc.gov/item/2004633695/"
+  },
+  {
+   "title": "Great Voyages: Zheng He",
+   "publisher": "Penn Museum",
+   "url": "https://penn.museum/collections/videos/video/93"
+  },
+  {
+   "title": "Chinese treasure ship (used for leads on ship-size estimates)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chinese_treasure_ship"
+  },
+  {
+   "title": "Timeline of the Ming treasure voyages (used for leads on dates)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Ming_treasure_voyages"
+  },
+  {
+   "title": "File page: First picture of %22Book of the Celestial Supreme Lord Narrating the Experiences of the He",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:First_picture_of_%22Book_of_the_Celestial_Supreme_Lord_Narrating_the_Experiences_of_the_Heavenly_Queen%E2%80%99s_Salvation_from_Sufferings%22.jpg"
+  },
+  {
+   "title": "File page: Mao Kun map - Ceylon, Africa.png",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Mao_Kun_map_-_Ceylon,_Africa.png"
+  },
+  {
+   "title": "File page: ShenDuGiraffePainting.jpg",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:ShenDuGiraffePainting.jpg"
+  },
+  {
+   "title": "File page: Wu bei zhi LOC 2004633695-19.jpg",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Wu_bei_zhi_LOC_2004633695-19.jpg"
+  }
+ ]
+}
