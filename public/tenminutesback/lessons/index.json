@@ -2,6 +2,24 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-30",
+   "date": "2026-12-30",
+   "title": "The Canal Comes Home",
+   "dek": "At noon on the last day of 1999, Panama took full control of the canal that had split the country in two since 1903. It took a French bankruptcy, a revolution in a week, tens of thousands of deaths and a riot over a flag to get there.",
+   "year": 1999,
+   "yearLabel": "1903 to 1999",
+   "region": "Central and South America and the Caribbean",
+   "place": "Panama Canal, from Colón to Panama City, Panama",
+   "themes": [
+    "Turning points",
+    "Influential people",
+    "Science & engineering"
+   ],
+   "minutes": 11,
+   "accent": "#b3202e",
+   "file": "lessons/2026-12-30.json"
+  },
+  {
    "id": "2026-12-29",
    "date": "2026-12-29",
    "title": "The Admiral and the Giraffe",

@@ -1,0 +1,508 @@
+{
+ "id": "2026-12-30",
+ "date": "2026-12-30",
+ "title": "The Canal Comes Home",
+ "dek": "At noon on the last day of 1999, Panama took full control of the canal that had split the country in two since 1903. It took a French bankruptcy, a revolution in a week, tens of thousands of deaths and a riot over a flag to get there.",
+ "yearLabel": "1903 to 1999",
+ "year": 1999,
+ "region": "Central and South America and the Caribbean",
+ "place": "Panama Canal, from Colón to Panama City, Panama",
+ "themes": [
+  "Turning points",
+  "Influential people",
+  "Science & engineering"
+ ],
+ "minutes": 11,
+ "accent": "#b3202e",
+ "accent2": "#1f4a87",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='pc-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='150' fill='url(#pc-sky)'/>\n<circle class='glow' cx='330' cy='46' r='16'/>\n<path class='far' d='M0 112 C40 92 80 96 120 86 C160 76 200 92 240 84 C290 74 340 90 400 80 V150 H0 Z'/>\n<path class='fg' d='M0 126 C50 116 90 122 140 114 C200 106 260 118 320 110 C360 106 385 112 400 110 V150 H0 Z' opacity='.85'/>\n<rect class='water' x='0' y='150' width='400' height='34'/>\n<rect class='water-hi' x='20' y='162' width='50' height='2' rx='1'/><rect class='water-hi' x='300' y='170' width='60' height='2' rx='1'/>\n<rect class='house2' x='0' y='184' width='400' height='56'/>\n<rect class='house' x='0' y='184' width='400' height='6'/>\n<rect class='water' x='150' y='190' width='250' height='26'/>\n<rect class='water-hi' x='170' y='200' width='40' height='2' rx='1'/><rect class='water-hi' x='330' y='206' width='40' height='2' rx='1'/>\n<rect class='ink' x='138' y='186' width='12' height='34'/>\n<path class='ink' d='M120 150 L138 186 L142 186 L124 150 Z' opacity='.6'/>\n<rect class='house' x='0' y='216' width='400' height='24'/>\n<path class='ink' d='M180 196 H330 L318 212 H192 Z'/>\n<rect class='paper' x='196' y='176' width='96' height='20'/>\n<rect class='acc2' x='196' y='190' width='96' height='4'/>\n<rect class='paper' x='272' y='160' width='22' height='16'/>\n<rect class='ink' x='276' y='164' width='14' height='4'/>\n<rect class='acc' x='282' y='140' width='6' height='20'/>\n<rect class='smoke' x='212' y='180' width='6' height='6'/><rect class='smoke' x='226' y='180' width='6' height='6'/><rect class='smoke' x='240' y='180' width='6' height='6'/><rect class='smoke' x='254' y='180' width='6' height='6'/>\n<g><rect class='acc2' x='40' y='170' width='30' height='14' rx='2'/><rect class='ink' x='44' y='174' width='8' height='6'/><circle class='ink' cx='47' cy='186' r='3'/><circle class='ink' cx='63' cy='186' r='3'/></g>\n<g><rect class='acc2' x='346' y='170' width='30' height='14' rx='2'/><rect class='ink' x='364' y='174' width='8' height='6'/><circle class='ink' cx='351' cy='186' r='3'/><circle class='ink' cx='369' cy='186' r='3'/></g>\n<path class='ink' d='M70 177 L196 186' opacity='.5'/><path class='ink' d='M346 177 L310 196' opacity='.5'/>\n<rect class='ink' x='96' y='60' width='3' height='126'/>\n<rect class='paper' x='99' y='62' width='22' height='13'/><rect class='acc2' x='121' y='62' width='22' height='13'/><rect class='acc' x='99' y='75' width='22' height='13'/><rect class='paper' x='121' y='75' width='22' height='13'/>\n<circle class='acc2' cx='110' cy='68.5' r='3'/><circle class='acc' cx='132' cy='81.5' r='3'/>\n<g class='ink'><circle cx='20' cy='174' r='2.3'/><rect x='18.2' y='176.4' width='3.6' height='7.6' rx='1'/><circle cx='28' cy='175' r='2'/><rect x='26.4' y='177' width='3.2' height='7' rx='1'/><circle cx='84' cy='174' r='2.3'/><rect x='82.2' y='176.4' width='3.6' height='7.6' rx='1'/></g>\n</svg>",
+ "heroAlt": "Illustration: a cargo ship inside a canal lock between concrete walls, small electric locomotives towing it, and a Panamanian flag flying over green hills at sunrise.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "51 mi",
+     "l": "length of the canal, ocean to ocean"
+    },
+    {
+     "v": "5,609",
+     "l": "official deaths in the US construction years, 1904 to 1914"
+    },
+    {
+     "v": "68 to 32",
+     "l": "US Senate votes for each 1977 treaty (67 were needed)"
+    },
+    {
+     "v": "96 years",
+     "l": "from the 1903 treaty to Panama's full control"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Noon, New Year's Eve",
+   "paras": [
+    "At noon on December 31, 1999, while most of the world was counting down to a new millennium, the Republic of Panama took full control of the Panama Canal. The night before, at sundown, a ten-man American detachment had lowered the US flag and handed it to the US ambassador, Simon Ferro. \"It was a solemn and dignified act,\" he said. The next day, President **Mireya Moscoso** and US Army Secretary Louis Caldera signed the document that made it official, and thousands of Panamanians celebrated.",
+    "One witness that week was **Cecil Haynes**, 86 years old, who had worked for the canal for 71 years. He had seen the waterway run by a foreign country his entire life. To understand why the handover mattered so much to people like him, you have to go back to a deal made in 1903 without a single Panamanian in the room."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the canal and the old Canal Zone",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mwater' width='360' height='440'/>\n<path class='mland coast' d='M0 96 C30 90 60 84 92 78 C110 76 126 70 146 72 C190 76 230 70 270 82 C300 92 330 96 360 100 V318 C340 326 318 330 296 344 C276 356 258 358 240 352 C214 344 196 352 170 362 C130 376 90 360 60 372 C40 380 20 384 0 386 Z'/>\n<path class='zone' d='M78 66 L132 64 C150 120 190 190 222 250 C236 280 262 320 286 354 L236 368 C214 336 192 300 172 266 C140 214 104 140 78 66 Z' opacity='.7'/>\n<path class='mwater coast' d='M100 128 C120 112 146 118 158 136 C170 152 196 158 200 178 C204 196 186 206 170 198 C150 190 140 176 124 172 C106 168 90 148 100 128 Z'/>\n<path class='route' fill='none' d='M108 70 C110 92 112 110 116 126 M168 196 C184 220 200 246 214 270 C226 292 242 318 262 350 L268 372'/>\n<text class='lbl-w' x='120' y='36' text-anchor='middle'>Caribbean Sea</text>\n<text class='lbl-w' x='130' y='420' text-anchor='middle'>Pacific Ocean</text>\n<text class='lbl-w' x='150' y='160' text-anchor='middle'>Gatun Lake</text>\n<text class='lbl-p' x='62' y='64' text-anchor='middle'>COLÓN</text>\n<text class='lbl-p' x='300' y='374' text-anchor='middle'>PANAMA CITY</text>\n<text class='lbl' x='296' y='150' text-anchor='middle'>Former Canal Zone</text>\n<text class='lbl' x='296' y='164' text-anchor='middle'>(shaded, 1904 to 1979)</text>\n<g class='compass'><path d='M334 22 L340 40 L334 36 L328 40 Z'/><text class='lbl' x='334' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='240' y='240' width='48' height='3'/><text class='lbl' x='240' y='234'>10 km (approx.)</text>\n<g class='pin'><circle cx='112' cy='96' r='8'/><text x='112' y='99.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='178' cy='206' r='8'/><text x='178' y='209.5' text-anchor='middle'>2</text></g>\n<g class='pin'><circle cx='206' cy='254' r='8'/><text x='206' y='257.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='238' cy='306' r='8'/><text x='238' y='309.5' text-anchor='middle'>4</text></g>\n<g class='pin pin-acc'><circle cx='254' cy='330' r='8'/><text x='254' y='333.5' text-anchor='middle'>5</text></g>\n<g class='pin pin-acc'><circle cx='282' cy='348' r='8'/><text x='282' y='351.5' text-anchor='middle'>6</text></g>\n</svg>",
+   "caption": "The canal runs roughly northwest to southeast across the narrowest part of the isthmus. Ships climb from the Caribbean into Gatun Lake, cross the continental divide through the Culebra Cut, then step back down to the Pacific. Simplified; positions are approximate.",
+   "legend": [
+    "Gatun Locks: three steps between the Caribbean and Gatun Lake",
+    "Bas Obispo, where French excavators worked in the 1880s, at the north end of the Culebra Cut",
+    "Culebra Cut (later Gaillard Cut), the eight-mile slice through the mountains",
+    "Pedro Miguel Locks",
+    "Miraflores Locks, site of the December 14, 1999 ceremony",
+    "Balboa High School, where the 1964 flag protest began"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A French dream that went broke",
+   "paras": [
+    "The first serious attempt to cut through the isthmus was French. **Ferdinand de Lesseps**, celebrated for building the Suez Canal, founded a company that broke ground on January 1, 1880, when Panama was still a province of Colombia. Lesseps wanted a sea-level canal, a straight ditch with no locks, as he had done in the flat Egyptian desert. Panama had mountains, a river that flooded violently in the rainy season, and mosquitoes that carried yellow fever and malaria.",
+    "Around 20,000 workers died during the French years; some sources say about 22,000. The company kept raising money from thousands of small savers across France, issuing new bonds in 1885 and again in 1888. In 1889 it went bankrupt. Three years later the French press revealed that money had been used to bribe members of parliament and journalists. The trials that followed convicted only a few people, Lesseps and a government minister among them, and left many French savers wary of big industrial investments."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-30/french-excavator-bas-obispo-1886.jpg",
+   "caption": "A French steam excavator at Bas Obispo, at the northern end of what would become the Culebra Cut, in 1886.",
+   "credit": "Unknown photographer, 1886, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:1886_bas_obispo.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-30/lottery-bond-1888.jpg",
+   "caption": "A bond from the company's 1888 loan, dated Paris, June 26, 1888, and signed by Lesseps. Ordinary French families bought paper like this. The next year the company collapsed.",
+   "credit": "Compagnie universelle du canal interocéanique de Panama, 1888, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:ActionPanama.JPG"
+  },
+  {
+   "type": "text",
+   "h": "A country made in a week",
+   "paras": [
+    "The United States wanted the route, and the French company was willing to sell its rights for $40 million. Colombia, which still ruled Panama, wanted $25 million for the rights; the US Senate had offered $10 million. On November 3, 1903, a group of Panamanians declared independence from Colombia (one reference work dates the seizure of Panama City to November 2). The US cruiser **Nashville** was already off Colón, and American forces landed there. Washington recognized the new republic on November 6.",
+    "Twelve days later, on November 18, Secretary of State John Hay signed a canal treaty with **Philippe Bunau-Varilla**, a Frenchman acting as Panama's representative. No Panamanian citizen was present. A Panamanian delegation reached Washington about two hours after the signing. The treaty gave the United States a zone ten miles wide across the country \"in perpetuity,\" to govern as if it were sovereign, for $10 million plus $250,000 a year."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-30/ferdinand-de-lesseps-nadar.jpg",
+   "caption": "Ferdinand de Lesseps, photographed by the Paris studio of Nadar. He came to Panama already famous for the Suez Canal.",
+   "credit": "Atelier Nadar, Paris, 19th century, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Ferdinand_de_Lesseps_by_Nadar.jpg"
+  },
+  {
+   "type": "text",
+   "h": "Hell's Gorge",
+   "paras": [
+    "The Americans abandoned the sea-level plan. Instead they dammed the Chagres River to create **Gatun Lake**, at the time the largest artificial lake in the world, with its surface 85 feet above the sea. Ships would be lifted up to the lake by locks, sail across it, and be lowered again on the Pacific side. Before any of that could work, the army doctor **William Gorgas** led a campaign against the mosquitoes, with a sanitation squad of about 4,000 men.",
+    "The hardest digging was the **Culebra Cut**, eight miles through the mountains. Workers called it Hell's Gorge. Temperatures there often rose to 120°F, landslides buried tracks and machines, and crews set off more than 17 million pounds of dynamite in three years. By 1907 the workforce was 24,000 men, and more than three quarters came from the West Indies, especially Barbados.",
+    "The Canal Zone ran on a system of segregation called the **gold roll** and the **silver roll**. Mostly white American workers were paid in gold and got better housing. Mostly Black Caribbean workers were paid in local silver and slept in shacks of about 50 by 30 feet with three layers of bunks for 72 men. The official toll for the American years is 5,609 deaths. Historians believe the real number was several times higher."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a young laborer in Barbados, 1906",
+   "prompt": "Work at home is scarce and pays little. A recruiter offers a contract to dig the canal in Panama, with passage paid. You've heard the pay is better than anything on the island. You've also heard about fever and accidents. What do you do?",
+   "options": [
+    {
+     "label": "Sign the contract and go",
+     "result": "Tens of thousands of West Indians made this choice. Many sent money home every month, and some built houses and businesses with it."
+    },
+    {
+     "label": "Stay in Barbados",
+     "result": "Staying was safer, but the money from Panama changed whole villages. Families with a son or husband on the canal often lived better than their neighbours."
+    }
+   ],
+   "reveal": "Most of the people who built the canal were Caribbean migrants like you. One of them, **Constantine Parkinson**, started work at 15 and lost his right leg in an accident in July 1913. By 1912 a single American company had supplied more than 200 artificial limbs to canal workers."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: the canal runs on rain",
+   "intro": "The locks use no pumps. Water flows by gravity from Gatun Lake into the lock chambers through big culverts, and each chamber fills in about eight minutes. Every ship that passes sends lake water down to the sea. The Panama Canal Museum gives about 52 million gallons per transit. Let's check that figure and work out the energy involved.",
+   "lines": [
+    "One lock chamber: L = 1,000 ft, W = 110 ft",
+    "Total lift to Gatun Lake: H = 85 ft, done in 3 steps, so one step h = 85 ÷ 3 ≈ 28.3 ft",
+    "Water to raise one chamber one step: V = L × W × h = 1,000 × 110 × 28.3 ≈ 3.1 × 10⁶ ft³",
+    "1 ft³ = 7.48 gallons, so V ≈ 3.1 × 10⁶ × 7.48 ≈ 23 million gallons",
+    "A ship uses one chamber of water at each end of the lake: 2 × 23 ≈ 47 million gallons (official figure: about 52 million)",
+    "Mass of 52 million gallons: 52 × 10⁶ × 3.785 L ≈ 1.97 × 10⁸ L ≈ 1.97 × 10⁸ kg",
+    "Potential energy released as it drops to the sea: E = m g H = 1.97 × 10⁸ kg × 9.81 m/s² × 25.9 m ≈ 5.0 × 10¹⁰ J",
+    "In electrical units: 5.0 × 10¹⁰ J ÷ 3.6 × 10⁶ J/kWh ≈ 13,900 kWh ≈ 13.9 MWh per ship"
+   ],
+   "note": "Assumptions: chamber size and lift from the Linda Hall Library exhibit; each step is taken as one third of the total lift; all water is treated as falling the full 85 ft (25.9 m) from lake to sea. The real chambers are slightly longer than 1,000 ft and are topped up above the step height, which helps explain the gap between 47 and 52 million gallons. In 1998 more than 13,000 ships passed through, so the canal drained on the order of 13,000 × 52 million ≈ 7 × 10¹¹ gallons of fresh water a year. That is why a dry year in Panama can slow world shipping."
+  },
+  {
+   "type": "text",
+   "h": "A flag at Balboa High",
+   "paras": [
+    "The canal opened on August 15, 1914, when the ship **Ancon** made the first official transit. For the next half century the Canal Zone was a slice of the United States running through the middle of Panama, with its own police and schools. By 1964 about 36,000 US citizens lived there. Many Panamanians resented having a foreign-run territory cut through the middle of their own country.",
+    "Flags became the flash point. On **January 9, 1964**, students from Panama's Instituto Nacional marched to Balboa High School, an American school in the zone, to raise their flag beside the US flag flying there. A large crowd of Zone residents surrounded them, and in the scuffle the Panamanian flag was torn. Riots spread across Panama City and Colón over the next three days. Twenty-two Panamanians were killed and hundreds injured; four US soldiers also died. One of the dead was the student leader **Ascanio Arosemena**. Panama broke off diplomatic relations with the United States. January 9 is still marked in Panama as Martyrs' Day."
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Two men and two treaties",
+   "paras": [
+    "The riots convinced both governments that the 1903 arrangement could not last. Talks dragged through the 1960s and early 1970s. In Panama, power had passed to **Omar Torrijos**, the commander of the National Guard and the country's leader, who made the canal his central cause. In the United States, **Jimmy Carter** had promised during the 1976 campaign not to give up practical control of the Canal Zone \"any time in the foreseeable future.\" Once in office he changed course.",
+    "On September 7, 1977, Carter and Torrijos signed two treaties in Washington. The Neutrality Treaty kept the canal open to ships of all nations and let the United States defend that neutrality. The Panama Canal Treaty abolished the Canal Zone on October 1, 1979 and set the final handover for December 31, 1999. The US Senate had to approve them by a two-thirds majority, and the fight was bitter. Senator Strom Thurmond warned that losing the canal \"would contribute to the encirclement of the United States.\""
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2026-12-30/canal-company-share-1880.jpg",
+   "caption": "A 500-franc share in Lesseps' canal company, with its capital of 300 million francs. The engraving shows the two oceans meeting. A century later, the canal would belong to the country it crossed.",
+   "credit": "Compagnie universelle du canal interocéanique de Panama, 1880s, via Wikimedia Commons, public domain (made before 1900)",
+   "link": "https://commons.wikimedia.org/wiki/File:Canal_Interoceanique_de_Panama_1880.jpg"
+  },
+  {
+   "type": "decision",
+   "h": "You're a US senator in 1978",
+   "prompt": "The vote on the Neutrality Treaty is today. Mail from your state is running heavily against it. The State Department says the old treaty is a constant source of anger in Latin America and that the canal is easier to protect with Panama's cooperation than against it. How do you vote?",
+   "options": [
+    {
+     "label": "Vote yes",
+     "result": "You side with the president and with the argument that partnership is safer than occupation. Some of your constituents will not forgive you."
+    },
+    {
+     "label": "Vote no",
+     "result": "You side with the many Americans who saw the canal as a national achievement and a strategic asset that should never be handed over."
+    },
+    {
+     "label": "Vote yes, but only with conditions attached",
+     "result": "This is what Senator Dennis DeConcini of Arizona did. His reservation gave the United States the right to use force if the canal were ever closed."
+    }
+   ],
+   "reveal": "Both treaties passed 68 to 32, on March 16 and April 18, 1978. That was one vote more than the 67 needed. The DeConcini reservation angered many Panamanians, who saw it as a license for future intervention, but Torrijos accepted the package. Carter had taken a real political risk to get there."
+  },
+  {
+   "type": "myth",
+   "claim": "5,609 people died building the Panama Canal.",
+   "verdict": "Far too low",
+   "text": "That figure is the official count of deaths among workers during the American construction years, 1904 to 1914. Historians who have studied the records think the true toll was several times higher, since many deaths among Caribbean workers were never recorded. It also leaves out the French years of the 1880s, when about 20,000 people died (some sources say about 22,000). Taken together, the canal probably cost more than 25,000 lives."
+  },
+  {
+   "type": "text",
+   "h": "The long handover",
+   "paras": [
+    "The years between the treaties and the handover were not calm. Torrijos died in 1981. Panama's later strongman, Manuel Noriega, clashed with Washington, and in December 1989 President George H.W. Bush sent troops into Panama in Operation Just Cause to arrest him. The treaty timetable kept running anyway. Bases closed, land returned, and Panamanians moved up into skilled jobs. By October 1999, Panamanians made up 97 percent of the canal's 9,000 employees, and the administrator was a Panamanian engineer, **Alberto Alemán Zubieta**.",
+    "The ceremony itself was held two weeks early, on December 14, 1999, at the Miraflores Locks, so it would not collide with millennium celebrations. Jimmy Carter, by then a former president, led the US delegation. He signed the exchange of notes and handed it to Moscoso. She later remembered him saying, \"it's yours,\" and recalled a lot of tears. US Secretary of State Madeleine Albright had cancelled her trip at the last minute, and Panama's foreign minister complained about the low-level American turnout. President Clinton issued a statement praising the handover as the work of a broad bipartisan consensus."
+   ]
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Jan 1, 1880",
+     "title": "France breaks ground",
+     "text": "Ferdinand de Lesseps' company starts work on a sea-level canal in what is then Colombia."
+    },
+    {
+     "when": "1889",
+     "title": "The French company collapses",
+     "text": "After about 20,000 deaths and huge losses for small investors, the company goes bankrupt. A bribery scandal follows."
+    },
+    {
+     "when": "Nov 3, 1903",
+     "title": "Panama declares independence",
+     "text": "With a US warship off Colón, Panama breaks away from Colombia."
+    },
+    {
+     "when": "Nov 18, 1903",
+     "title": "The Hay-Bunau-Varilla Treaty",
+     "text": "Signed in Washington with no Panamanian present. The US gets a ten-mile zone in perpetuity."
+    },
+    {
+     "when": "1904 to 1914",
+     "title": "The American dig",
+     "text": "Gorgas fights mosquitoes, Gatun Dam rises, and West Indian crews cut through the Culebra mountains."
+    },
+    {
+     "when": "Aug 15, 1914",
+     "title": "The canal opens",
+     "text": "The ship Ancon makes the first official transit."
+    },
+    {
+     "when": "Jan 9, 1964",
+     "title": "Martyrs' Day",
+     "text": "A flag protest at Balboa High School turns into three days of riots. Twenty-two Panamanians and four US soldiers die."
+    },
+    {
+     "when": "Sep 7, 1977",
+     "title": "Carter and Torrijos sign",
+     "text": "Two new treaties promise Panama full control by the end of 1999."
+    },
+    {
+     "when": "Mar and Apr 1978",
+     "title": "Senate approval",
+     "text": "Both treaties pass 68 to 32, one vote to spare."
+    },
+    {
+     "when": "Oct 1, 1979",
+     "title": "The Canal Zone ends",
+     "text": "The zone is abolished. A joint commission runs the canal through the transition."
+    },
+    {
+     "when": "Dec 1989",
+     "title": "Operation Just Cause",
+     "text": "US troops invade Panama to arrest Manuel Noriega."
+    },
+    {
+     "when": "Dec 14, 1999",
+     "title": "Ceremony at Miraflores",
+     "text": "Carter hands the canal to President Mireya Moscoso."
+    },
+    {
+     "when": "Dec 31, 1999, noon",
+     "title": "Panama takes control",
+     "text": "The canal belongs to Panama, 96 years after the 1903 treaty."
+    },
+    {
+     "when": "2006",
+     "title": "Panama votes to expand",
+     "text": "Voters approve a $5.25 billion plan for larger locks."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "What happened next",
+   "paras": [
+    "Many people in the United States predicted the canal would decline under Panamanian management. In 1998, the last full year of American control, more than 13,000 ships went through and paid $545 million in tolls. Panama has run it as a business ever since, and in 2006 Panamanian voters approved a $5.25 billion expansion with a new set of larger locks.",
+    "The argument over who should control the canal has not fully gone away. In January 2025, Panama marked Martyrs' Day as US President Donald Trump was saying that the United States should take the canal back, a position Panama's government rejected. For Panamanians, the dates in this lesson are part of how the country tells its own story: a nation founded in a week around someone else's project, and a waterway that took nearly a century, and the deaths of students, to become its own."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Film",
+     "title": "Panama Canal (American Experience, 2011)",
+     "source": "PBS",
+     "url": "https://www.pbs.org/wgbh/americanexperience/films/panama/",
+     "note": "A documentary on the American construction years, including the lives of West Indian workers."
+    },
+    {
+     "kind": "Photos",
+     "title": "The Land Divided, The World United",
+     "source": "Linda Hall Library",
+     "url": "https://www.lindahall.org/experience/digital-exhibitions/the-land-divided-the-world-united/",
+     "note": "An online exhibition of construction photographs, lock drawings and engineering details."
+    },
+    {
+     "kind": "Objects",
+     "title": "How the Panama Canal took a huge toll on the contract workers who built it",
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/history/how-panama-canal-took-huge-toll-on-contract-workers-who-built-it-180968822/",
+     "note": "Letters, photographs and prosthetic-limb records from Caribbean workers."
+    },
+    {
+     "kind": "Audio",
+     "title": "50 years ago this week, riots determined the fate of the Panama Canal",
+     "source": "The World (PRX)",
+     "url": "https://theworld.org/stories/2014-01-10/50-years-ago-week-riots-determined-fate-panama-canal",
+     "note": "Radio story with people who were there on January 9, 1964."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who signed the 1903 canal treaty on Panama's behalf?",
+   "options": [
+    "Omar Torrijos",
+    "Philippe Bunau-Varilla, a French engineer",
+    "Ferdinand de Lesseps",
+    "Panama's first president"
+   ],
+   "a": 1,
+   "why": "Bunau-Varilla signed with John Hay on November 18, 1903. The Panamanian delegation arrived about two hours after the signing."
+  },
+  {
+   "q": "Why does the canal need locks at all?",
+   "options": [
+    "The Pacific is much higher than the Caribbean",
+    "Ships cross Gatun Lake, about 85 feet above sea level",
+    "To keep out sharks",
+    "To collect tolls"
+   ],
+   "a": 1,
+   "why": "The Americans dammed the Chagres River to make Gatun Lake and lift ships over the mountains, instead of digging all the way down to sea level as the French had planned."
+  },
+  {
+   "q": "Where did most of the canal's construction workers come from?",
+   "options": [
+    "The United States",
+    "France",
+    "The West Indies, especially Barbados",
+    "Colombia"
+   ],
+   "a": 2,
+   "why": "By 1907, more than three quarters of the 24,000-man workforce came from the West Indies. Most were on the lower-paid silver roll."
+  },
+  {
+   "q": "What started the riots of January 9, 1964?",
+   "options": [
+    "A toll increase",
+    "A ship collision",
+    "Students trying to raise Panama's flag at Balboa High School",
+    "A strike by canal workers"
+   ],
+   "a": 2,
+   "why": "Students from the Instituto Nacional went to raise their flag beside the US flag. Their flag was torn, and three days of riots followed."
+  },
+  {
+   "q": "How many Senate votes did the 1977 treaties get?",
+   "options": [
+    "51",
+    "60",
+    "67",
+    "68"
+   ],
+   "a": 3,
+   "why": "Both passed 68 to 32. A two-thirds majority, 67 votes, was needed, so they passed with one vote to spare."
+  },
+  {
+   "q": "What powers the filling of the lock chambers?",
+   "options": [
+    "Electric pumps",
+    "Diesel pumps",
+    "Gravity, using water from Gatun Lake",
+    "Seawater pushed in by the tides"
+   ],
+   "a": 2,
+   "why": "Water flows down from the lake through culverts. About 52 million gallons of fresh water go to the sea with each ship."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Milestones: The Panama Canal and the Torrijos-Carter Treaties",
+   "publisher": "Office of the Historian, US Department of State",
+   "url": "https://history.state.gov/milestones/1977-1980/panama-canal"
+  },
+  {
+   "title": "Panama Canal Treaties",
+   "publisher": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/panama-canal-treaties"
+  },
+  {
+   "title": "U.S. Acquisition of the Panama Canal Zone",
+   "publisher": "EBSCO Research Starters",
+   "url": "https://www.ebsco.com/research-starters/history/us-acquisition-panama-canal-zone"
+  },
+  {
+   "title": "Panama Canal Treaty",
+   "publisher": "Theodore Roosevelt Center, Dickinson State University",
+   "url": "https://www.theodorerooseveltcenter.org/encyclopedia/foreign-affairs/panama-canal-treaty/"
+  },
+  {
+   "title": "How the Panama Canal took a huge toll on the contract workers who built it",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/how-panama-canal-took-huge-toll-on-contract-workers-who-built-it-180968822/"
+  },
+  {
+   "title": "Working on the Panama Canal",
+   "publisher": "PBS American Experience",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/panama-canal-working-panama-canal/"
+  },
+  {
+   "title": "The Land Divided, The World United: Locks",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/experience/digital-exhibitions/the-land-divided-the-world-united/08-locks"
+  },
+  {
+   "title": "Panama Canal interesting facts",
+   "publisher": "Panama Canal Museum Collection, University of Florida Libraries",
+   "url": "https://www.uflib.ufl.edu/spec/pcm/InterestingFacts.pdf"
+  },
+  {
+   "title": "A Tale of Two Flags",
+   "publisher": "ReVista, Harvard Review of Latin America",
+   "url": "https://revista.drclas.harvard.edu/a-tale-of-two-flags"
+  },
+  {
+   "title": "50 years ago this week, riots determined the fate of the Panama Canal",
+   "publisher": "The World (PRX)",
+   "url": "https://theworld.org/stories/2014-01-10/50-years-ago-week-riots-determined-fate-panama-canal"
+  },
+  {
+   "title": "Statement on the Transfer of the Panama Canal to the Republic of Panama (Dec 14, 1999)",
+   "publisher": "Public Papers of the Presidents, US Government Publishing Office",
+   "url": "https://www.govinfo.gov/content/pkg/PPP-1999-book2/html/PPP-1999-book2-doc-pg2299.htm"
+  },
+  {
+   "title": "U.S. hands canal to Panama",
+   "publisher": "CBS News / Associated Press",
+   "url": "https://www.cbsnews.com/news/us-hands-canal-to-panama"
+  },
+  {
+   "title": "America lets go of Panama Canal",
+   "publisher": "Christian Science Monitor",
+   "url": "https://www.csmonitor.com/1999/1213/p1s1.html"
+  },
+  {
+   "title": "U.S. hands over Panama Canal",
+   "publisher": "Democracy Now!",
+   "url": "https://www.democracynow.org/1999/12/14/u_s_hands_over_panama_canal"
+  },
+  {
+   "title": "25 years ago, the Panama Canal was transferred to Panamanians",
+   "publisher": "Newsroom Panama",
+   "url": "https://newsroompanama.com/2024/12/16/25-years-ago-in-1999-the-panama-canal-was-transferred-to-panamanians/"
+  },
+  {
+   "title": "Panama Canal to be run as business after handover",
+   "publisher": "MarineLink",
+   "url": "https://www.marinelink.com/news/business-handover-panama303065"
+  },
+  {
+   "title": "Panama Canal turned over to Panama",
+   "publisher": "HISTORY",
+   "url": "https://www.history.com/this-day-in-history/december-31/panama-canal-turned-over-to-panama"
+  },
+  {
+   "title": "Panama Canal opens to traffic",
+   "publisher": "HISTORY",
+   "url": "https://www.history.com/this-day-in-history/august-15/panama-canal-open-to-traffic"
+  },
+  {
+   "title": "Why the US returned the Panama Canal",
+   "publisher": "HISTORY",
+   "url": "https://www.history.com/articles/panama-canal-return-panama-treaties-carter"
+  },
+  {
+   "title": "On this day: Panama regains the Panama Canal",
+   "publisher": "National Constitution Center",
+   "url": "https://constitutioncenter.org/blog/looking-back-panama-regains-the-panama-canal"
+  },
+  {
+   "title": "Affaire de Panamá",
+   "publisher": "Encyclopédie Larousse",
+   "url": "https://www.larousse.fr/encyclopedie/divers/wd/136916"
+  },
+  {
+   "title": "The Panama financial scandal",
+   "publisher": "Cité de l'économie (Citéco)",
+   "url": "https://www.citeco.fr/10000-years-history-economics/industrial-revolutions/panama-financial-scandal"
+  },
+  {
+   "title": "Panama marks Martyrs' Day amid Trump threats to retake control of Panama Canal",
+   "publisher": "ABC News / Associated Press",
+   "url": "https://abcnews.go.com/International/wireStory/panama-marks-martyrs-day-amid-trump-threats-retake-117524030"
+  },
+  {
+   "title": "Images: 1886 bas obispo.jpg; Ferdinand de Lesseps by Nadar.jpg; Canal Interoceanique de Panama 1880.jpg; ActionPanama.JPG",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Construction_of_the_Panama_Canal"
+  }
+ ]
+}
