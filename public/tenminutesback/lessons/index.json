@@ -2,6 +2,24 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2026-12-31",
+   "date": "2026-12-31",
+   "title": "Pick Against Pick",
+   "dek": "Around 700 BCE, as Judah braced for war with Assyria, two teams of workers cut a half-kilometre tunnel through the rock under Jerusalem from opposite ends. They found each other by sound.",
+   "year": -701,
+   "yearLabel": "c. 701 BCE",
+   "region": "Middle East and West Asia",
+   "place": "Jerusalem and Lachish, Kingdom of Judah",
+   "themes": [
+    "Science & engineering",
+    "Turning points",
+    "Influential people"
+   ],
+   "minutes": 11,
+   "accent": "#8a5a2b",
+   "file": "lessons/2026-12-31.json"
+  },
+  {
    "id": "2026-12-30",
    "date": "2026-12-30",
    "title": "The Canal Comes Home",
