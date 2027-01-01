@@ -78,6 +78,13 @@
    "link": "https://commons.wikimedia.org/wiki/File:Tay_bridge_down.JPG"
   },
   {
+   "type": "photo",
+   "src": "lessons/media/2027-01-01/tay-bridge-engraving-1878.jpg",
+   "caption": "The first Tay Bridge as it looked when new, in a wood engraving from around 1878. A train crosses the tall central section, and sailing ships pass underneath.",
+   "credit": "Unknown engraver, c. 1878, via Wikimedia Commons, public domain (engraving from the 1870s)",
+   "link": "https://commons.wikimedia.org/wiki/File:Tay_Bridge_(original).jpg"
+  },
+  {
    "type": "text",
    "h": "The question nobody settled",
    "paras": [
@@ -107,6 +114,13 @@
     "The signalman in the south cabin logged the train onto the bridge at exactly 7:13 p.m. Estimates of the wind that night vary: around 70 mph in some accounts, up to 80 mph in others, with one later writer putting gusts at over 100 mph. At about 7:15, while the train was inside the high girders, all thirteen spans and their piers went down into the Tay. The engine, the carriages and everyone in them fell with them. In Dundee, the mother of one of the engine crew is said to have watched the train's lights disappear into the river.",
     "Nobody survived. The next day divers went down into the cold, fast water to look for bodies and recover mailbags. One of them, **George Woodcock**, was a Belfast-born immigrant whose grandson remembered that he \"never said much\" about what he found. For weeks afterwards, gloves, letters and other small things from the train washed up along the shore at Broughty Ferry."
    ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2027-01-01/search-boats-illustration-1879.jpg",
+   "caption": "An 1879 French illustration of boats searching the river beside the broken piers. It is an artist's dramatized view.",
+   "credit": "Unknown artist, French illustration titled \"Catastrophe du pont sur le Tay\", 1879, via Wikimedia Commons, public domain (made in 1879)",
+   "link": "https://commons.wikimedia.org/wiki/File:Catastrophe_du_pont_sur_le_Tay_-_1879_-_Illustration.jpg"
   },
   {
    "type": "photo",
