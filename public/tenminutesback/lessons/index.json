@@ -2,6 +2,25 @@
  "title": "Ten Minutes Back",
  "lessons": [
   {
+   "id": "2027-01-01",
+   "date": "2027-01-01",
+   "title": "The High Girders",
+   "dek": "On a Sunday night in December 1879, a train from Edinburgh rolled out onto what was hailed as the longest bridge in the world, in the middle of a winter gale, and never reached the other side.",
+   "year": 1879,
+   "yearLabel": "1879",
+   "region": "Europe",
+   "place": "Firth of Tay, between Wormit (Fife) and Dundee, Scotland",
+   "themes": [
+    "Disasters",
+    "Science & engineering",
+    "Influential people",
+    "Turning points"
+   ],
+   "minutes": 11,
+   "accent": "#8c3b2a",
+   "file": "lessons/2027-01-01.json"
+  },
+  {
    "id": "2026-12-31",
    "date": "2026-12-31",
    "title": "Pick Against Pick",

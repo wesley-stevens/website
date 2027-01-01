@@ -1,0 +1,540 @@
+{
+ "id": "2027-01-01",
+ "date": "2027-01-01",
+ "title": "The High Girders",
+ "dek": "On a Sunday night in December 1879, a train from Edinburgh rolled out onto what was hailed as the longest bridge in the world, in the middle of a winter gale, and never reached the other side.",
+ "yearLabel": "1879",
+ "year": 1879,
+ "region": "Europe",
+ "place": "Firth of Tay, between Wormit (Fife) and Dundee, Scotland",
+ "themes": [
+  "Disasters",
+  "Science & engineering",
+  "Influential people",
+  "Turning points"
+ ],
+ "minutes": 11,
+ "accent": "#8c3b2a",
+ "accent2": "#2b4a62",
+ "hero": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg'>\n<defs><linearGradient id='tay-sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' class='sky1'/><stop offset='1' class='sky2'/></linearGradient></defs>\n<rect width='400' height='160' fill='url(#tay-sky)'/>\n<g class='smoke2' opacity='.8'><ellipse cx='60' cy='30' rx='70' ry='18'/><ellipse cx='190' cy='22' rx='90' ry='20'/><ellipse cx='340' cy='34' rx='80' ry='18'/></g>\n<g class='smoke' opacity='.7'><ellipse cx='120' cy='52' rx='60' ry='12'/><ellipse cx='290' cy='60' rx='70' ry='13'/></g>\n<g class='ink' opacity='.35'><rect x='30' y='66' width='1.5' height='30' transform='rotate(20 30 66)'/><rect x='90' y='74' width='1.5' height='28' transform='rotate(20 90 74)'/><rect x='150' y='64' width='1.5' height='30' transform='rotate(20 150 64)'/><rect x='230' y='72' width='1.5' height='28' transform='rotate(20 230 72)'/><rect x='300' y='80' width='1.5' height='26' transform='rotate(20 300 80)'/><rect x='360' y='70' width='1.5' height='30' transform='rotate(20 360 70)'/></g>\n<path class='far' d='M0 132 C50 122 100 126 150 120 C210 114 260 124 320 118 C350 115 380 120 400 118 V160 H0 Z'/>\n<rect class='water' y='150' width='400' height='90'/>\n<rect class='water-hi' x='30' y='180' width='50' height='2' rx='1'/><rect class='water-hi' x='150' y='204' width='70' height='2' rx='1'/><rect class='water-hi' x='280' y='190' width='44' height='2' rx='1'/><rect class='water-hi' x='320' y='222' width='60' height='2' rx='1'/><rect class='water-hi' x='60' y='220' width='40' height='2' rx='1'/>\n<g class='ink'>\n<rect x='0' y='136' width='96' height='4'/>\n<rect x='8' y='140' width='5' height='16'/><rect x='38' y='140' width='5' height='16'/><rect x='68' y='140' width='5' height='16'/>\n<rect x='300' y='136' width='100' height='4'/>\n<rect x='318' y='140' width='5' height='16'/><rect x='348' y='140' width='5' height='16'/><rect x='378' y='140' width='5' height='16'/>\n<rect x='94' y='104' width='8' height='52'/><rect x='298' y='104' width='8' height='52'/>\n<rect x='150' y='104' width='8' height='52' opacity='.55'/><rect x='244' y='104' width='8' height='52' opacity='.55'/>\n<rect x='96' y='92' width='20' height='4'/><rect x='96' y='108' width='20' height='3'/>\n<rect x='100' y='96' width='2' height='12'/><rect x='108' y='96' width='2' height='12'/>\n<rect x='288' y='96' width='2' height='12'/><rect x='296' y='96' width='2' height='12'/>\n<rect x='284' y='92' width='20' height='4'/><rect x='284' y='108' width='20' height='3'/>\n</g>\n<g class='acc'><path d='M116 94 L124 100 L118 104 Z'/><path d='M284 94 L276 100 L282 104 Z'/></g>\n<g class='acc2'><rect x='146' y='150' width='16' height='6'/><rect x='240' y='150' width='16' height='6'/><rect x='90' y='150' width='16' height='6'/><rect x='294' y='150' width='16' height='6'/></g>\n<g class='ink' opacity='.8'><path d='M170 170 L214 160 L222 176 L178 184 Z'/><path d='M206 190 L240 178 L244 190 L210 200 Z' opacity='.7'/></g>\n<circle class='glow' cx='186' cy='166' r='3'/><circle class='glow' cx='196' cy='164' r='2.4' opacity='.7'/>\n<path class='fg' d='M0 200 C60 192 130 196 190 206 C250 216 330 204 400 198 V240 H0 Z'/>\n<g><rect class='house' x='20' y='206' width='26' height='20'/><path class='roof' d='M17 207 L33 195 L49 207 Z'/><rect class='glow' x='25' y='212' width='6' height='7'/><rect class='glow' x='36' y='212' width='6' height='7'/></g>\n<g><rect class='house2' x='58' y='210' width='30' height='24'/><path class='roof' d='M55 211 L73 198 L91 211 Z'/><rect class='glow' x='64' y='217' width='7' height='8'/></g>\n<g class='ink'><circle cx='112' cy='207' r='2.6'/><rect x='109.8' y='209.6' width='4.4' height='8' rx='1.2'/><circle cx='121' cy='208' r='2.3'/><rect x='119' y='210.3' width='4' height='7.2' rx='1.2'/></g>\n<rect class='acc2' x='125' y='211' width='3' height='3'/>\n</svg>",
+ "heroAlt": "Illustration: a long iron railway bridge on tall piers crossing a stormy estuary at night, with a gap in the middle where the girders have fallen into the water. Two people on the near shore look out at the broken bridge.",
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    {
+     "v": "59",
+     "l": "known victims (the old figure of 75 is disputed)"
+    },
+    {
+     "v": "46",
+     "l": "bodies ever recovered from the river"
+    },
+    {
+     "v": "3.2 km",
+     "l": "length of the bridge, about two miles"
+    },
+    {
+     "v": "13",
+     "l": "high girders that fell, with the train inside"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "A city that wanted a bridge",
+   "paras": [
+    "In the 1870s Dundee was a busy industrial city on the north shore of the **Firth of Tay**, a wide tidal estuary on Scotland's east coast. Anyone travelling south to Edinburgh had to cross the water by ferry first, and the North British Railway wanted a faster route. Its engineer, **Thomas Bouch**, proposed something nobody had built before: a railway bridge two miles long, running from Wormit on the Fife shore straight across to Dundee.",
+    "The finished bridge measured 10,612 feet, about 3.2 km, and stood on 85 piers. Most of it was low. In the middle, over the channel that sailing ships used, thirteen spans of 245 feet sat on top of taller piers so that tall masts could pass underneath, with 88 feet of clear water below at high tide. Locals called this section **the high girders**. Trains ran *inside* these iron lattice boxes, on a single track. The piers above the waterline were clusters of slender cast-iron columns tied together with wrought-iron bracing."
+   ]
+  },
+  {
+   "type": "figure",
+   "h": "Map: the Tay crossing on December 28, 1879",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg'>\n<rect class='mland' width='360' height='440'/>\n<path class='mwater coast' d='M0 200 C30 192 60 186 90 182 C120 176 140 170 165 168 C200 166 240 160 280 150 C310 142 335 138 360 136 V300 C330 296 300 290 270 280 C240 272 210 262 180 256 C150 252 120 250 90 246 C60 242 30 238 0 236 Z'/>\n<path class='route2' d='M160 330 C156 310 152 290 150 268'/>\n<path class='route' d='M160 330 C190 360 230 390 300 440'/>\n<g class='compass'><path d='M148 254 L152 254 L158 186 L171 168 L168 165 L154 185 Z'/></g>\n<path class='acc' d='M150 236 L156 236 L159 200 L153 200 Z'/>\n<text class='lbl-w' x='66' y='218' text-anchor='middle'>Firth of Tay</text>\n<text class='lbl-w' x='300' y='226' text-anchor='middle'>to the North Sea</text>\n<text class='lbl-p' x='150' y='138' text-anchor='middle'>DUNDEE</text>\n<text class='lbl-p' x='96' y='356' text-anchor='middle'>FIFE</text>\n<text class='lbl' x='122' y='272' text-anchor='middle'>Wormit</text>\n<text class='lbl' x='226' y='300' text-anchor='middle'>Newport-on-Tay</text>\n<text class='lbl' x='248' y='400' text-anchor='middle'>line to Edinburgh</text>\n<g class='compass'><path d='M336 22 L342 40 L336 36 L330 40 Z'/><text class='lbl' x='336' y='16' text-anchor='middle'>N</text></g>\n<rect class='ink' x='14' y='406' width='60' height='3'/><text class='lbl' x='14' y='400'>2 km (approx.)</text>\n<g class='pin'><circle cx='160' cy='330' r='8'/><text x='160' y='333.5' text-anchor='middle'>1</text></g>\n<g class='pin'><circle cx='136' cy='252' r='8'/><text x='136' y='255.5' text-anchor='middle'>2</text></g>\n<g class='pin pin-acc'><circle cx='176' cy='218' r='8'/><text x='176' y='221.5' text-anchor='middle'>3</text></g>\n<g class='pin'><circle cx='186' cy='158' r='8'/><text x='186' y='161.5' text-anchor='middle'>4</text></g>\n<g class='pin'><circle cx='318' cy='126' r='8'/><text x='318' y='129.5' text-anchor='middle'>5</text></g>\n</svg>",
+   "caption": "Simplified map, roughly to scale. The thick dark line is the first Tay Bridge; the red section is the high girders that fell.",
+   "legend": [
+    "St Fort station, where ticket collectors took the passengers' tickets at about 7:08 p.m.",
+    "South signal cabin at Wormit: the train is logged onto the bridge at 7:13 p.m.",
+    "The high girders, which fell into the river with the train inside them",
+    "Dundee, where 57 of the 59 known victims had planned to get off",
+    "Broughty Ferry, where many small items from the train later washed up"
+   ]
+  },
+  {
+   "type": "text",
+   "h": "Built fast, built cheap",
+   "paras": [
+    "The contractor, Hopkin Gilkes and Company, cast the iron parts at a foundry in Wormit, at the southern end of the bridge. Construction was hard and dangerous. In February 1877 two of the high girders fell while they were being lifted into place. By May 1879 the company had begun to go into liquidation.",
+    "Before opening, a government inspector, General Hutchinson, tested the bridge in February 1878 with six locomotives, each weighing 73 tons, running at 40 mph. He passed it but suggested that trains be held to 25 mph. The bridge opened to passengers on June 1, 1878. A year later Queen Victoria rode across it, and in June 1879 Bouch was knighted. He was already working on something even bigger: a suspension bridge over the Firth of Forth near Edinburgh."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2027-01-01/tay-bridge-gap-1880.jpg",
+   "wide": true,
+   "caption": "The bridge from the shore after the disaster. The low spans on the left and right still stand; in between, only the stumps of the piers that carried the high girders are left.",
+   "credit": "Unknown photographer, c. 1880, via Wikimedia Commons, public domain (photograph from 1880)",
+   "link": "https://commons.wikimedia.org/wiki/File:Tay_bridge_down.JPG"
+  },
+  {
+   "type": "text",
+   "h": "The question nobody settled",
+   "paras": [
+    "The most important engineering question was wind. When Bouch asked William Yolland, the chief inspector of railways, whether he needed to design for wind pressure, the reply he got said inspectors did not take it into account for open lattice girders *on spans not exceeding 200 feet*. The high girders were 245 feet long. Sources disagree about what Bouch did next. An engineering textbook from the University of British Columbia's open press says he made no explicit allowance for wind on the Tay. The engineer and writer Henry Petroski says the bridge was designed for a pressure of 10 pounds per square foot. Either way, the margin was small."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're a passenger at St Fort",
+   "prompt": "It's a Sunday evening, December 28, 1879, and you're on the train from Edinburgh, heading home to Dundee. A strong gale is blowing from the west-southwest. At St Fort, the last stop before the bridge, a railway worker walks along the carriages collecting tickets for Dundee. What do you do?",
+   "options": [
+    {
+     "label": "Hand over your ticket and stay on board",
+     "result": "Almost everyone did this. The bridge had carried trains every day for eighteen months."
+    },
+    {
+     "label": "Get off and wait out the storm",
+     "result": "Very few people had a reason to. The station sat in the Fife countryside on a dark winter night, and home was a few minutes away over the bridge."
+    }
+   ],
+   "reveal": "The train left St Fort at about 7:08 p.m. with an engine, five carriages and a guard's van. Those collected tickets turned into evidence. More than 130 years later, a collage made from them, kept by the descendants of stationmaster Robert Morris, helped researchers work out who was actually aboard."
+  },
+  {
+   "type": "text",
+   "h": "Seven fifteen",
+   "paras": [
+    "The signalman in the south cabin logged the train onto the bridge at exactly 7:13 p.m. Estimates of the wind that night vary: around 70 mph in some accounts, up to 80 mph in others, with one later writer putting gusts at over 100 mph. At about 7:15, while the train was inside the high girders, all thirteen spans and their piers went down into the Tay. The engine, the carriages and everyone in them fell with them. In Dundee, the mother of one of the engine crew is said to have watched the train's lights disappear into the river.",
+    "Nobody survived. The next day divers went down into the cold, fast water to look for bodies and recover mailbags. One of them, **George Woodcock**, was a Belfast-born immigrant whose grandson remembered that he \"never said much\" about what he found. For weeks afterwards, gloves, letters and other small things from the train washed up along the shore at Broughty Ferry."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2027-01-01/fallen-girders-1880.jpg",
+   "caption": "The fallen girders lying in the river, with surviving spans and the stump of a pier behind them. The mark on the print reads \"Fallen girders, Tay Bridge\".",
+   "credit": "Photograph marked \"J.V.\" (James Valentine studio, Dundee), c. 1880, via Wikimedia Commons, public domain (photograph from 1880)",
+   "link": "https://commons.wikimedia.org/wiki/File:Fallen_girders,_Tay_Bridge.jpg"
+  },
+  {
+   "type": "text",
+   "h": "Who was on the train",
+   "paras": [
+    "The passengers were, as a curator at Dundee's McManus museum puts it, ordinary people going on a journey. The driver, **David Mitchell**, came from Leslie in Fife. The fireman, John Marshall, had a pocket watch that stopped just after the fall; it is now in the McManus, along with a first-class carriage window, a girder from the bridge, women's gloves, undelivered letters and a toy kettle that belonged to a passenger. At least one man, George Ness, was riding without a ticket to get to the Dundee railway yards.",
+    "Only 46 bodies were ever recovered. Two of them did not wash ashore until 1880. Thirteen people were never found."
+   ]
+  },
+  {
+   "type": "myth",
+   "claim": "Seventy-five people died in the Tay Bridge disaster.",
+   "verdict": "Probably too high. The best count is 59.",
+   "text": "Newspapers at the time, and the inquiry's estimate of 74 or 75 people on board, gave us the famous figure of 75. In 2011 three Dundee researchers, Ian Nimmo White, David Swinfen and Murray Nicoll, went back to the records. They found 59 death certificates: 46 for bodies recovered and 13 for people never found. Only five children under 14 are known to have been aboard, far fewer than the old estimate assumed, and Nimmo White says there was never any evidence of a 60th victim. National Records of Scotland and the 2013 memorials now use 59, though some references still say 75."
+  },
+  {
+   "type": "text",
+   "h": "The inquiry",
+   "paras": [
+    "The government set up a Court of Inquiry with three members: **Henry Rothery**, the Commissioner of Wrecks, who chaired it; William Yolland, the railway inspector; and William Henry Barlow, president of the Institution of Civil Engineers. It found that the fall \"was occasioned by the insufficiency of the cross bracing and its fastenings to sustain the force of the gale.\"",
+    "The evidence from the Wormit foundry was damning. Tests showed that the cast-iron lugs holding the bracing could carry only about a third of the load their size suggested, and the wind ties holding the columns had worked loose. Flaws in some castings had been filled in with what one museum account calls the metal equivalent of wood putty. Rothery also criticised the speed at which northbound trains were allowed to run through the high girders. His own report, 56 pages long, concluded that the bridge had been \"badly designed, badly constructed and badly maintained,\" and that Bouch was mainly to blame. Barlow and Yolland wrote a shorter, separate report that was less personal in its blame."
+   ]
+  },
+  {
+   "type": "bars",
+   "h": "Wind pressure, in pounds per square foot",
+   "unit": "lb/sq ft",
+   "items": [
+    {
+     "label": "Average pressure of a force 9 gale (Petroski)",
+     "value": 7.7
+    },
+    {
+     "label": "Bouch's allowance in his Forth design",
+     "value": 10
+    },
+    {
+     "label": "Baker's estimate of the highest pressure on the night",
+     "value": 15
+    },
+    {
+     "label": "Calculated for an 80 mph wind (see below)",
+     "value": 17
+    },
+    {
+     "label": "Highest reading on Baker's gauges at the Forth",
+     "value": 34
+    },
+    {
+     "label": "Board of Trade rule for new bridges after 1880",
+     "value": 56
+    }
+   ],
+   "note": "The 17 figure is worked out in the Engineer's corner. Sources differ on whether the Tay design used 10 lb/sq ft or no explicit figure at all. Benjamin Baker gave his estimate as an expert witness for Bouch's side."
+  },
+  {
+   "type": "calc",
+   "h": "Engineer's corner: how hard does an 80 mph wind push?",
+   "intro": "Moving air carries kinetic energy. When it hits a flat surface and stops, the extra pressure is roughly the dynamic pressure q = ½ρv². The lines below compare it with the figures from the inquiry.",
+   "lines": [
+    "Assume cold December air at about 0 °C: ρ ≈ 1.29 kg/m³",
+    "v = 80 mph × 0.447 (m/s per mph) ≈ 35.8 m/s",
+    "q = ½ × 1.29 × 35.8² = 0.645 × 1,282 ≈ 827 Pa",
+    "1 lb/sq ft = 47.9 Pa, so q ≈ 827 ÷ 47.9 ≈ 17.3 lb/sq ft",
+    "At 70 mph (31.3 m/s): q = 0.645 × 31.3² ≈ 632 Pa ≈ 13.2 lb/sq ft",
+    "At a 100 mph gust (44.7 m/s): q = 0.645 × 44.7² ≈ 1,289 Pa ≈ 26.9 lb/sq ft",
+    "Force on one carriage side: F = q × Cd × A. Assume a side about 9 m long and 3 m tall, so A ≈ 27 m², and a drag coefficient Cd ≈ 1.2 for a flat-sided box",
+    "F ≈ 827 × 1.2 × 27 ≈ 26,800 N ≈ 27 kN, about the weight of 2.7 tonnes, pushing sideways on each carriage",
+    "The 56 lb/sq ft rule works out to 56 × 47.9 ≈ 2,680 Pa, about 3.2 times the 80 mph figure"
+   ],
+   "note": "Assumptions: the air density, carriage size and drag coefficient are round illustrative values, not figures from the inquiry, and gusts and the shape of the lattice girders change the real loads a lot. The point to notice is that q grows with v squared, so a gust 25% stronger pushes about 56% harder. A design margin of 10 lb/sq ft, or none, left almost nothing for a real Tay gale."
+  },
+  {
+   "type": "text",
+   "h": "Another explanation",
+   "paras": [
+    "Not everyone accepts that wind alone brought the bridge down. In 2002 Peter Lewis and Ken Reynolds of the Open University re-examined the old photographs and evidence. They argued that trains passing over a slight kink in the track set the high girders swaying from side to side. The badly made joints let those sideways movements grow, and over the bridge's short life fatigue cracks spread through the cast-iron lugs. In their view, wind contributed on the night, but the bridge was already badly weakened. Both explanations point at the same weak parts, the cast-iron lugs and the bracing."
+   ]
+  },
+  {
+   "type": "photo",
+   "src": "lessons/media/2027-01-01/locomotive-224-recovered.jpg",
+   "caption": "Locomotive No. 224 after it was hauled out of the Tay, its boiler casing and cab torn open. It was repaired and put back into service.",
+   "credit": "Unknown photographer, c. 1880, via Wikimedia Commons, public domain (photograph from 1880)",
+   "link": "https://commons.wikimedia.org/wiki/File:North_British_Railway_locomotive_224.jpg"
+  },
+  {
+   "type": "text",
+   "h": "What happened to Bouch, and to the engine",
+   "paras": [
+    "The inquiry finished Thomas Bouch. Work on his Forth bridge stopped, and the job was later given to John Fowler and **Benjamin Baker**. Bouch retired to Moffat, in the south of Scotland, and died there on October 30, 1880, aged 58, less than a year after the collapse.",
+    "The engine had a longer life. Locomotive No. 224 was pulled up from the riverbed, dried out, repaired and returned to work, and railwaymen nicknamed it \"The Diver.\" Sources disagree on how long it lasted: the Gazetteer for Scotland says it was withdrawn in 1908, while Dundee's Courier newspaper says it ran until 1917."
+   ]
+  },
+  {
+   "type": "decision",
+   "h": "You're designing the next big bridge",
+   "prompt": "It's 1882. You've been asked to design a railway bridge across the Firth of Forth, a wider and deeper crossing than the Tay. The public is frightened of big bridges, and your client wants to keep costs down. How do you handle the wind?",
+   "options": [
+    {
+     "label": "Use the old 10 lb/sq ft allowance to keep the structure light and cheap",
+     "result": "That's what Bouch's Forth design had used. After the Tay, no inspector would approve it."
+    },
+    {
+     "label": "Design for far more wind than you expect, even if it costs more",
+     "result": "This is what Fowler and Baker did. Their design met the new Board of Trade requirement."
+    }
+   ],
+   "reveal": "The Board of Trade now required new bridges to withstand 56 lb/sq ft on their side faces. Baker also put wind gauges out on the island of Inchgarvie to measure real gusts, and one of them recorded 34 lb/sq ft. The Forth Bridge, a massive steel cantilever, opened on March 4, 1890. Up to 4,600 men worked on it, and the official count of workers killed is 57."
+  },
+  {
+   "type": "timeline",
+   "h": "Tap through the timeline",
+   "steps": [
+    {
+     "when": "Feb 1877",
+     "title": "Girders fall during building",
+     "text": "Two high girders fall while being lifted into place."
+    },
+    {
+     "when": "Feb 1878",
+     "title": "Load tests",
+     "text": "General Hutchinson tests the bridge with six 73-ton locomotives and suggests a 25 mph limit."
+    },
+    {
+     "when": "June 1, 1878",
+     "title": "The bridge opens",
+     "text": "Passenger trains start running across the Tay between Wormit and Dundee."
+    },
+    {
+     "when": "June 1879",
+     "title": "Sir Thomas",
+     "text": "Queen Victoria crosses the bridge, and Bouch is knighted."
+    },
+    {
+     "when": "Dec 28, 1879, 7:08 p.m.",
+     "title": "Tickets at St Fort",
+     "text": "Tickets are collected from the Dundee passengers at the last stop before the bridge."
+    },
+    {
+     "when": "7:13 p.m.",
+     "title": "Onto the bridge",
+     "text": "The south signal cabin logs the train onto the bridge in a strong gale."
+    },
+    {
+     "when": "About 7:15 p.m.",
+     "title": "The high girders fall",
+     "text": "All thirteen high spans fall into the Tay with the train inside them. Nobody survives."
+    },
+    {
+     "when": "Dec 29, 1879",
+     "title": "Divers go down",
+     "text": "Divers start searching the river for bodies and mailbags."
+    },
+    {
+     "when": "1880",
+     "title": "The inquiry reports",
+     "text": "Rothery calls the bridge badly designed, badly constructed and badly maintained. William McGonagall writes his poem about the disaster."
+    },
+    {
+     "when": "Oct 30, 1880",
+     "title": "Bouch dies",
+     "text": "Bouch dies at Moffat, aged 58."
+    },
+    {
+     "when": "1887",
+     "title": "A new bridge",
+     "text": "A replacement Tay Bridge opens across the firth."
+    },
+    {
+     "when": "Mar 4, 1890",
+     "title": "The Forth Bridge opens",
+     "text": "Fowler and Baker's steel cantilever opens, built to the new wind rule."
+    },
+    {
+     "when": "2002",
+     "title": "A fatigue theory",
+     "text": "Lewis and Reynolds argue that cracks in the lugs had weakened the bridge before the storm."
+    },
+    {
+     "when": "Dec 28, 2013",
+     "title": "Memorials at last",
+     "text": "Granite memorials naming the 59 known victims are unveiled at Wormit and Dundee."
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "h": "The worst poem and the longest memory",
+   "paras": [
+    "The disaster also inspired **William McGonagall**, a weaver who became a self-styled \"tragedian\" and performer, to write *The Tay Bridge Disaster*. It opens \"Beautiful Railway Bridge of the Silv'ry Tay!\" and has a reputation as one of the worst poems ever written. It ends with a moral any engineer could agree with: \"For the stronger we our houses do build, / The less chance we have of being killed.\"",
+    "For a long time the victims themselves had no memorial. That changed on December 28, 2013, the 134th anniversary, when two sets of granite stones, three on each side of the river, were unveiled facing the bridge at Wormit and Dundee. Descendants of the driver and the fireman helped unveil them. Trains still cross the Tay today, on the replacement bridge that opened in 1887. Engineering students learn the story because it shows how much a design depends on the loads its designer chose to ignore."
+   ]
+  },
+  {
+   "type": "media",
+   "h": "See it for yourself",
+   "items": [
+    {
+     "kind": "Objects",
+     "title": "Framed photograph of the broken bridge from the north, 1879",
+     "source": "Science Museum Group Collection",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8057564/tay-bridge"
+    },
+    {
+     "kind": "Photos",
+     "title": "A Tale of Two Bridges: the Tay disaster and the Forth Bridge",
+     "source": "National Library of Scotland on Google Arts & Culture",
+     "url": "https://artsandculture.google.com/story/tQWRAPVTiSXxJA"
+    },
+    {
+     "kind": "Audio",
+     "title": "The Riddle of the Tay Bridge Disaster (podcast transcript with Peter Lewis and Ken Reynolds)",
+     "source": "The Open University",
+     "url": "https://media-podcast.open.ac.uk/feeds/t173-tay-bridge-disaster/transcript/t173taybridge6.pdf"
+    },
+    {
+     "kind": "Photos",
+     "title": "Tay Bridge disaster: 189 photographs and drawings",
+     "source": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/Category:Tay_Bridge_disaster"
+    },
+    {
+     "kind": "Interactive",
+     "title": "Structural analysis of the collapse, with the inquiry findings",
+     "source": "taybridgedisaster.com (Tom Martin)",
+     "url": "https://taybridgedisaster.com/court-of-inquiry-findings/",
+     "note": "An independent research site with diagrams and downloadable reports."
+    },
+    {
+     "kind": "Objects",
+     "title": "The Tay Bridge Disaster, full text of McGonagall's poem",
+     "source": "Representative Poetry Online, University of Toronto Libraries",
+     "url": "https://rpo.library.utoronto.ca/poems/tay-bridge-disaster"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did the middle section of the bridge sit on taller piers?",
+   "options": [
+    "To keep trains above storm waves",
+    "So that tall-masted sailing ships could pass underneath",
+    "Because the river was deepest there",
+    "To give passengers a better view"
+   ],
+   "a": 1,
+   "why": "The thirteen high girders spanned the navigation channel and left 88 feet of clear water at high tide for ships' masts."
+  },
+  {
+   "q": "What did the Court of Inquiry say caused the fall?",
+   "options": [
+    "A ship hitting a pier",
+    "The train derailing at high speed",
+    "Cross bracing and fastenings too weak for the gale",
+    "Ice damage to the foundations"
+   ],
+   "a": 2,
+   "why": "The court blamed \"the insufficiency of the cross bracing and its fastenings to sustain the force of the gale,\" with defective cast-iron lugs and loose wind ties."
+  },
+  {
+   "q": "Why do researchers now put the death toll at 59 rather than 75?",
+   "options": [
+    "Sixteen people were rescued",
+    "The 75 included the bridge's workers",
+    "Only 59 death certificates exist, and the old estimate assumed too many children",
+    "The train had fewer carriages than reported"
+   ],
+   "a": 2,
+   "why": "They found 59 death certificates (46 recovered, 13 missing), and only five children under 14 are known to have been aboard."
+  },
+  {
+   "q": "If wind speed rises by 25%, roughly how much more pressure does it exert?",
+   "options": [
+    "25% more",
+    "About 56% more",
+    "Twice as much",
+    "The same"
+   ],
+   "a": 1,
+   "why": "Dynamic pressure is q = ½ρv², so 1.25² ≈ 1.56, about 56% more."
+  },
+  {
+   "q": "What did Peter Lewis and Ken Reynolds argue in 2002?",
+   "options": [
+    "The bridge was sabotaged",
+    "Fatigue cracks from trains swaying the girders had already weakened the cast-iron lugs",
+    "The train was going over 60 mph",
+    "The storm was much weaker than reported"
+   ],
+   "a": 1,
+   "why": "They argued that trains passing a slight track misalignment set up sideways oscillations that cracked the lugs over time, so the gale hit a bridge that was already defective."
+  },
+  {
+   "q": "What happened to locomotive No. 224?",
+   "options": [
+    "It was never found",
+    "It was scrapped on the shore",
+    "It was recovered, repaired and returned to service as \"The Diver\"",
+    "It is displayed in the McManus museum"
+   ],
+   "a": 2,
+   "why": "The engine was pulled from the river and put back to work. Sources say it was withdrawn in 1908 or ran until 1917."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Tay Bridge Disaster",
+   "publisher": "ScotlandsPeople, National Records of Scotland",
+   "url": "https://www.scotlandspeople.gov.uk/article/tay-bridge-disaster"
+  },
+  {
+   "title": "Sir Thomas Bouch (1822 to 1880), Hall of Fame",
+   "publisher": "National Records of Scotland",
+   "url": "https://www.nrscotland.gov.uk/research/learning/hall-of-fame/hall-of-fame-a-z/bouch-thomas"
+  },
+  {
+   "title": "Tay Bridge (Oxford Companion to British History)",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/tay-bridge"
+  },
+  {
+   "title": "Thomas Bouch, Scientist of the Day",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/thomas-bouch/"
+  },
+  {
+   "title": "William Topaz McGonagall, Scientist of the Day",
+   "publisher": "Linda Hall Library",
+   "url": "https://www.lindahall.org/about/news/scientist-of-the-day/william-topaz-mcgonagall/"
+  },
+  {
+   "title": "The Tay Bridge (1878 description) and the Court of Inquiry reports",
+   "publisher": "The Victorian Web",
+   "url": "https://victorianweb.org/technology/bridges/52.html"
+  },
+  {
+   "title": "Court of Inquiry findings",
+   "publisher": "taybridgedisaster.com (Tom Martin)",
+   "url": "https://taybridgedisaster.com/court-of-inquiry-findings/"
+  },
+  {
+   "title": "Forensic engineering: a reappraisal of the Tay Bridge disaster (Lewis and Reynolds, Interdisciplinary Science Reviews, 2002)",
+   "publisher": "Open Research Online, The Open University",
+   "url": "https://oro.open.ac.uk/11990"
+  },
+  {
+   "title": "The Riddle of the Tay Bridge Disaster, podcast transcript",
+   "publisher": "The Open University",
+   "url": "https://media-podcast.open.ac.uk/feeds/t173-tay-bridge-disaster/transcript/t173taybridge6.pdf"
+  },
+  {
+   "title": "Engineering column by Henry Petroski (Tay Bridge and wind loading)",
+   "publisher": "American Scientist",
+   "url": "https://www.americanscientist.org/sites/americanscientist.org/files/2007327143311_307.pdf"
+  },
+  {
+   "title": "Tay Bridge (photograph after the disaster, object 2004-7683)",
+   "publisher": "Science Museum Group Collection",
+   "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8057564/tay-bridge"
+  },
+  {
+   "title": "Tay Bridge Disaster",
+   "publisher": "Gazetteer for Scotland",
+   "url": "https://www.scottish-places.info/events/eventfirst16.html"
+  },
+  {
+   "title": "Tay Bridge Disaster, 1879 (Engineering in Society)",
+   "publisher": "BCcampus Open Publishing",
+   "url": "https://pressbooks.bccampus.ca/engineeringinsociety/chapter/infamous-disasters-in-engineering-infrastructure-tay-bridge-disaster-1879/"
+  },
+  {
+   "title": "The Forth Bridge",
+   "publisher": "Railway Wonders of the World",
+   "url": "https://www.railwaywondersoftheworld.com/the-forth-bridge.html"
+  },
+  {
+   "title": "A Tale of Two Bridges",
+   "publisher": "National Library of Scotland, Google Arts & Culture",
+   "url": "https://artsandculture.google.com/story/tQWRAPVTiSXxJA"
+  },
+  {
+   "title": "Researchers put Tay Bridge disaster toll at 59",
+   "publisher": "The Courier, 2011",
+   "url": "https://www.thecourier.co.uk/news/73154/researchers-put-tay-bridge-disaster-toll-at-59/"
+  },
+  {
+   "title": "Tay Bridge disaster 140th anniversary: why the human impact is still felt",
+   "publisher": "The Courier, 2019",
+   "url": "https://www.thecourier.co.uk/fp/news/local/dundee/1043731/tay-bridge-disaster-140th-anniversary-why-the-human-impact-of-the-tragedy-is-still-being-felt-to-this-day/"
+  },
+  {
+   "title": "Memories of Dundee diver tasked with retrieving bodies and mail bags",
+   "publisher": "The Courier, 2020",
+   "url": "https://www.thecourier.co.uk/fp/news/dundee/1064492/memories-of-dundee-diver-tasked-with-retrieving-bodies-and-mail-bags-the-day-after-the-tay-bridge-disaster/"
+  },
+  {
+   "title": "Tay Bridge disaster memorials at Wormit and Dundee",
+   "publisher": "The Courier, 2023",
+   "url": "https://www.thecourier.co.uk/fp/past-times/4826698/tay-bridge-disaster-memorials-wormit-dundee/"
+  },
+  {
+   "title": "Collapse of the Tay Bridge",
+   "publisher": "The Irish Times",
+   "url": "https://www.irishtimes.com/news/collapse-of-the-tay-bridge-1.141043"
+  },
+  {
+   "title": "Tay bridge collapse",
+   "publisher": "Tes magazine, 2002",
+   "url": "https://www.tes.com/magazine/archive/tay-bridge-collapse"
+  },
+  {
+   "title": "The Tay Bridge Disaster (poem text)",
+   "publisher": "Academy of American Poets",
+   "url": "https://poets.org/poem/tay-bridge-disaster/print"
+  },
+  {
+   "title": "Tay Bridge disaster (category of historic photographs)",
+   "publisher": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:Tay_Bridge_disaster"
+  }
+ ]
+}
